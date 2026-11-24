@@ -1,15 +1,15 @@
-# CONTRATO DE PÁGINA — curso "Auditoria de Ablação" (formato-curso-v2)
+# CONTRATO DE PÃGINA â€” curso "Auditoria de AblaÃ§Ã£o" (formato-curso-v2)
 
-Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o que está marcado como `<<...>>`.
+Todas as pÃ¡ginas do curso copiam os blocos abaixo **verbatim**, trocando sÃ³ o que estÃ¡ marcado como `<<...>>`.
 
 ## Identidade
 
-- `courseId` = `ablacao` · emoji = `✂️` · nome = `Auditoria de Ablação`
-- Trilhas: T1 emerald `Por que apagar` · T2 blue `Como diagnosticar` · T3 purple `Auditar de verdade` · T4 amber `Provar e manter`
-- Módulos: 1-1, 1-2, 2-1, 2-2, 3-1, 3-2, 4-1, 4-2 — **6 tópicos cada**
-- `REL` = `.` na landing (`index.html` da raiz) · `../..` nas páginas dentro de `curso/trilhaN/`
+- `courseId` = `ablacao` Â· emoji = `âœ‚ï¸` Â· nome = `Auditoria de AblaÃ§Ã£o`
+- Trilhas: T1 emerald `Por que apagar` Â· T2 blue `Como diagnosticar` Â· T3 purple `Auditar de verdade` Â· T4 amber `Provar e manter`
+- MÃ³dulos: 1-1, 1-2, 2-1, 2-2, 3-1, 3-2, 4-1, 4-2 â€” **6 tÃ³picos cada**
+- `REL` = `.` na landing (`index.html` da raiz) Â· `../..` nas pÃ¡ginas dentro de `curso/trilhaN/`
 
-## BLOCO A — `<head>` (anti-FOUC + manifesto + CSS). Copiar inteiro.
+## BLOCO A â€” `<head>` (anti-FOUC + manifesto + CSS). Copiar inteiro.
 
 ```html
 <!DOCTYPE html>
@@ -17,28 +17,28 @@ Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="ablacao">
-  <title><<TITULO DA PAGINA>> | Auditoria de Ablação</title>
+  <meta name="ARCKHÉ-course" content="ablacao">
+  <title><<TITULO DA PAGINA>> | Auditoria de AblaÃ§Ã£o</title>
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -49,7 +49,7 @@ Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o 
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-  <script type="application/json" data-inema-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "ablacao",
     "tracks": [
@@ -83,11 +83,11 @@ Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o 
 <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700">Pular para o conteudo</a>
 ```
 
-## BLOCO B — `<nav>` global. Copiar inteiro; trocar só a classe da trilha ATIVA.
+## BLOCO B â€” `<nav>` global. Copiar inteiro; trocar sÃ³ a classe da trilha ATIVA.
 
 Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = `text-neutral-400 hover:text-<cor>-400 hover:bg-<cor>-500/10 transition-colors`.
 
-`<<HREF_T1>>` etc.: dentro de `curso/trilhaN/` use `index.html` para a própria trilha e `../trilhaM/index.html` para as outras. Na landing use `curso/trilhaN/index.html`. `<<HREF_HOME>>` = `../../index.html` (páginas internas) ou `index.html` (landing).
+`<<HREF_T1>>` etc.: dentro de `curso/trilhaN/` use `index.html` para a prÃ³pria trilha e `../trilhaM/index.html` para as outras. Na landing use `curso/trilhaN/index.html`. `<<HREF_HOME>>` = `../../index.html` (pÃ¡ginas internas) ou `index.html` (landing).
 
 ```html
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -95,20 +95,20 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
     <div class="flex justify-between items-center h-14 gap-2">
       <div class="flex items-center space-x-3 flex-shrink-0">
         <a href="<<HREF_HOME>>" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-          <span class="text-2xl">✂️</span><span class="font-bold text-lg hidden lg:inline">Auditoria de Ablação</span>
+          <span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaÃ§Ã£o</span>
         </a>
         <span class="text-neutral-600 hidden sm:inline">|</span>
-        <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">INEMA.CLUB</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">ARCKHÉ AI</a>
         <span class="text-neutral-600 hidden sm:inline">-</span>
-        <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline">PRO</a>
       </div>
       <div class="flex items-center space-x-1">
         <a href="<<HREF_T1>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
         <a href="<<HREF_T2>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
         <a href="<<HREF_T3>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
         <a href="<<HREF_T4>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-        <button type="button" data-inema-journey-open class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" title="Minha jornada">
-          <span aria-hidden="true">◷</span><span class="hidden xl:inline">Jornada</span><span class="inema-journey-badge hidden" aria-hidden="true"></span>
+        <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <span aria-hidden="true">â—·</span><span class="hidden xl:inline">Jornada</span><span class="ARCKHÉ-journey-badge hidden" aria-hidden="true"></span>
         </button>
         <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" aria-label="Alternar tema claro/escuro">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -120,18 +120,18 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
 </nav>
 ```
 
-## BLOCO C — footer + scripts de fim de página. Copiar inteiro.
+## BLOCO C â€” footer + scripts de fim de pÃ¡gina. Copiar inteiro.
 
 ```html
 <footer class="border-t border-dark-600 py-8 mt-16">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-    <p>Auditoria de Ablação — INEMA · 2026</p>
+    <p>Auditoria de AblaÃ§Ã£o â€” ARCKHÉ Â· 2026</p>
     <p>
-      <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a>
+      <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a>
       <span class="text-neutral-600">-</span>
-      <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a>
+      <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a>
     </p>
-    <p class="text-xs">Método e visão: Boris Cherny (Anthropic) — palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+    <p class="text-xs">MÃ©todo e visÃ£o: Boris Cherny (Anthropic) â€” palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
   </div>
 </footer>
 
@@ -157,29 +157,29 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = dark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="<<REL>>/assets/learn.js"></script>
 <script>
-  if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
 </script>
 </body>
 </html>
 ```
 
-## Regras não-negociáveis (resumo dos Erros Críticos)
+## Regras nÃ£o-negociÃ¡veis (resumo dos Erros CrÃ­ticos)
 
-1. Botões `justify-start` (nunca `justify-center`).
-2. Tópico = número em círculo, nunca seta `▶`.
-3. Todo tópico expansível do index tem 3 seções: **O que é / Por que aprender / Conceitos-chave**.
-4. INEMA.CLUB (`text-sky-400`) + PRO em toda página — já está no BLOCO B e C.
-5. Light mode vem do `assets/curso.css` — não repetir inline.
-6. Título de módulo no card do index: `text-2xl font-bold`.
-7. Index de trilha: seção `Mapa da trilha` (nome exato) + `Conteúdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
-8. Cada card de módulo no index tem `id="modulo-X-Y"`, botão "Ver em Modal" e link "Ver Completo".
-9. Módulo: 6 seções `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, ≥1 code box).
-10. ≥1 SVG inline `role="img"` + `aria-label` por módulo (hero SVG no index da trilha), cor da trilha + ciano `#38bdf8`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` só na caixa-foco.
-11. Botão "marcar como lido" ao fim de cada `<section>` (`data-inema-read-toggle`, `aria-pressed="false"`, `justify-start`).
-12. `data-inema-block` nos parágrafos de prosa principais.
-13. Sem emoji-decoração vazia: toda ilustração com legenda que ensina.
+1. BotÃµes `justify-start` (nunca `justify-center`).
+2. TÃ³pico = nÃºmero em cÃ­rculo, nunca seta `â–¶`.
+3. Todo tÃ³pico expansÃ­vel do index tem 3 seÃ§Ãµes: **O que Ã© / Por que aprender / Conceitos-chave**.
+4. ARCKHÉ AI (`text-sky-400`) + PRO em toda pÃ¡gina â€” jÃ¡ estÃ¡ no BLOCO B e C.
+5. Light mode vem do `assets/curso.css` â€” nÃ£o repetir inline.
+6. TÃ­tulo de mÃ³dulo no card do index: `text-2xl font-bold`.
+7. Index de trilha: seÃ§Ã£o `Mapa da trilha` (nome exato) + `ConteÃºdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
+8. Cada card de mÃ³dulo no index tem `id="modulo-X-Y"`, botÃ£o "Ver em Modal" e link "Ver Completo".
+9. MÃ³dulo: 6 seÃ§Ãµes `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (â‰¥2 grids âœ“/âœ—, â‰¥1 timeline, â‰¥2 tip boxes, â‰¥1 code box).
+10. â‰¥1 SVG inline `role="img"` + `aria-label` por mÃ³dulo (hero SVG no index da trilha), cor da trilha + ciano `#38bdf8`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` sÃ³ na caixa-foco.
+11. BotÃ£o "marcar como lido" ao fim de cada `<section>` (`data-ARCKHÉ-read-toggle`, `aria-pressed="false"`, `justify-start`).
+12. `data-ARCKHÉ-block` nos parÃ¡grafos de prosa principais.
+13. Sem emoji-decoraÃ§Ã£o vazia: toda ilustraÃ§Ã£o com legenda que ensina.

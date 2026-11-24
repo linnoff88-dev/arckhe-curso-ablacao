@@ -1,4 +1,4 @@
-﻿# âœ‚ï¸ Auditoria de AblaÃ§Ã£o â€” curso INEMA
+# âœ‚ï¸ Auditoria de AblaÃ§Ã£o â€” curso ARCKHÉ
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,9 +6,9 @@
 </div>
 
 
-Curso HTML self-contained (formato INEMA.CLUB dark Ã¢mbar, camada de aprendizagem v2) que ensina a auditar e enxugar a prÃ³pria configuraÃ§Ã£o do Claude Code â€” `CLAUDE.md`, skills e hooks â€” pelo mÃ©todo de **ablaÃ§Ã£o**.
+Curso HTML self-contained (formato ARCKHÉ AI dark Ã¢mbar, camada de aprendizagem v2) que ensina a auditar e enxugar a prÃ³pria configuraÃ§Ã£o do Claude Code â€” `CLAUDE.md`, skills e hooks â€” pelo mÃ©todo de **ablaÃ§Ã£o**.
 
-**Curso online:** https://inematds.github.io/curso-ablacao/
+**Curso online:** https://linnoff88-dev.github.io/
 
 > Toda linha da sua configuraÃ§Ã£o Ã© **culpada de complexidade atÃ© provar utilidade**.
 > Mas o objetivo nÃ£o Ã© cortar o mÃ¡ximo: Ã© maximizar **qualidade + autonomia + verificabilidade Ã· complexidade**.
@@ -40,7 +40,7 @@ Quatro entregÃ¡veis sobre a sua configuraÃ§Ã£o: (1) relatÃ³rio da skill 
 
 ## Skill que o curso ensina a usar
 
-[`inematds/audit-ablacaocc`](https://github.com/inematds/audit-ablacaocc) â€” skill de diagnÃ³stico (somente leitura) que audita `CLAUDE.md`, skills e hooks, classifica cada instruÃ§Ã£o e propÃµe uma versÃ£o mÃ­nima, sem tocar em nenhum arquivo.
+[`linnoff88-dev/audit-ablacaocc`](https://github.com/linnoff88-dev/audit-ablacaocc) â€” skill de diagnÃ³stico (somente leitura) que audita `CLAUDE.md`, skills e hooks, classifica cada instruÃ§Ã£o e propÃµe uma versÃ£o mÃ­nima, sem tocar em nenhum arquivo.
 
 ## Estrutura de arquivos
 
@@ -49,7 +49,7 @@ curso-ablacao/
 â”œâ”€â”€ index.html                  # landing do curso
 â”œâ”€â”€ assets/
 â”‚   â”œâ”€â”€ learn.css               # camada de aprendizagem (temas, prose, controles)
-â”‚   â”œâ”€â”€ learn.js                # window.INEMA (progresso, dÃºvida, notas, jornada)
+â”‚   â”œâ”€â”€ learn.js                # window.ARCKHÉ (progresso, dÃºvida, notas, jornada)
 â”‚   â””â”€â”€ curso.css               # base v1 + light mode completo
 â”œâ”€â”€ curso/
 â”‚   â”œâ”€â”€ trilha1/  index.html + modulo-1-1.html + modulo-1-2.html
@@ -65,15 +65,15 @@ Sem build, sem backend, sem framework: HTML + Tailwind via CDN + JS inline. Abre
 
 ## CrÃ©ditos
 
-MÃ©todo e visÃ£o: **Boris Cherny** (Anthropic), palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code. Resumos e material de base em [`doc/`](doc/). Curso montado pelo INEMA no formato `formato-curso-v2`.
+MÃ©todo e visÃ£o: **Boris Cherny** (Anthropic), palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code. Resumos e material de base em [`doc/`](doc/). Curso montado pelo ARCKHÉ no formato `formato-curso-v2`.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/234-auditoria-de-ablacao-enxugue-seu-claude-code-sem-perder-qualidade/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/234-auditoria-de-ablacao-enxugue-seu-claude-code-sem-perder-qualidade/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 
