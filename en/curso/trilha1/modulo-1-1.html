@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>Module 1.1 â€” Configuration Ages | Ablation Audit</title>
+<meta content="ablacao" name="ARCKHê-course"/>
+<title>Module 1.1 ê¢â¬â Configuration Ages | Ablation Audit</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -36,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -65,27 +65,27 @@
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <link href="../../../assets/curso.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span>
+<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Why delete</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnose</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Audit</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Prove and maintain</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="My journey" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="My journey" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -102,14 +102,14 @@
 <span class="text-emerald-400">Module 1.1</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="1-1" data-ARCKHê-track="1">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MODULE 1.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§¬ Configuration ages</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â¬ Configuration ages</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-      Every instruction you wrote is the <strong class="text-emerald-400">fixing a specific modelâ€™s weakness</strong>.
-      When the next model no longer has that weakness, the fix doesnâ€™t disappear on its own: it becomes
-      <strong class="text-emerald-400">dead weight</strong> â€” and keeps being reread on every run, forever, until someone deletes it.
+      Every instruction you wrote is the <strong class="text-emerald-400">fixing a specific modelê¢â¬â¢s weakness</strong>.
+      When the next model no longer has that weakness, the fix doesnê¢â¬â¢t disappear on its own: it becomes
+      <strong class="text-emerald-400">dead weight</strong> ê¢â¬â and keeps being reread on every run, forever, until someone deletes it.
     </p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
@@ -120,8 +120,8 @@
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
 <span class="text-sm text-neutral-300 font-semibold">Progress in this module</span>
-<div aria-label="Module 1.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 6</span>
+<div aria-label="Module 1.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="modulo:1-1" role="progressbar">
+<span class="ARCKHê-meter-pct text-emerald-400 font-bold">0%</span><span class="ARCKHê-meter-count text-neutral-400 ml-2">0 of 6</span>
 </div>
 </div>
 </div>
@@ -129,50 +129,50 @@
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHê-toc-pos">1</span> of <span class="ARCKHê-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Understand what Anthropic deleted</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-2">2. See why instructions are a dated fix</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-3">3. See what survived the cut</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Calculate the cost of a zombie line</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Recognize the 6 signs of sediment</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Find 3 legacy instructions in your config</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Understand what Anthropic deleted</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-2">2. See why instructions are a dated fix</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-3">3. See what survived the cut</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Calculate the cost of a zombie line</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Recognize the 6 signs of sediment</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Find 3 legacy instructions in your config</a></li>
 </ul>
 </nav>
-<main class="ARCKHÉ-prose" id="conteudo">
+<main class="ARCKHê-prose" id="conteudo">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">Understand what Anthropic deleted</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t1-p1">
       Boris Cherny created Claude Code at Anthropic. During a talk at
-      <strong class="text-emerald-400">Y Combinator</strong> â€” recorded one day after the Opus 5 launch â€” he shared
+      <strong class="text-emerald-400">Y Combinator</strong> ê¢â¬â recorded one day after the Opus 5 launch ê¢â¬â he shared
       something that sounds strange to people who carefully manage their own configuration: the
       <strong class="text-emerald-400">harness</strong> of Claude Code is never ready. And with Opus 5, the team
       removed <strong class="text-emerald-400">more than 80% of the system prompt</strong>.
     </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> New here? Three words before you continue</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> New here? Three words before you continue</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-neutral-100">Harness:</strong> the â€œharnessâ€ around the modelâ€”the program that decides which tools it has, how it calls them, and what it reads before responding. Claude Code is a harness; its configuration is the harness that <em>you</em> wrote.</li>
+<li><strong class="text-neutral-100">Harness:</strong> the ê¢â¬Åharnessê¢â¬Â around the modelê¢â¬âthe program that decides which tools it has, how it calls them, and what it reads before responding. Claude Code is a harness; its configuration is the harness that <em>you</em> wrote.</li>
 <li><strong class="text-neutral-100">System prompt:</strong> the fixed text the product sends to the model <em>before</em> of your question, on every run. Your <code class="text-emerald-400">CLAUDE.md</code> is your personal system prompt.</li>
-<li><strong class="text-neutral-100">Ablation:</strong> search termâ€”you <em>remove</em> a way to measure its impact. This is the method that gives this course its name.</li>
+<li><strong class="text-neutral-100">Ablation:</strong> search termê¢â¬âyou <em>remove</em> a way to measure its impact. This is the method that gives this course its name.</li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t1-p2">
       The reason is simple and uncomfortable: every model is different. An instruction written for the model from three months
-      ago may have no effect at all on the next one. Thatâ€™s why, with every release, the team changes four things.
+      ago may have no effect at all on the next one. Thatê¢â¬â¢s why, with every release, the team changes four things.
     </p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Rewrite the system prompt</h4><p class="text-neutral-300 text-sm">This isnâ€™t fine-tuning: itâ€™s a major rewrite with every model release.</p>
+<h4 class="font-semibold text-white mb-2">Rewrite the system prompt</h4><p class="text-neutral-300 text-sm">This isnê¢â¬â¢t fine-tuning: itê¢â¬â¢s a major rewrite with every model release.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -184,41 +184,41 @@
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Rewrite each toolâ€™s prompt</h4><p class="text-neutral-300 text-sm">Every tool has its own little instruction textâ€”and it gets old just the same.</p>
+<h4 class="font-semibold text-white mb-2">Rewrite each toolê¢â¬â¢s prompt</h4><p class="text-neutral-300 text-sm">Every tool has its own little instruction textê¢â¬âand it gets old just the same.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">They discontinue tools and remove parts of the harness</h4><p class="text-neutral-300 text-sm">The entire codebase goes. Nobody treats the harness as an asset â€” they treat it as scaffolding.</p>
+<h4 class="font-semibold text-white mb-2">They discontinue tools and remove parts of the harness</h4><p class="text-neutral-300 text-sm">The entire codebase goes. Nobody treats the harness as an asset ê¢â¬â they treat it as scaffolding.</p>
 </div>
 </div>
 </div>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> The question that opens the course</h3>
+<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> The question that opens the course</h3>
 <p class="text-neutral-300">
-        If whoever <em>builds</em> the product rewrites everything with each model, so why would your configuration â€” written over
-        months, stacked up line by line, never reviewed â€” still be valid? It's not that it's wrong.
+        If whoever <em>builds</em> the product rewrites everything with each model, so why would your configuration ê¢â¬â written over
+        months, stacked up line by line, never reviewed ê¢â¬â still be valid? It's not that it's wrong.
         It's that it was written for a model that no longer exists.
       </p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">See why an instruction is a dated fix</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t2-p1">
       Boris was explicit about what was cut: much of the old prompt existed only to
-      <strong class="text-emerald-400">correct behaviors the model should know how to perform on its ownâ€”but didnâ€™t</strong>.
-      â€œAlways read the file before editing.â€ â€œDonâ€™t stop halfway through the task.â€ â€œCheck that the test passed.â€
+      <strong class="text-emerald-400">correct behaviors the model should know how to perform on its ownê¢â¬âbut didnê¢â¬â¢t</strong>.
+      ê¢â¬ÅAlways read the file before editing.ê¢â¬Â ê¢â¬ÅDonê¢â¬â¢t stop halfway through the task.ê¢â¬Â ê¢â¬ÅCheck that the test passed.ê¢â¬Â
       Each of these lines was written because, one day, a model failed at that. Opus 5 does it on its own.
       So those lines became dead weight.
     </p>
@@ -230,18 +230,18 @@
 <marker id="m11-tl-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#m11-tl-grid)" height="300" width="1000" x="0" y="0"></rect>
-<path d="M40,250 L960,250" marker-end="url(#m11-tl-ah)" opacity="0.35" stroke="#34d399" stroke-width="1.6"></path><text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="285">time Â· model releases</text>
+<path d="M40,250 L960,250" marker-end="url(#m11-tl-ah)" opacity="0.35" stroke="#34d399" stroke-width="1.6"></path><text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="285">time êÂ· model releases</text>
 <g fill="none" opacity="0.6" stroke="#34d399" stroke-width="1.8">
 <path d="M290,110 L358,110" marker-end="url(#m11-tl-ah)"></path>
 <path d="M622,110 L690,110" marker-end="url(#m11-tl-ah)"></path>
 </g>
 <g font-family="Inter,sans-serif" font-size="13">
-<rect fill="#0e2018" height="96" rx="14" stroke="#34d399" stroke-width="2" width="244" x="46" y="62"></rect><text fill="#34d399" font-weight="600" text-anchor="middle" x="168" y="92">1 Â· the instruction is created</text>
+<rect fill="#0e2018" height="96" rx="14" stroke="#34d399" stroke-width="2" width="244" x="46" y="62"></rect><text fill="#34d399" font-weight="600" text-anchor="middle" x="168" y="92">1 êÂ· the instruction is created</text>
 <text fill="#a7f3d0" font-size="12" text-anchor="middle" x="168" y="116">an old model stumbles</text><text fill="#a7f3d0" font-size="12" text-anchor="middle" x="168" y="136">you write the fix</text>
-<rect fill="#0e1b26" height="96" rx="14" stroke="#38bdf8" stroke-width="2" width="244" x="378" y="62"></rect><text fill="#38bdf8" font-weight="600" text-anchor="middle" x="500" y="92">2 Â· the model changes</text>
+<rect fill="#0e1b26" height="96" rx="14" stroke="#38bdf8" stroke-width="2" width="244" x="378" y="62"></rect><text fill="#38bdf8" font-weight="600" text-anchor="middle" x="500" y="92">2 êÂ· the model changes</text>
 <text fill="#bfe6ff" font-size="12" text-anchor="middle" x="500" y="116">the weakness disappears</text><text fill="#bfe6ff" font-size="12" text-anchor="middle" x="500" y="136">the line continues in the file</text>
 <g filter="url(#m11-tl-glow)"><rect fill="#0e2018" height="96" rx="14" stroke="url(#m11-tl-grad)" stroke-width="2.4" width="244" x="710" y="62"></rect></g>
-<text fill="#34d399" font-weight="600" text-anchor="middle" x="832" y="92">3 Â· became dead weight</text><text fill="#a7f3d0" font-size="12" text-anchor="middle" x="832" y="116">doesnâ€™t fix anything else</text>
+<text fill="#34d399" font-weight="600" text-anchor="middle" x="832" y="92">3 êÂ· became dead weight</text><text fill="#a7f3d0" font-size="12" text-anchor="middle" x="832" y="116">doesnê¢â¬â¢t fix anything else</text>
 <text fill="#a7f3d0" font-size="12" text-anchor="middle" x="832" y="136">and is reread in 100% of runs</text>
 </g>
 <g fill="none" opacity="0.55" stroke="#38bdf8" stroke-dasharray="7 7" stroke-width="1.6">
@@ -256,17 +256,17 @@
 </svg>
 </div>
 <p class="text-xs text-neutral-400 mt-3 mb-8">
-<strong class="text-neutral-300">What to look at:</strong> the line doesnâ€™t change in any of the three panelsâ€”the text
+<strong class="text-neutral-300">What to look at:</strong> the line doesnê¢â¬â¢t change in any of the three panelsê¢â¬âthe text
       is exactly the same as on day 1. What changes is the <em>world around it</em>. Notice the labels at the bottom:
-      useful â†’ inert â†’ pure cost. No event in your editor marks this transition; it happens externally,
-      when a model launches, without telling anyone. Thatâ€™s why dead weight is found only when you deliberately look for it.
+      useful ê¢â â inert ê¢â â pure cost. No event in your editor marks this transition; it happens externally,
+      when a model launches, without telling anyone. Thatê¢â¬â¢s why dead weight is found only when you deliberately look for it.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p2">
-      The change that prompted the cut wasnâ€™t cosmetic. Itâ€™s worth looking at the numbers because they explain why
-      instructions like â€œdonâ€™t give up, keep goingâ€ no longer made sense.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t2-p2">
+      The change that prompted the cut wasnê¢â¬â¢t cosmetic. Itê¢â¬â¢s worth looking at the numbers because they explain why
+      instructions like ê¢â¬Ådonê¢â¬â¢t give up, keep goingê¢â¬Â no longer made sense.
     </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ðŸ“Š</span> What changed in Opus 5, according to the talk</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> What changed in Opus 5, according to the talk</h3>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li><strong class="text-neutral-100">30% on Arc AGI 3.</strong> O <em>Arc AGI</em> is an abstract reasoning test, designed to be hard to memorize. The best previous results ranged from single digits to around 10%.</li>
 <li><strong class="text-neutral-100">Runs for days, weeks, or months.</strong> Combined with automatic mode, the model can sustain a long task without stopping halfway through.</li>
@@ -275,41 +275,41 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ An instruction that still fixes something</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ An instruction that still fixes something</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>"The production database is <code>db-prod-2</code>; never run a migration on it.â€</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>"Deploys in this project are only via git push â€” the cloud dashboard is off-limits."</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>"The source of truth for prices is <code>/data/precos.json</code>, not the README."</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>"The production database is <code>db-prod-2</code>; never run a migration on it.ê¢â¬Â</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>"Deploys in this project are only via git push ê¢â¬â the cloud dashboard is off-limits."</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>"The source of truth for prices is <code>/data/precos.json</code>, not the README."</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Fix the model no longer needs</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Fix the model no longer needs</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Read the entire file before editing."</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Don't make up function names; check that they exist."</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Continue until you finish; don't stop halfway."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Read the entire file before editing."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Don't make up function names; check that they exist."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Continue until you finish; don't stop halfway."</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Learn what survived the cut</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">
-      Cutting 80% isnâ€™t the same as cutting everything. What remained in Claude Code after all the removals
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t3-p1">
+      Cutting 80% isnê¢â¬â¢t the same as cutting everything. What remained in Claude Code after all the removals
       falls into almost entirely four categories: <strong class="text-emerald-400">security</strong>,
       <strong class="text-emerald-400">permissions</strong>, <strong class="text-emerald-400">static analysis</strong>
       and a set of code from <strong class="text-emerald-400">interface</strong>. Look at the list again and look for the pattern.
-      Itâ€™s all the things the model <em>thereâ€™s no way to infer it on your own</em>.
+      Itê¢â¬â¢s all the things the model <em>thereê¢â¬â¢s no way to infer it on your own</em>.
     </p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Horizontal bar representing the old system prompt, divided into two parts: more than eighty percent removed, corresponding to behavior corrections, and less than twenty percent retained. The retained part is highlighted and detailed in four blocks: security, permissions, static analysis, and interface." class="w-full h-auto" role="img" viewbox="0 0 1000 280">
@@ -337,115 +337,115 @@
 </svg>
 </div>
 <p class="text-xs text-neutral-400 mt-3 mb-8">
-<strong class="text-neutral-300">What to look at:</strong> the proportion between the two bands at the topâ€”the huge,
+<strong class="text-neutral-300">What to look at:</strong> the proportion between the two bands at the topê¢â¬âthe huge,
       hatched one is what was removed; the small, lit-up one is what remained. And especially the four blocks below: none of them teaches the model
-      to reason. They all say <em>facts about the world</em> that it canâ€™t figure out by deduction: what is prohibited,
+      to reason. They all say <em>facts about the world</em> that it canê¢â¬â¢t figure out by deduction: what is prohibited,
       who authorizes it, which tool to use to check, and how the output should appear to the person. Use these four as a filter
       when you find yourself asking, "can I cut this?"
     </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">ðŸŽ¯</span> What you never cut on reflex</h3>
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> What you never cut on reflex</h3>
 <p class="text-neutral-300 mb-4">
-        Translating Anthropicâ€™s criterion to your config, hereâ€™s the list of what stays even in an aggressive auditâ€”
+        Translating Anthropicê¢â¬â¢s criterion to your config, hereê¢â¬â¢s the list of what stays even in an aggressive auditê¢â¬â
         because no model, no matter how capable, can guess this:
       </p>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Project identity</strong> â€” what it is, who it's for, and what constraints apply.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Paths and sources of truth</strong> â€” where the correct data lives when there are two candidates.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Branding</strong> â€” name, tone, color, what you never write.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Security and compliance</strong> â€” what must not be touched, who authorizes it, what must not leave the environment.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Interface contracts</strong> â€” formats consumed by another person or system.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Integrations</strong> â€” which service, which account, which key, which endpoint.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Internal conventions</strong> â€” your teamâ€™s agreements that arenâ€™t documented anywhere in the code.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Project identity</strong> ê¢â¬â what it is, who it's for, and what constraints apply.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Paths and sources of truth</strong> ê¢â¬â where the correct data lives when there are two candidates.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Branding</strong> ê¢â¬â name, tone, color, what you never write.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Security and compliance</strong> ê¢â¬â what must not be touched, who authorizes it, what must not leave the environment.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Interface contracts</strong> ê¢â¬â formats consumed by another person or system.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Integrations</strong> ê¢â¬â which service, which account, which key, which endpoint.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Internal conventions</strong> ê¢â¬â your teamê¢â¬â¢s agreements that arenê¢â¬â¢t documented anywhere in the code.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> The one-question test</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> The one-question test</h3>
 <p class="text-neutral-300">
-        For any line, ask: <strong class="text-neutral-100">â€œWould a competent professional, with no context about my world, figure this out on their own by looking at the repository?â€</strong> If the answer is <em>yes</em>,
-        the line is a candidate for removal. If itâ€™s <em>no</em>, itâ€™s contextâ€”and context stays. The entire course is a disciplined way to ask
+        For any line, ask: <strong class="text-neutral-100">ê¢â¬ÅWould a competent professional, with no context about my world, figure this out on their own by looking at the repository?ê¢â¬Â</strong> If the answer is <em>yes</em>,
+        the line is a candidate for removal. If itê¢â¬â¢s <em>no</em>, itê¢â¬â¢s contextê¢â¬âand context stays. The entire course is a disciplined way to ask
         that question without fooling yourself.
       </p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Calculate the cost of a zombie line</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">
-      The most common objection is: â€œSure, itâ€™s obsolete, but it doesnâ€™t get in the wayâ€”leave it there.â€ It does get in the way.
-      A zombie line charges you in four different currencies at once, and you donâ€™t see three of them on your statement.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t4-p1">
+      The most common objection is: ê¢â¬ÅSure, itê¢â¬â¢s obsolete, but it doesnê¢â¬â¢t get in the wayê¢â¬âleave it there.ê¢â¬Â It does get in the way.
+      A zombie line charges you in four different currencies at once, and you donê¢â¬â¢t see three of them on your statement.
       First: a vocabulary clarification. <strong class="text-emerald-400">Context</strong> is everything the model
-      reads before respondingâ€”your config, open files, and conversation history. It's finite and contested.
+      reads before respondingê¢â¬âyour config, open files, and conversation history. It's finite and contested.
     </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— What the zombie line demands</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ What the zombie line demands</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Context burned on EVERY run</strong> â€” even in the ~90% of tasks that have nothing to do with the rule.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Reduced autonomy</strong> â€” the rule closes off better paths the model would have chosen.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Inconsistent behavior</strong> â€” when a rule conflicts with another, the model chooses one and you don't know which.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Institutional fear</strong> â€” nobody deletes it because nobody remembers what it was protecting anymore.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Context burned on EVERY run</strong> ê¢â¬â even in the ~90% of tasks that have nothing to do with the rule.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Reduced autonomy</strong> ê¢â¬â the rule closes off better paths the model would have chosen.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Inconsistent behavior</strong> ê¢â¬â when a rule conflicts with another, the model chooses one and you don't know which.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Institutional fear</strong> ê¢â¬â nobody deletes it because nobody remembers what it was protecting anymore.</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ What you gain by cutting</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ What you gain by cutting</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Free context</strong> for what matters in that specific task.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Best permitted route</strong> â€” the model handles it its own way, which is sometimes better than yours.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Predictable behavior</strong> â€” fewer rules, less chance of silent contradiction.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Auditable config</strong> â€” you can say why each remaining line survived.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Free context</strong> for what matters in that specific task.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Best permitted route</strong> ê¢â¬â the model handles it its own way, which is sometimes better than yours.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Predictable behavior</strong> ê¢â¬â fewer rules, less chance of silent contradiction.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Auditable config</strong> ê¢â¬â you can say why each remaining line survived.</span></li>
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t4-p2">
       Notice the detail that makes the cost compound rather than grow linearly: the rule is read in <em>100%</em> of runs,
       but it applies to only a small fraction of them. A deploy instruction gets reread when you ask to rename a
-      variable, when you ask for a log summary, when you ask for a test. It never goes quietâ€”it just becomes invisible.
+      variable, when you ask for a log summary, when you ask for a test. It never goes quietê¢â¬âit just becomes invisible.
     </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> The rough calculation thatâ€™s enough</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> The rough calculation thatê¢â¬â¢s enough</h3>
 <p class="text-neutral-300">
         One <code class="text-emerald-400">CLAUDE.md</code> of 300 lines gets included in full with every request you make.
-        If 200 of those lines apply only to rare situations, youâ€™re paying a 200-line tax on every
-        â€œrename this functionâ€ request. The painful cost isnâ€™t moneyâ€”itâ€™s attention: what matters for that task
-        competes for space with what doesnâ€™t.
+        If 200 of those lines apply only to rare situations, youê¢â¬â¢re paying a 200-line tax on every
+        ê¢â¬Årename this functionê¢â¬Â request. The painful cost isnê¢â¬â¢t moneyê¢â¬âitê¢â¬â¢s attention: what matters for that task
+        competes for space with what doesnê¢â¬â¢t.
       </p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Warning: the rule nobody dares to delete</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Warning: the rule nobody dares to delete</h3>
 <p class="text-neutral-300">
         This is the final stage of sediment buildup. The line has been there so long it's become superstition: "I think this
         prevents that weird bug from ages ago." No one knows whether the bug still exists, no one knows whether the line fixes it,
-        and no one wants to be responsible for finding out. <strong class="text-neutral-100">Every rule you canâ€™t explain
-        has already failed the test.</strong> Don't delete on impulseâ€”mark it for testing. That's exactly what
+        and no one wants to be responsible for finding out. <strong class="text-neutral-100">Every rule you canê¢â¬â¢t explain
+        has already failed the test.</strong> Don't delete on impulseê¢â¬âmark it for testing. That's exactly what
         the method in Module 1.2 is for.
       </p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Recognize the 6 symptoms of sediment</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t5-p1">
       Sediment is what settles at the bottom over time, without anyone deciding to put it there.
-      Configuration accumulates sediment the same way. You wonâ€™t audit anything yet â€” thatâ€™s Track 2.
+      Configuration accumulates sediment the same way. You wonê¢â¬â¢t audit anything yet ê¢â¬â thatê¢â¬â¢s Track 2.
       Here, the goal is simply to train your eye: six visible forms of the problem and what each one usually amounts to underneath.
     </p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
@@ -459,14 +459,14 @@
 <tbody class="text-neutral-300">
 <tr class="bg-dark-800/40">
 <td class="px-4 py-3 border-b border-dark-700"><code class="text-emerald-400">CLAUDE.md</code> of 300 lines with dated exceptions</td>
-<td class="px-4 py-3 border-b border-dark-700">Corrections written for models that are no longer in use. Each â€œexcept when...â€ marks a failure that may no longer exist.</td>
+<td class="px-4 py-3 border-b border-dark-700">Corrections written for models that are no longer in use. Each ê¢â¬Åexcept when...ê¢â¬Â marks a failure that may no longer exist.</td>
 </tr>
 <tr>
 <td class="px-4 py-3 border-b border-dark-700">The same rule in the <code class="text-emerald-400">CLAUDE.md</code> and in 3 skills</td>
-<td class="px-4 py-3 border-b border-dark-700">Redundancy. It looks like safety (â€œreinforcing it canâ€™t hurtâ€), but copies diverge over time and redundancy turns into conflict.</td>
+<td class="px-4 py-3 border-b border-dark-700">Redundancy. It looks like safety (ê¢â¬Åreinforcing it canê¢â¬â¢t hurtê¢â¬Â), but copies diverge over time and redundancy turns into conflict.</td>
 </tr>
 <tr class="bg-dark-800/40">
-<td class="px-4 py-3 border-b border-dark-700">400-line skill teaching â€œhow to thinkâ€</td>
+<td class="px-4 py-3 border-b border-dark-700">400-line skill teaching ê¢â¬Åhow to thinkê¢â¬Â</td>
 <td class="px-4 py-3 border-b border-dark-700">Generic reasoning the model already does. A skill should carry <em>procedure from your world</em>, not a way of thinking.</td>
 </tr>
 <tr>
@@ -475,22 +475,22 @@
 </tr>
 <tr class="bg-dark-800/40">
 <td class="px-4 py-3 border-b border-dark-700">Two conflicting rules</td>
-<td class="px-4 py-3 border-b border-dark-700">Conflict. The model picks oneâ€”and you donâ€™t know which one or when. Thatâ€™s why â€œsometimes it gets it right, sometimes it doesnâ€™t.â€</td>
+<td class="px-4 py-3 border-b border-dark-700">Conflict. The model picks oneê¢â¬âand you donê¢â¬â¢t know which one or when. Thatê¢â¬â¢s why ê¢â¬Åsometimes it gets it right, sometimes it doesnê¢â¬â¢t.ê¢â¬Â</td>
 </tr>
 <tr>
 <td class="px-4 py-3">Says nothing <strong class="text-neutral-100">how to check</strong> that turned out right</td>
-<td class="px-4 py-3">The costliest gap of all. Itâ€™s not excess, itâ€™s absence: without verification criteria, the model canâ€™t know whether it finished well.</td>
+<td class="px-4 py-3">The costliest gap of all. Itê¢â¬â¢s not excess, itê¢â¬â¢s absence: without verification criteria, the model canê¢â¬â¢t know whether it finished well.</td>
 </tr>
 </tbody>
 </table>
 </div>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> The sixth symptom is different from the others</h3>
+<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> The sixth symptom is different from the others</h3>
 <p class="text-neutral-300">
-        The first five are <em>too much</em>. The sixth is <em>too little</em> â€” and itâ€™s what costs the most.
+        The first five are <em>too much</em>. The sixth is <em>too little</em> ê¢â¬â and itê¢â¬â¢s what costs the most.
         Boris called verification the most important thing people get wrong: a short prompt with
         a real way for the model to check its own work beats a giant prompt with none.
-        Remember this: ablation auditing isnâ€™t just about cutting. In many configs, the auditâ€™s result is
+        Remember this: ablation auditing isnê¢â¬â¢t just about cutting. In many configs, the auditê¢â¬â¢s result is
         <strong class="text-neutral-100">cut 40% and add one verification line</strong> where there wasn't one.
       </p>
 </div>
@@ -504,60 +504,60 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Find 3 legacy instructions in your config</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">
-      Now letâ€™s move beyond theory. The exercise in this module is a <strong class="text-emerald-400">inventory</strong>, not a cleanup:
-      you wonâ€™t delete anything today. Youâ€™ll just face how much youâ€™re carrying and pick three suspicious lines.
-      Start by measuringâ€”most people are surprised by the number.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t6-p1">
+      Now letê¢â¬â¢s move beyond theory. The exercise in this module is a <strong class="text-emerald-400">inventory</strong>, not a cleanup:
+      you wonê¢â¬â¢t delete anything today. Youê¢â¬â¢ll just face how much youê¢â¬â¢re carrying and pick three suspicious lines.
+      Start by measuringê¢â¬âmost people are surprised by the number.
     </p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ§ª</span> Inventory of the config itself</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objective:</strong> know how many lines you load in every run and locate passages that look like dated exceptions. Copy and run this in your terminal. Nothing here modifies files â€” itâ€™s all read-only.</p>
+<h3 class="text-lg font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> Inventory of the config itself</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objective:</strong> know how many lines you load in every run and locate passages that look like dated exceptions. Copy and run this in your terminal. Nothing here modifies files ê¢â¬â itê¢â¬â¢s all read-only.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300"># 1) Quantas linhas vocÃª carrega em TODA execuÃ§Ã£o?
+<pre class="text-sm text-neutral-300"># 1) Quantas linhas vocêÂª carrega em TODA execuêÂ§êÂ£o?
 wc -l ~/.claude/CLAUDE.md
 
-# 2) E no projeto em que vocÃª estÃ¡ agora?
+# 2) E no projeto em que vocêÂª estêÂ¡ agora?
 wc -l ./CLAUDE.md 2&gt;/dev/null || echo "sem CLAUDE.md de projeto"
 
 # 3) Quantas skills existem, e qual o peso de cada uma?
 ls ~/.claude/skills/
 wc -l ~/.claude/skills/*/SKILL.md | sort -n | tail -20
 
-# 4) Onde estÃ£o as exceÃ§Ãµes datadas (o cheiro mais forte de legado)?
+# 4) Onde estêÂ£o as exceêÂ§êÂµes datadas (o cheiro mais forte de legado)?
 grep -n -iE "20(2[0-9])|antes|antigamente|corrigido em|mudou em|nao esqueca|sempre lembre|nunca esqueca" ~/.claude/CLAUDE.md
 
-# 5) Onde estÃ¡ o microgerenciamento (listas numeradas longas)?
+# 5) Onde estêÂ¡ o microgerenciamento (listas numeradas longas)?
 grep -n -E "^[[:space:]]*[0-9]+\." ~/.claude/CLAUDE.md | head -30
 
-# 6) Qual regra aparece no CLAUDE.md E nas skills (redundÃ¢ncia)?
-grep -rn -iE "sempre|nunca|obrigatorio|obrigatÃ³rio" ~/.claude/CLAUDE.md ~/.claude/skills/ | wc -l</pre>
+# 6) Qual regra aparece no CLAUDE.md E nas skills (redundêÂ¢ncia)?
+grep -rn -iE "sempre|nunca|obrigatorio|obrigatêÂ³rio" ~/.claude/CLAUDE.md ~/.claude/skills/ | wc -l</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-sm text-neutral-300"><strong class="text-emerald-400">How to verify that it worked:</strong> you should finish with
-        three numbers in hand â€” lines of <code class="text-emerald-400">CLAUDE.md</code> global, number of skills, and number of
-        "always/never" occurrences â€” and with at least one numbered line returned by command 4. If command 4 returns nothing,
+        three numbers in hand ê¢â¬â lines of <code class="text-emerald-400">CLAUDE.md</code> global, number of skills, and number of
+        "always/never" occurrences ê¢â¬â and with at least one numbered line returned by command 4. If command 4 returns nothing,
         run it on your skills too: sediment likes to hide there.</p>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">If you use another approach:</strong> replace
-        <code class="text-emerald-400">~/.claude/</code> by <code class="text-emerald-400">&lt;a pasta de config que vocÃª usa&gt;</code>.
-        What matters isnâ€™t the pathâ€”itâ€™s seeing the number.</p>
+        <code class="text-emerald-400">~/.claude/</code> by <code class="text-emerald-400">&lt;a pasta de config que vocêÂª usa&gt;</code>.
+        What matters isnê¢â¬â¢t the pathê¢â¬âitê¢â¬â¢s seeing the number.</p>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t6-p2">
       With the list on screen, choose <strong class="text-emerald-400">three</strong> suspicious excerpts and fill in the table below
-      (in a file, in a notebook, whatever works). The column that hurts is the third one: if you canâ€™t date the line, even
-      approximately, thatâ€™s informationâ€”it means it survived without ever being reevaluated.
+      (in a file, in a notebook, whatever works). The column that hurts is the third one: if you canê¢â¬â¢t date the line, even
+      approximately, thatê¢â¬â¢s informationê¢â¬âit means it survived without ever being reevaluated.
     </p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
@@ -572,57 +572,57 @@ grep -rn -iE "sempre|nunca|obrigatorio|obrigatÃ³rio" ~/.claude/CLAUDE.md ~/.cl
 <tbody class="text-neutral-400">
 <tr class="bg-dark-800/40">
 <td class="px-4 py-3 border-b border-dark-700"><code>CLAUDE.md:42</code></td>
-<td class="px-4 py-3 border-b border-dark-700">"Read the file before editing" â€” prevented blind edits</td>
+<td class="px-4 py-3 border-b border-dark-700">"Read the file before editing" ê¢â¬â prevented blind edits</td>
 <td class="px-4 py-3 border-b border-dark-700">The era when the model edited without reading</td>
-<td class="px-4 py-3 border-b border-dark-700"><span class="text-red-400">Probably not</span> â€” test</td>
+<td class="px-4 py-3 border-b border-dark-700"><span class="text-red-400">Probably not</span> ê¢â¬â test</td>
 </tr>
-<tr><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td></tr>
-<tr class="bg-dark-800/40"><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">â€¦</td></tr>
-<tr><td class="px-4 py-3 text-neutral-600">â€¦</td><td class="px-4 py-3 text-neutral-600">â€¦</td><td class="px-4 py-3 text-neutral-600">â€¦</td><td class="px-4 py-3 text-neutral-600">â€¦</td></tr>
+<tr><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td></tr>
+<tr class="bg-dark-800/40"><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 border-b border-dark-700 text-neutral-600">ê¢â¬Â¦</td></tr>
+<tr><td class="px-4 py-3 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 text-neutral-600">ê¢â¬Â¦</td><td class="px-4 py-3 text-neutral-600">ê¢â¬Â¦</td></tr>
 </tbody>
 </table>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âœ…</span> Exit criterion for this module</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢Åâ¦</span> Exit criterion for this module</h3>
 <p class="text-neutral-300">
-        You can point to <strong class="text-neutral-100">three concrete lines</strong> of your configuration and say, for each one: <em>what it tries to prevent</em> e <em>what period itâ€™s from</em>. Thatâ€™s all. No lines deleted,
-        no decisions made â€” the decision comes after the test, in module 1.2.
+        You can point to <strong class="text-neutral-100">three concrete lines</strong> of your configuration and say, for each one: <em>what it tries to prevent</em> e <em>what period itê¢â¬â¢s from</em>. Thatê¢â¬â¢s all. No lines deleted,
+        no decisions made ê¢â¬â the decision comes after the test, in module 1.2.
       </p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHÉ-check="modulo-1-1#q1">
+<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHê-check="modulo-1-1#q1">
 <p class="font-medium mb-4">Quick check (doesn't block anything): Anthropic cut more than 80% of the system prompt in Opus 5. What was the criterion for what stayed?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">The shorter content remained â€” it was cut for length to fit in context</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">What remained was what the model canâ€™t infer on its own: security, permissions, static analysis, and interface</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">The most recent instructions remained; everything older than six months was deleted</button>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">The shorter content remained ê¢â¬â it was cut for length to fit in context</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">What remained was what the model canê¢â¬â¢t infer on its own: security, permissions, static analysis, and interface</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">The most recent instructions remained; everything older than six months was deleted</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- ============ RESUMO ============ -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ“Œ</span> Module Summary</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸âÅ</span> Module Summary</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">The harness is never finished</strong><span class="text-neutral-400"> â€” system prompts, tools, and tool prompts change with each model; entire sections get deleted.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">An instruction is a dated fix</strong><span class="text-neutral-400"> â€” born from a model's weakness; when the weakness disappears, it becomes dead weight and keeps getting reread.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">What survives is what canâ€™t be inferred</strong><span class="text-neutral-400"> â€” security, permissions, static analysis, interface. In your config: identity, paths, sources of truth, branding, compliance, contracts, integrations, and conventions.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">The cost is cumulative</strong><span class="text-neutral-400"> â€” context burned in 100% of runs, reduced autonomy, inconsistent behavior, and the rule nobody dares to delete.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">Six symptoms of sediment</strong><span class="text-neutral-400"> â€” dated exceptions, a rule in 3 places, a skill that teaches how to think, a 12-step recipe, contradictions, and missing verification.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">Diagnosis before cutting</strong><span class="text-neutral-400"> â€” this module would only inventory. No lines were deleted, and thatâ€™s how it should be.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">The harness is never finished</strong><span class="text-neutral-400"> ê¢â¬â system prompts, tools, and tool prompts change with each model; entire sections get deleted.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">An instruction is a dated fix</strong><span class="text-neutral-400"> ê¢â¬â born from a model's weakness; when the weakness disappears, it becomes dead weight and keeps getting reread.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">What survives is what canê¢â¬â¢t be inferred</strong><span class="text-neutral-400"> ê¢â¬â security, permissions, static analysis, interface. In your config: identity, paths, sources of truth, branding, compliance, contracts, integrations, and conventions.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">The cost is cumulative</strong><span class="text-neutral-400"> ê¢â¬â context burned in 100% of runs, reduced autonomy, inconsistent behavior, and the rule nobody dares to delete.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Six symptoms of sediment</strong><span class="text-neutral-400"> ê¢â¬â dated exceptions, a rule in 3 places, a skill that teaches how to think, a 12-step recipe, contradictions, and missing verification.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Diagnosis before cutting</strong><span class="text-neutral-400"> ê¢â¬â this module would only inventory. No lines were deleted, and thatê¢â¬â¢s how it should be.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-emerald-400 mb-2">Next Module:</h3>
-<p class="text-neutral-300">1.2 â€” The ablation method: delete everything, use it in real work, and restore an instruction only after seeing the same failure repeat.</p>
+<p class="text-neutral-300">1.2 ê¢â¬â The ablation method: delete everything, use it in real work, and restore an instruction only after seeing the same failure repeat.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to Track</a>
-<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-2.html">Next Module â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Back to Track</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-2.html">Next Module ê¢â â</a>
 </div>
 </div>
 </section>
@@ -631,13 +631,13 @@ grep -rn -iE "sempre|nunca|obrigatorio|obrigatÃ³rio" ~/.claude/CLAUDE.md ~/.cl
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Ablation Audit â€” ARCKHÉ Â· 2026</p>
+<p>Ablation Audit ê¢â¬â ARCKHê êÂ· 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </p>
-<p class="text-xs">Method and vision: Boris Cherny (Anthropic) â€” talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p>
+<p class="text-xs">Method and vision: Boris Cherny (Anthropic) ê¢â¬â talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p>
 </div>
 </footer>
 <script>
@@ -662,20 +662,20 @@ grep -rn -iE "sempre|nunca|obrigatorio|obrigatÃ³rio" ~/.claude/CLAUDE.md ~/.cl
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}'); p.theme = dark ? 'ARCKHê-dark' : 'claro'; localStorage.setItem('ARCKHê.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   window.addEventListener('DOMContentLoaded', function () {
-    if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-      ARCKHÉ.registerCheck('modulo-1-1#q1', {
+    if (window.ARCKHê && ARCKHê.registerCheck) {
+      ARCKHê.registerCheck('modulo-1-1#q1', {
         answer: 1,
         explain: {
-          0: 'NÃ£o. O critÃ©rio nÃ£o foi tamanho â€” foi natureza. Havia trechos longos que ficaram (permissÃµes, por exemplo) e trechos curtÃ­ssimos que saÃ­ram, porque eram correÃ§Ãµes de comportamento que o Opus 5 jÃ¡ faz sozinho.',
-          1: 'Isso. O que restou Ã© quase todo seguranÃ§a, permissÃµes, anÃ¡lise estÃ¡tica e um conjunto de cÃ³digo de interface: justamente aquilo que o modelo nÃ£o tem como deduzir sozinho. Na sua config, o equivalente Ã© identidade do projeto, caminhos, fontes de verdade, branding, compliance, contratos de interface, integraÃ§Ãµes e convenÃ§Ãµes internas.',
-          2: 'NÃ£o. Idade sozinha nÃ£o decide nada â€” existe instruÃ§Ã£o antiga que continua sendo a Ãºnica fonte de verdade sobre o seu projeto, e instruÃ§Ã£o recente que jÃ¡ nasceu obsoleta. O que decide Ã© se o modelo consegue inferir aquilo sozinho.'
+          0: 'NêÂ£o. O critêÂ©rio nêÂ£o foi tamanho ê¢â¬â foi natureza. Havia trechos longos que ficaram (permissêÂµes, por exemplo) e trechos curtêÂ­ssimos que saêÂ­ram, porque eram correêÂ§êÂµes de comportamento que o Opus 5 jêÂ¡ faz sozinho.',
+          1: 'Isso. O que restou êÂ© quase todo seguranêÂ§a, permissêÂµes, anêÂ¡lise estêÂ¡tica e um conjunto de cêÂ³digo de interface: justamente aquilo que o modelo nêÂ£o tem como deduzir sozinho. Na sua config, o equivalente êÂ© identidade do projeto, caminhos, fontes de verdade, branding, compliance, contratos de interface, integraêÂ§êÂµes e convenêÂ§êÂµes internas.',
+          2: 'NêÂ£o. Idade sozinha nêÂ£o decide nada ê¢â¬â existe instruêÂ§êÂ£o antiga que continua sendo a êÂºnica fonte de verdade sobre o seu projeto, e instruêÂ§êÂ£o recente que jêÂ¡ nasceu obsoleta. O que decide êÂ© se o modelo consegue inferir aquilo sozinho.'
         }
       });
     }

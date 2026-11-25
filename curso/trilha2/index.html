@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>Trilha 2 â€” Como diagnosticar | Auditoria de AblaÃ§Ã£o</title>
+<meta content="ablacao" name="ARCKHê-course"/>
+<title>Trilha 2 ê¢â¬â Como diagnosticar | Auditoria de AblaêÂ§êÂ£o</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -36,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -65,27 +65,27 @@
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/curso.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Pular para o conteudo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaÃ§Ã£o</span>
+<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaêÂ§êÂ£o</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -96,17 +96,17 @@
 </div>
 </nav>
 <main id="conteudo">
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">TRILHA 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ” Como diagnosticar</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ Como diagnosticar</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-      Como olhar linha por linha e dizer o que fica, o que sai e o que precisa de teste? Esta trilha te dÃ¡
-      a taxonomia â€” 10 categorias, 6 decisÃµes, 7 perguntas â€” e o movimento que mais devolve qualidade:
-      trocar receita de bolo por critÃ©rio e verificaÃ§Ã£o.
+      Como olhar linha por linha e dizer o que fica, o que sai e o que precisa de teste? Esta trilha te dêÂ¡
+      a taxonomia ê¢â¬â 10 categorias, 6 decisêÂµes, 7 perguntas ê¢â¬â e o movimento que mais devolve qualidade:
+      trocar receita de bolo por critêÂ©rio e verificaêÂ§êÂ£o.
     </p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mt-8 mb-6 overflow-hidden">
-<svg aria-label="Funil de triagem: linhas da configuracao entram pela esquerda, passam por uma caixa de sete perguntas em destaque e saem classificadas em seis decisoes â€” KEEP, SIMPLIFY, MOVE, MERGE, TEST e REMOVE. A saida TEST esta marcada em ciano como o destino padrao quando ha duvida." class="w-full h-auto" role="img" viewbox="0 0 1000 280">
+<svg aria-label="Funil de triagem: linhas da configuracao entram pela esquerda, passam por uma caixa de sete perguntas em destaque e saem classificadas em seis decisoes ê¢â¬â KEEP, SIMPLIFY, MOVE, MERGE, TEST e REMOVE. A saida TEST esta marcada em ciano como o destino padrao quando ha duvida." class="w-full h-auto" role="img" viewbox="0 0 1000 280">
 <defs>
 <lineargradient id="t2-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="t2-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -118,9 +118,9 @@
 <text fill="#93c5fd" font-family="Inter,sans-serif" font-size="12.5" x="40" y="34">linhas da sua config</text>
 <g font-family="Inter,sans-serif" font-size="12">
 <rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="50"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="70">"sempre rode os testes"</text>
-<rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="92"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="112">"faÃ§a A, depois B, depois C"</text>
-<rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="134"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="154">"o deploy Ã© via git"</text>
-<rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="176"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="196">"nÃ£o use emoji" (2Ã—)</text>
+<rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="92"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="112">"faêÂ§a A, depois B, depois C"</text>
+<rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="134"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="154">"o deploy êÂ© via git"</text>
+<rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="176"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="196">"nêÂ£o use emoji" (2êâ)</text>
 <rect fill="#0e1622" height="30" opacity="0.9" rx="8" stroke="#60a5fa" stroke-width="1.4" width="176" x="34" y="218"></rect><text fill="#bfdbfe" text-anchor="middle" x="122" y="238">"pense passo a passo"</text>
 </g>
 <g fill="none" opacity="0.5" stroke="#60a5fa" stroke-width="1.6">
@@ -152,25 +152,25 @@
 <rect fill="#0e1622" height="38" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="666" y="200"></rect><text fill="#38bdf8" text-anchor="middle" x="741" y="224">TEST</text>
 <rect fill="#0e1622" height="38" rx="10" stroke="#60a5fa" stroke-width="2" width="150" x="666" y="244"></rect><text fill="#bfdbfe" text-anchor="middle" x="741" y="268">REMOVE</text>
 </g>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12" x="836" y="228">â† na dÃºvida, aqui</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12" x="836" y="228">ê¢â Â na dêÂºvida, aqui</text>
 </svg>
 </div>
 <p class="text-xs text-neutral-400 mt-3 max-w-3xl mb-8">
-<strong class="text-neutral-300">O que olhar:</strong> o funil nÃ£o tem duas saÃ­das ("fica" / "sai") â€” tem seis.
-      A caixa em destaque nÃ£o Ã© a decisÃ£o: sÃ£o as <em>7 perguntas</em>, porque Ã© a pergunta que decide, nÃ£o o gosto.
-      E a saÃ­da marcada em ciano Ã© <strong>TEST</strong>: quando vocÃª nÃ£o consegue responder "o que quebra se sumir?",
-      o destino da linha Ã© o teste de ablaÃ§Ã£o, nunca o KEEP por conforto â€” KEEP sem resposta Ã© sÃ³ medo com cara de critÃ©rio.
+<strong class="text-neutral-300">O que olhar:</strong> o funil nêÂ£o tem duas saêÂ­das ("fica" / "sai") ê¢â¬â tem seis.
+      A caixa em destaque nêÂ£o êÂ© a decisêÂ£o: sêÂ£o as <em>7 perguntas</em>, porque êÂ© a pergunta que decide, nêÂ£o o gosto.
+      E a saêÂ­da marcada em ciano êÂ© <strong>TEST</strong>: quando vocêÂª nêÂ£o consegue responder "o que quebra se sumir?",
+      o destino da linha êÂ© o teste de ablaêÂ§êÂ£o, nunca o KEEP por conforto ê¢â¬â KEEP sem resposta êÂ© sêÂ³ medo com cara de critêÂ©rio.
     </p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">12</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~1h40</div><div class="text-xs text-neutral-400">DuraÃ§Ã£o</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediÃ¡rio</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">2</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">12</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~1h40</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediêÂ¡rio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
 </div>
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
 <span class="text-sm text-neutral-300 font-semibold">Progresso da trilha</span>
-<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:2" role="progressbar"><span class="ARCKHÉ-meter-pct">0%</span> <span class="ARCKHÉ-meter-count">0 de 0</span></div>
+<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:2" role="progressbar"><span class="ARCKHê-meter-pct">0%</span> <span class="ARCKHê-meter-count">0 de 0</span></div>
 </div>
 </div>
 </div>
@@ -181,101 +181,101 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-1">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.1</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ” A taxonomia: o que cada linha Ã©</h3>
-<p class="text-xs text-neutral-400">10 categorias, 6 decisÃµes</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ A taxonomia: o que cada linha êÂ©</h3>
+<p class="text-xs text-neutral-400">10 categorias, 6 decisêÂµes</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.2</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŽ¯ De microgerenciamento a critÃ©rio e verificaÃ§Ã£o</h3>
-<p class="text-xs text-neutral-400">CritÃ©rio vence receita</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Å½Â¯ De microgerenciamento a critêÂ©rio e verificaêÂ§êÂ£o</h3>
+<p class="text-xs text-neutral-400">CritêÂ©rio vence receita</p>
 </a>
 </div>
 </section>
-<h2 class="text-2xl font-bold mb-6">ConteÃºdo detalhado</h2>
+<h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
 <!-- MODULO 2.1 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="modulo-2-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="2-1" data-ARCKHê-track="2" id="modulo-2-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.1</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ” A taxonomia: o que cada linha Ã©</h3>
-<p class="text-neutral-400 text-sm">Classificar cada instruÃ§Ã£o em uma categoria e uma decisÃ£o, com base em 7 perguntas. Na dÃºvida, TEST â€” nunca KEEP por conforto.</p>
-<div class="mt-3"><div aria-label="Progresso do modulo 2.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs" data-ARCKHÉ-meter="modulo:2-1" role="progressbar"><span class="ARCKHÉ-meter-pct text-blue-400 font-bold">0%</span> <span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span></div></div>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ A taxonomia: o que cada linha êÂ©</h3>
+<p class="text-neutral-400 text-sm">Classificar cada instruêÂ§êÂ£o em uma categoria e uma decisêÂ£o, com base em 7 perguntas. Na dêÂºvida, TEST ê¢â¬â nunca KEEP por conforto.</p>
+<div class="mt-3"><div aria-label="Progresso do modulo 2.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-xs" data-ARCKHê-meter="modulo:2-1" role="progressbar"><span class="ARCKHê-meter-pct text-blue-400 font-bold">0%</span> <span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 6</span></div></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ·ï¸</span><div><span class="font-medium">Classifique cada linha em uma das 10 categorias</span><span class="text-neutral-500 text-sm ml-2">- o vocabulÃ¡rio do diagnÃ³stico</span></div>
+<span class="text-lg">ê°Å¸ÂÂ·ê¯Â¸Â</span><div><span class="font-medium">Classifique cada linha em uma das 10 categorias</span><span class="text-neutral-500 text-sm ml-2">- o vocabulêÂ¡rio do diagnêÂ³stico</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Toda instruÃ§Ã£o da sua config cai em uma de dez caixas: CONTEXTO, GUARDRAIL, CRITÃ‰RIO DE QUALIDADE, VERIFICAÃ‡ÃƒO, INTEGRAÃ‡ÃƒO/FERRAMENTA, PROCEDIMENTO REPETÃVEL, MICROGERENCIAMENTO, REDUNDÃ‚NCIA, LEGADO/OBSOLETA e AMBÃGUA/NÃƒO COMPROVADA. "O deploy Ã© via git" Ã© CONTEXTO; "nunca force push na main" Ã© GUARDRAIL; "pense passo a passo" Ã© MICROGERENCIAMENTO.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem nome, toda linha parece igualmente importante â€” e vocÃª acaba defendendo tudo. A categoria Ã© o que separa o que o modelo <em>nÃ£o tem como saber</em> (contexto, integraÃ§Ãµes) do que ele jÃ¡ faz melhor sozinho (microgerenciamento). Ã‰ o passo que torna a auditoria discutÃ­vel com outra pessoa.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Categoria descreve o que a linha <strong>Ã©</strong>, nÃ£o o que fazer com ela. As quatro Ãºltimas (microgerenciamento, redundÃ¢ncia, legado, ambÃ­gua) sÃ£o as suspeitas naturais; as seis primeiras carregam o valor. Uma linha pode ter duas categorias â€” isso jÃ¡ Ã© sinal de que ela precisa ser quebrada em duas.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Toda instruêÂ§êÂ£o da sua config cai em uma de dez caixas: CONTEXTO, GUARDRAIL, CRITêâ°RIO DE QUALIDADE, VERIFICAêâ¡êÆO, INTEGRAêâ¡êÆO/FERRAMENTA, PROCEDIMENTO REPETêÂVEL, MICROGERENCIAMENTO, REDUNDêâNCIA, LEGADO/OBSOLETA e AMBêÂGUA/NêÆO COMPROVADA. "O deploy êÂ© via git" êÂ© CONTEXTO; "nunca force push na main" êÂ© GUARDRAIL; "pense passo a passo" êÂ© MICROGERENCIAMENTO.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem nome, toda linha parece igualmente importante ê¢â¬â e vocêÂª acaba defendendo tudo. A categoria êÂ© o que separa o que o modelo <em>nêÂ£o tem como saber</em> (contexto, integraêÂ§êÂµes) do que ele jêÂ¡ faz melhor sozinho (microgerenciamento). êâ° o passo que torna a auditoria discutêÂ­vel com outra pessoa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Categoria descreve o que a linha <strong>êÂ©</strong>, nêÂ£o o que fazer com ela. As quatro êÂºltimas (microgerenciamento, redundêÂ¢ncia, legado, ambêÂ­gua) sêÂ£o as suspeitas naturais; as seis primeiras carregam o valor. Uma linha pode ter duas categorias ê¢â¬â isso jêÂ¡ êÂ© sinal de que ela precisa ser quebrada em duas.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âš–ï¸</span><div><span class="font-medium">Decida entre as 6 saÃ­das</span><span class="text-neutral-500 text-sm ml-2">- KEEP, SIMPLIFY, MOVE, MERGE, TEST, REMOVE</span></div>
+<span class="text-lg">ê¢Å¡âê¯Â¸Â</span><div><span class="font-medium">Decida entre as 6 saêÂ­das</span><span class="text-neutral-500 text-sm ml-2">- KEEP, SIMPLIFY, MOVE, MERGE, TEST, REMOVE</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Depois da categoria vem a decisÃ£o. KEEP = fica como estÃ¡. SIMPLIFY = fica, mas em metade das palavras. MOVE = estÃ¡ no lugar errado (regra de um projeto na config global, ou vice-versa). MERGE = duas linhas dizem a mesma coisa. TEST = vocÃª nÃ£o sabe, entÃ£o prove por ablaÃ§Ã£o. REMOVE = vocÃª sabe que Ã© peso morto.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A auditoria falha quando sÃ³ existem dois botÃµes, "fica" e "sai" â€” aÃ­ tudo vira "fica". Seis saÃ­das permitem o movimento honesto: a maioria das linhas nÃ£o precisa sumir, precisa encolher, mudar de arquivo ou fundir com a vizinha.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm"><strong>Na dÃºvida, TEST â€” nunca KEEP.</strong> Uma auditoria sem nenhuma linha em TEST quase sempre significa que o autor estÃ¡ protegendo a prÃ³pria config. TEST nÃ£o apaga nada: sÃ³ agenda a prova.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Depois da categoria vem a decisêÂ£o. KEEP = fica como estêÂ¡. SIMPLIFY = fica, mas em metade das palavras. MOVE = estêÂ¡ no lugar errado (regra de um projeto na config global, ou vice-versa). MERGE = duas linhas dizem a mesma coisa. TEST = vocêÂª nêÂ£o sabe, entêÂ£o prove por ablaêÂ§êÂ£o. REMOVE = vocêÂª sabe que êÂ© peso morto.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A auditoria falha quando sêÂ³ existem dois botêÂµes, "fica" e "sai" ê¢â¬â aêÂ­ tudo vira "fica". Seis saêÂ­das permitem o movimento honesto: a maioria das linhas nêÂ£o precisa sumir, precisa encolher, mudar de arquivo ou fundir com a vizinha.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm"><strong>Na dêÂºvida, TEST ê¢â¬â nunca KEEP.</strong> Uma auditoria sem nenhuma linha em TEST quase sempre significa que o autor estêÂ¡ protegendo a prêÂ³pria config. TEST nêÂ£o apaga nada: sêÂ³ agenda a prova.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">â“</span><div><span class="font-medium">FaÃ§a as 7 perguntas por instruÃ§Ã£o</span><span class="text-neutral-500 text-sm ml-2">- a pergunta decide, nÃ£o o gosto</span></div>
+<span class="text-lg">ê¢Ââ</span><div><span class="font-medium">FaêÂ§a as 7 perguntas por instruêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- a pergunta decide, nêÂ£o o gosto</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O que essa linha evita ou garante? O modelo atual ainda precisa dela? Ela diz <em>o que</em> deve acontecer ou dirige <em>como</em> o modelo pensa? EstÃ¡ duplicada em outro lugar? Limita a autonomia sem motivo? Existe forma mais curta? O que quebra se ela sumir?</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Elas transformam uma opiniÃ£o ("acho que isso ajuda") em um registro auditÃ¡vel. A mais discriminante Ã© a terceira: instruÃ§Ã£o que diz <strong>o quÃª</strong> costuma sobreviver; instruÃ§Ã£o que dirige <strong>como pensar</strong> Ã© a que envelheceu junto com o modelo antigo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Anote sempre a pergunta que decidiu e a resposta de "o que quebra se sumir?". Se a resposta for "nÃ£o sei", a decisÃ£o jÃ¡ estÃ¡ tomada: TEST. Esse par â€” pergunta + consequÃªncia â€” Ã© o que a Trilha 4 vai usar como hipÃ³tese do teste A/B/C.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O que essa linha evita ou garante? O modelo atual ainda precisa dela? Ela diz <em>o que</em> deve acontecer ou dirige <em>como</em> o modelo pensa? EstêÂ¡ duplicada em outro lugar? Limita a autonomia sem motivo? Existe forma mais curta? O que quebra se ela sumir?</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Elas transformam uma opiniêÂ£o ("acho que isso ajuda") em um registro auditêÂ¡vel. A mais discriminante êÂ© a terceira: instruêÂ§êÂ£o que diz <strong>o quêÂª</strong> costuma sobreviver; instruêÂ§êÂ£o que dirige <strong>como pensar</strong> êÂ© a que envelheceu junto com o modelo antigo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Anote sempre a pergunta que decidiu e a resposta de "o que quebra se sumir?". Se a resposta for "nêÂ£o sei", a decisêÂ£o jêÂ¡ estêÂ¡ tomada: TEST. Esse par ê¢â¬â pergunta + consequêÂªncia ê¢â¬â êÂ© o que a Trilha 4 vai usar como hipêÂ³tese do teste A/B/C.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”</span><div><span class="font-medium">Proteja o que o modelo nÃ£o infere</span><span class="text-neutral-500 text-sm ml-2">- a lista do que nunca cortar por reflexo</span></div>
+<span class="text-lg">ê°Å¸âÂ</span><div><span class="font-medium">Proteja o que o modelo nêÂ£o infere</span><span class="text-neutral-500 text-sm ml-2">- a lista do que nunca cortar por reflexo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Identidade do projeto, caminhos e fontes de verdade, branding, seguranÃ§a, compliance, contratos de interface, integraÃ§Ãµes e convenÃ§Ãµes internas. Nada disso estÃ¡ nos pesos do modelo: ele nÃ£o tem como adivinhar que seu deploy Ã© por git, que a key mora em tal `.env` ou que a conta de destino do commit muda por repositÃ³rio.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">AblaÃ§Ã£o vira estrago quando alguÃ©m corta por entusiasmo. Esta lista Ã© o freio: sÃ£o as linhas cuja ausÃªncia nÃ£o degrada a qualidade aos poucos â€” quebra de uma vez, e Ã s vezes em produÃ§Ã£o.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Teste rÃ¡pido: se a informaÃ§Ã£o Ã© <em>especÃ­fica do seu mundo</em> e nÃ£o deduzÃ­vel do repositÃ³rio, ela Ã© KEEP (no mÃ¡ximo SIMPLIFY). "NÃ£o cortar" nÃ£o significa "nÃ£o encurtar" â€” contexto verdadeiro tambÃ©m cabe em uma linha.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Identidade do projeto, caminhos e fontes de verdade, branding, seguranêÂ§a, compliance, contratos de interface, integraêÂ§êÂµes e convenêÂ§êÂµes internas. Nada disso estêÂ¡ nos pesos do modelo: ele nêÂ£o tem como adivinhar que seu deploy êÂ© por git, que a key mora em tal `.env` ou que a conta de destino do commit muda por repositêÂ³rio.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">AblaêÂ§êÂ£o vira estrago quando alguêÂ©m corta por entusiasmo. Esta lista êÂ© o freio: sêÂ£o as linhas cuja ausêÂªncia nêÂ£o degrada a qualidade aos poucos ê¢â¬â quebra de uma vez, e êÂ s vezes em produêÂ§êÂ£o.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Teste rêÂ¡pido: se a informaêÂ§êÂ£o êÂ© <em>especêÂ­fica do seu mundo</em> e nêÂ£o deduzêÂ­vel do repositêÂ³rio, ela êÂ© KEEP (no mêÂ¡ximo SIMPLIFY). "NêÂ£o cortar" nêÂ£o significa "nêÂ£o encurtar" ê¢â¬â contexto verdadeiro tambêÂ©m cabe em uma linha.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ§®</span><div><span class="font-medium">Otimize a funÃ§Ã£o certa</span><span class="text-neutral-500 text-sm ml-2">- nÃ£o Ã© "reduzir ao mÃ¡ximo"</span></div>
+<span class="text-lg">ê°Å¸Â§Â®</span><div><span class="font-medium">Otimize a funêÂ§êÂ£o certa</span><span class="text-neutral-500 text-sm ml-2">- nêÂ£o êÂ© "reduzir ao mêÂ¡ximo"</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A funÃ§Ã£o-objetivo da auditoria Ã© maximizar <strong>qualidade + autonomia + verificabilidade Ã· complexidade</strong>. Contagem de linhas aparece sÃ³ no denominador â€” e nunca sozinha.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quem persegue sÃ³ o denominador produz uma config linda e pior: corta a verificaÃ§Ã£o (que era barata e valiosa) junto com o microgerenciamento. Uma auditoria pode legitimamente terminar com a config <em>maior</em>, se o que entrou foi um critÃ©rio de saÃ­da verificÃ¡vel.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Adicionar verificaÃ§Ã£o sobe o numerador. Tirar passo a passo desce o denominador <em>e</em> sobe a autonomia. SÃ£o os dois movimentos de maior retorno â€” e Ã© por isso que o mÃ³dulo 2.2 existe.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A funêÂ§êÂ£o-objetivo da auditoria êÂ© maximizar <strong>qualidade + autonomia + verificabilidade êÂ· complexidade</strong>. Contagem de linhas aparece sêÂ³ no denominador ê¢â¬â e nunca sozinha.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quem persegue sêÂ³ o denominador produz uma config linda e pior: corta a verificaêÂ§êÂ£o (que era barata e valiosa) junto com o microgerenciamento. Uma auditoria pode legitimamente terminar com a config <em>maior</em>, se o que entrou foi um critêÂ©rio de saêÂ­da verificêÂ¡vel.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Adicionar verificaêÂ§êÂ£o sobe o numerador. Tirar passo a passo desce o denominador <em>e</em> sobe a autonomia. SêÂ£o os dois movimentos de maior retorno ê¢â¬â e êÂ© por isso que o mêÂ³dulo 2.2 existe.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ•µï¸</span><div><span class="font-medium">Cace os sinais na sua config</span><span class="text-neutral-500 text-sm ml-2">- onde o peso morto se esconde</span></div>
+<span class="text-lg">ê°Å¸â¢Âµê¯Â¸Â</span><div><span class="font-medium">Cace os sinais na sua config</span><span class="text-neutral-500 text-sm ml-2">- onde o peso morto se esconde</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-1-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">PadrÃµes que aparecem em quase toda config madura: regra duplicada entre `CLAUDE.md` e skills, skill grande demais, excesso de exemplos, formataÃ§Ã£o rÃ­gida sem motivo, exceÃ§Ãµes acumuladas ("exceto quandoâ€¦", trÃªs vezes), contradiÃ§Ãµes entre arquivos, contexto global que sÃ³ serve a duas tarefas â€” e, o mais caro de todos, <strong>verificaÃ§Ãµes ausentes</strong>.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">SÃ£o atalhos de leitura: em vez de reler tudo com a mesma atenÃ§Ã£o, vocÃª varre a config atrÃ¡s desses cinco ou seis cheiros e chega rÃ¡pido nos candidatos. DuplicaÃ§Ã£o e contradiÃ§Ã£o sÃ£o as que mais sabotam na surdina â€” o modelo escolhe uma das duas versÃµes e vocÃª nunca sabe qual.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">O sinal mais caro Ã© o que <em>nÃ£o estÃ¡ lÃ¡</em>. ExceÃ§Ãµes acumuladas sÃ£o fÃ³ssil de um modelo antigo; contradiÃ§Ã£o Ã© bug silencioso; verificaÃ§Ã£o ausente Ã© a instruÃ§Ã£o que faltava para todo o resto funcionar sem babÃ¡.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">PadrêÂµes que aparecem em quase toda config madura: regra duplicada entre `CLAUDE.md` e skills, skill grande demais, excesso de exemplos, formataêÂ§êÂ£o rêÂ­gida sem motivo, exceêÂ§êÂµes acumuladas ("exceto quandoê¢â¬Â¦", trêÂªs vezes), contradiêÂ§êÂµes entre arquivos, contexto global que sêÂ³ serve a duas tarefas ê¢â¬â e, o mais caro de todos, <strong>verificaêÂ§êÂµes ausentes</strong>.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">SêÂ£o atalhos de leitura: em vez de reler tudo com a mesma atenêÂ§êÂ£o, vocêÂª varre a config atrêÂ¡s desses cinco ou seis cheiros e chega rêÂ¡pido nos candidatos. DuplicaêÂ§êÂ£o e contradiêÂ§êÂ£o sêÂ£o as que mais sabotam na surdina ê¢â¬â o modelo escolhe uma das duas versêÂµes e vocêÂª nunca sabe qual.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">O sinal mais caro êÂ© o que <em>nêÂ£o estêÂ¡ lêÂ¡</em>. ExceêÂ§êÂµes acumuladas sêÂ£o fêÂ³ssil de um modelo antigo; contradiêÂ§êÂ£o êÂ© bug silencioso; verificaêÂ§êÂ£o ausente êÂ© a instruêÂ§êÂ£o que faltava para todo o resto funcionar sem babêÂ¡.</p></div>
 </div>
 </div>
 </div>
@@ -286,89 +286,89 @@
 </div>
 </div>
 <!-- MODULO 2.2 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" id="modulo-2-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="2-2" data-ARCKHê-track="2" id="modulo-2-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.2</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸŽ¯ De microgerenciamento a critÃ©rio e verificaÃ§Ã£o</h3>
-<p class="text-neutral-400 text-sm">Pare de roteirizar "faÃ§a A, depois B". Escreva objetivo, guardrails, critÃ©rios de saÃ­da â€” e um jeito real de o modelo conferir o prÃ³prio trabalho.</p>
-<div class="mt-3"><div aria-label="Progresso do modulo 2.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs" data-ARCKHÉ-meter="modulo:2-2" role="progressbar"><span class="ARCKHÉ-meter-pct text-blue-400 font-bold">0%</span> <span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span></div></div>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Å½Â¯ De microgerenciamento a critêÂ©rio e verificaêÂ§êÂ£o</h3>
+<p class="text-neutral-400 text-sm">Pare de roteirizar "faêÂ§a A, depois B". Escreva objetivo, guardrails, critêÂ©rios de saêÂ­da ê¢â¬â e um jeito real de o modelo conferir o prêÂ³prio trabalho.</p>
+<div class="mt-3"><div aria-label="Progresso do modulo 2.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-xs" data-ARCKHê-meter="modulo:2-2" role="progressbar"><span class="ARCKHê-meter-pct text-blue-400 font-bold">0%</span> <span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 6</span></div></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t2-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§¨</span><div><span class="font-medium">ReconheÃ§a a especificaÃ§Ã£o excessiva</span><span class="text-neutral-500 text-sm ml-2">- o erro mais comum de todos</span></div>
+<span class="text-lg">ê°Å¸Â§Â¨</span><div><span class="font-medium">ReconheêÂ§a a especificaêÂ§êÂ£o excessiva</span><span class="text-neutral-500 text-sm ml-2">- o erro mais comum de todos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Dizer ao modelo cada passo do caminho em vez de dizer aonde chegar. "Abra o arquivo, procure a funÃ§Ã£o, edite a linha 12, rode o build, depoisâ€¦" â€” um roteiro que sÃ³ descreve <em>um</em> caminho, o que vocÃª teria seguido.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ o modo de falha nÃºmero um â€” e, curiosamente, mais frequente em quem tem anos de engenharia, porque especificar bem sempre foi virtude. Com modelos antigos o roteiro salvava; com os atuais ele bloqueia a rota melhor que o modelo acharia sozinho.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">O nÃ­vel certo de instruÃ§Ã£o Ã© o que vocÃª daria a um colega competente que acabou de entrar: contexto e critÃ©rio, nÃ£o passo a passo. Se a sua instruÃ§Ã£o nÃ£o sobreviveria a um "por quÃª?", ela Ã© roteiro.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Dizer ao modelo cada passo do caminho em vez de dizer aonde chegar. "Abra o arquivo, procure a funêÂ§êÂ£o, edite a linha 12, rode o build, depoisê¢â¬Â¦" ê¢â¬â um roteiro que sêÂ³ descreve <em>um</em> caminho, o que vocêÂª teria seguido.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° o modo de falha nêÂºmero um ê¢â¬â e, curiosamente, mais frequente em quem tem anos de engenharia, porque especificar bem sempre foi virtude. Com modelos antigos o roteiro salvava; com os atuais ele bloqueia a rota melhor que o modelo acharia sozinho.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">O nêÂ­vel certo de instruêÂ§êÂ£o êÂ© o que vocêÂª daria a um colega competente que acabou de entrar: contexto e critêÂ©rio, nêÂ£o passo a passo. Se a sua instruêÂ§êÂ£o nêÂ£o sobreviveria a um "por quêÂª?", ela êÂ© roteiro.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ”„</span><div><span class="font-medium">Converta receita em critÃ©rio</span><span class="text-neutral-500 text-sm ml-2">- a conversÃ£o canÃ´nica</span></div>
+<span class="text-lg">ê°Å¸ââ</span><div><span class="font-medium">Converta receita em critêÂ©rio</span><span class="text-neutral-500 text-sm ml-2">- a conversêÂ£o canêÂ´nica</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Trocar "faÃ§a A, depois B, depois C" por <strong>"Produza X. Respeite Y. O resultado deve atingir Z. Verifique usando W. Escolha a estratÃ©gia."</strong> Mesma intenÃ§Ã£o, outra forma: o que era sequÃªncia vira alvo mais restriÃ§Ã£o mais prova.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ a reescrita que costuma encolher a instruÃ§Ã£o e melhorar o resultado ao mesmo tempo â€” porque devolve ao modelo a escolha do caminho, mas nÃ£o a escolha do padrÃ£o. VocÃª continua no controle do que importa: o Y e o Z.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Se, ao converter, vocÃª nÃ£o consegue escrever o Z ("o resultado deve atingirâ€¦"), o problema nunca foi o prompt: vocÃª ainda nÃ£o definiu o que quer. E sem o W, a instruÃ§Ã£o volta a depender de vocÃª olhando cada saÃ­da.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Trocar "faêÂ§a A, depois B, depois C" por <strong>"Produza X. Respeite Y. O resultado deve atingir Z. Verifique usando W. Escolha a estratêÂ©gia."</strong> Mesma intenêÂ§êÂ£o, outra forma: o que era sequêÂªncia vira alvo mais restriêÂ§êÂ£o mais prova.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° a reescrita que costuma encolher a instruêÂ§êÂ£o e melhorar o resultado ao mesmo tempo ê¢â¬â porque devolve ao modelo a escolha do caminho, mas nêÂ£o a escolha do padrêÂ£o. VocêÂª continua no controle do que importa: o Y e o Z.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Se, ao converter, vocêÂª nêÂ£o consegue escrever o Z ("o resultado deve atingirê¢â¬Â¦"), o problema nunca foi o prompt: vocêÂª ainda nêÂ£o definiu o que quer. E sem o W, a instruêÂ§êÂ£o volta a depender de vocêÂª olhando cada saêÂ­da.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ§±</span><div><span class="font-medium">Use o template de 6 campos</span><span class="text-neutral-500 text-sm ml-2">- a forma que nÃ£o deixa esquecer nada</span></div>
+<span class="text-lg">ê°Å¸Â§Â±</span><div><span class="font-medium">Use o template de 6 campos</span><span class="text-neutral-500 text-sm ml-2">- a forma que nêÂ£o deixa esquecer nada</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Objetivo (o que produzir) Â· Contexto (o que o modelo nÃ£o infere) Â· Guardrails (o que nunca fazer) Â· CritÃ©rios de qualidade (quando estÃ¡ bom) Â· VerificaÃ§Ã£o (como conferir) Â· Autonomia (o que pode decidir sozinho e quando parar para perguntar).</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Preencher os seis campos expÃµe o buraco na hora. Quase toda instruÃ§Ã£o ruim que vocÃª tem hoje Ã© forte em Objetivo, obesa em passo a passo e <em>vazia</em> em VerificaÃ§Ã£o e Autonomia â€” os dois campos que decidem se vocÃª vai precisar ficar por perto.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Cada campo mapeia direto na taxonomia do mÃ³dulo 2.1: Contexto = CONTEXTO, Guardrails = GUARDRAIL, CritÃ©rios = CRITÃ‰RIO DE QUALIDADE, VerificaÃ§Ã£o = VERIFICAÃ‡ÃƒO. O que nÃ£o cabe em nenhum dos seis campos Ã©, com alta probabilidade, microgerenciamento.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Objetivo (o que produzir) êÂ· Contexto (o que o modelo nêÂ£o infere) êÂ· Guardrails (o que nunca fazer) êÂ· CritêÂ©rios de qualidade (quando estêÂ¡ bom) êÂ· VerificaêÂ§êÂ£o (como conferir) êÂ· Autonomia (o que pode decidir sozinho e quando parar para perguntar).</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Preencher os seis campos expêÂµe o buraco na hora. Quase toda instruêÂ§êÂ£o ruim que vocêÂª tem hoje êÂ© forte em Objetivo, obesa em passo a passo e <em>vazia</em> em VerificaêÂ§êÂ£o e Autonomia ê¢â¬â os dois campos que decidem se vocêÂª vai precisar ficar por perto.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Cada campo mapeia direto na taxonomia do mêÂ³dulo 2.1: Contexto = CONTEXTO, Guardrails = GUARDRAIL, CritêÂ©rios = CRITêâ°RIO DE QUALIDADE, VerificaêÂ§êÂ£o = VERIFICAêâ¡êÆO. O que nêÂ£o cabe em nenhum dos seis campos êÂ©, com alta probabilidade, microgerenciamento.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”¬</span><div><span class="font-medium">Instale a verificaÃ§Ã£o</span><span class="text-neutral-500 text-sm ml-2">- a alavanca que quase todo mundo erra</span></div>
+<span class="text-lg">ê°Å¸âÂ¬</span><div><span class="font-medium">Instale a verificaêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- a alavanca que quase todo mundo erra</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Dar ao modelo um jeito real de conferir o prÃ³prio trabalho. O exemplo de Cherny: reescrever um app Electron em Swift rodando o original numa VM, tirando screenshot dos dois e comparando pixel a pixel, sem parar enquanto nÃ£o batesse. Produzir â†’ observar â†’ comparar â†’ parar.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um prompt curto com verificaÃ§Ã£o vence um prompt gigante sem verificaÃ§Ã£o, e nÃ£o Ã© perto. Sem o passo de comparaÃ§Ã£o, o modelo nÃ£o tem como saber que errou â€” e vocÃª vira o verificador, manualmente, para sempre.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">VerificaÃ§Ã£o boa Ã© <strong>executÃ¡vel por um terceiro</strong>: um comando, um teste, uma comparaÃ§Ã£o, uma checagem de arquivo. "Revise com cuidado" nÃ£o Ã© verificaÃ§Ã£o â€” Ã© torcida. E toda verificaÃ§Ã£o precisa de uma condiÃ§Ã£o de parada explÃ­cita.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Dar ao modelo um jeito real de conferir o prêÂ³prio trabalho. O exemplo de Cherny: reescrever um app Electron em Swift rodando o original numa VM, tirando screenshot dos dois e comparando pixel a pixel, sem parar enquanto nêÂ£o batesse. Produzir ê¢â â observar ê¢â â comparar ê¢â â parar.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um prompt curto com verificaêÂ§êÂ£o vence um prompt gigante sem verificaêÂ§êÂ£o, e nêÂ£o êÂ© perto. Sem o passo de comparaêÂ§êÂ£o, o modelo nêÂ£o tem como saber que errou ê¢â¬â e vocêÂª vira o verificador, manualmente, para sempre.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">VerificaêÂ§êÂ£o boa êÂ© <strong>executêÂ¡vel por um terceiro</strong>: um comando, um teste, uma comparaêÂ§êÂ£o, uma checagem de arquivo. "Revise com cuidado" nêÂ£o êÂ© verificaêÂ§êÂ£o ê¢â¬â êÂ© torcida. E toda verificaêÂ§êÂ£o precisa de uma condiêÂ§êÂ£o de parada explêÂ­cita.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸš€</span><div><span class="font-medium">Mire acima do teto</span><span class="text-neutral-500 text-sm ml-2">- e reteste os fracassos antigos</span></div>
+<span class="text-lg">ê°Å¸Å¡â¬</span><div><span class="font-medium">Mire acima do teto</span><span class="text-neutral-500 text-sm ml-2">- e reteste os fracassos antigos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Dar ao modelo uma tarefa um pouco mais difÃ­cil do que parece confortÃ¡vel â€” e guardar uma lista dos pedidos que falharam, para rodÃ¡-la de novo a cada modelo novo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A maior parte das instruÃ§Ãµes defensivas da sua config existe por causa de um fracasso que hoje nÃ£o acontece mais. Sem reteste, vocÃª nunca descobre â€” e continua pagando complexidade por um problema resolvido hÃ¡ dois modelos.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Isto Ã© ciÃªncia empÃ­rica, nÃ£o teÃ³rica: nÃ£o existe truque secreto, existe tarefa difÃ­cil â†’ meio de verificar â†’ observar onde trava â†’ corrigir <em>aquilo</em> â†’ repetir. A lista de fracassos antigos Ã© o seu benchmark pessoal, e Ã© ela que alimenta o ciclo da Trilha 4.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Dar ao modelo uma tarefa um pouco mais difêÂ­cil do que parece confortêÂ¡vel ê¢â¬â e guardar uma lista dos pedidos que falharam, para rodêÂ¡-la de novo a cada modelo novo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A maior parte das instruêÂ§êÂµes defensivas da sua config existe por causa de um fracasso que hoje nêÂ£o acontece mais. Sem reteste, vocêÂª nunca descobre ê¢â¬â e continua pagando complexidade por um problema resolvido hêÂ¡ dois modelos.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Isto êÂ© ciêÂªncia empêÂ­rica, nêÂ£o teêÂ³rica: nêÂ£o existe truque secreto, existe tarefa difêÂ­cil ê¢â â meio de verificar ê¢â â observar onde trava ê¢â â corrigir <em>aquilo</em> ê¢â â repetir. A lista de fracassos antigos êÂ© o seu benchmark pessoal, e êÂ© ela que alimenta o ciclo da Trilha 4.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">âœï¸</span><div><span class="font-medium">Reescreva a sua pior instruÃ§Ã£o</span><span class="text-neutral-500 text-sm ml-2">- exercÃ­cio em duas versÃµes</span></div>
+<span class="text-lg">ê¢ÅÂê¯Â¸Â</span><div><span class="font-medium">Reescreva a sua pior instruêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- exercêÂ­cio em duas versêÂµes</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-2-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Escolha a instruÃ§Ã£o mais "receita de bolo" da sua config ou de uma skill sua e escreva duas versÃµes ao lado da original: (a) 50% menor, mantendo a intenÃ§Ã£o; (b) mÃ­nima, no template de 6 campos, com um passo de verificaÃ§Ã£o objetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ler sobre conversÃ£o nÃ£o muda nada; fazer uma vez muda. As duas versÃµes lado a lado revelam quanto do texto original era caminho e quanto era critÃ©rio â€” e normalmente a resposta surpreende.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">CritÃ©rio de saÃ­da do exercÃ­cio: a versÃ£o mÃ­nima tem uma verificaÃ§Ã£o que <strong>um terceiro conseguiria executar</strong> sem te perguntar nada. Se precisa de vocÃª para explicar, ainda nÃ£o Ã© verificaÃ§Ã£o. Guarde as trÃªs versÃµes â€” elas viram os braÃ§os A/B/C do teste de ablaÃ§Ã£o.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Escolha a instruêÂ§êÂ£o mais "receita de bolo" da sua config ou de uma skill sua e escreva duas versêÂµes ao lado da original: (a) 50% menor, mantendo a intenêÂ§êÂ£o; (b) mêÂ­nima, no template de 6 campos, com um passo de verificaêÂ§êÂ£o objetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ler sobre conversêÂ£o nêÂ£o muda nada; fazer uma vez muda. As duas versêÂµes lado a lado revelam quanto do texto original era caminho e quanto era critêÂ©rio ê¢â¬â e normalmente a resposta surpreende.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">CritêÂ©rio de saêÂ­da do exercêÂ­cio: a versêÂ£o mêÂ­nima tem uma verificaêÂ§êÂ£o que <strong>um terceiro conseguiria executar</strong> sem te perguntar nada. Se precisa de vocêÂª para explicar, ainda nêÂ£o êÂ© verificaêÂ§êÂ£o. Guarde as trêÂªs versêÂµes ê¢â¬â elas viram os braêÂ§os A/B/C do teste de ablaêÂ§êÂ£o.</p></div>
 </div>
 </div>
 </div>
@@ -379,38 +379,38 @@
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 mt-12">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha1/index.html">â† Trilha anterior: Por que apagar</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha3/index.html">PrÃ³xima trilha: Auditar de verdade â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha1/index.html">ê¢â Â Trilha anterior: Por que apagar</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha3/index.html">PrêÂ³xima trilha: Auditar de verdade ê¢â â</a>
 </div>
 </div>
 </main>
 <div class="modal hidden fixed inset-0 z-50 grid place-items-center p-2 sm:p-4 bg-black/80" id="modal-2-1" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span class="font-semibold">A taxonomia: o que cada linha Ã©</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span class="font-semibold">A taxonomia: o que cada linha êÂ©</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="MÃ³dulo 2.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="MêÂ³dulo 2.1"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 grid place-items-center p-2 sm:p-4 bg-black/80" id="modal-2-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">De microgerenciamento a critÃ©rio e verificaÃ§Ã£o</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">De microgerenciamento a critêÂ©rio e verificaêÂ§êÂ£o</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="MÃ³dulo 2.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="MêÂ³dulo 2.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Auditoria de AblaÃ§Ã£o â€” ARCKHÉ Â· 2026</p>
+<p>Auditoria de AblaêÂ§êÂ£o ê¢â¬â ARCKHê êÂ· 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </p>
-<p class="text-xs">MÃ©todo e visÃ£o: Boris Cherny (Anthropic) â€” palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+<p class="text-xs">MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic) ê¢â¬â palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
 </div>
 </footer>
 <script>
@@ -435,12 +435,12 @@
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}'); p.theme = dark ? 'ARCKHê-dark' : 'claro'; localStorage.setItem('ARCKHê.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
 </script>
 </body>
 </html>

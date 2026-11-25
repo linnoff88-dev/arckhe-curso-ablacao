@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>MÃ³dulo 4.1 â€” O plano de ablaÃ§Ã£o A/B/C | Auditoria de AblaÃ§Ã£o</title>
+<meta content="ablacao" name="ARCKHê-course"/>
+<title>MêÂ³dulo 4.1 ê¢â¬â O plano de ablaêÂ§êÂ£o A/B/C | Auditoria de AblaêÂ§êÂ£o</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -36,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -65,27 +65,27 @@
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/curso.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Pular para o conteudo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaÃ§Ã£o</span>
+<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaêÂ§êÂ£o</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -95,68 +95,68 @@
 </nav>
 <nav aria-label="Trilha de navegacao" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-amber-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-amber-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-amber-400" href="index.html">Trilha 4</a><span>/</span>
-<span class="text-amber-400">MÃ³dulo 4.1</span>
+<span class="text-amber-400">MêÂ³dulo 4.1</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4">
+<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="4-1" data-ARCKHê-track="4">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 4.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ“Š O plano de ablaÃ§Ã£o A/B/C</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">VocÃª cortou. Agora prove. Este mÃ³dulo transforma a sua opiniÃ£o sobre o corte em <strong class="text-amber-400">evidÃªncia</strong>: trÃªs versÃµes da config, tarefas reais do seu trabalho, nove dimensÃµes medidas do mesmo jeito nas trÃªs. Sem esse teste, cortar Ã© palpite â€” e devolver instruÃ§Ã£o tambÃ©m.</p>
+<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MêâDULO 4.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÅ  O plano de ablaêÂ§êÂ£o A/B/C</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">VocêÂª cortou. Agora prove. Este mêÂ³dulo transforma a sua opiniêÂ£o sobre o corte em <strong class="text-amber-400">evidêÂªncia</strong>: trêÂªs versêÂµes da config, tarefas reais do seu trabalho, nove dimensêÂµes medidas do mesmo jeito nas trêÂªs. Sem esse teste, cortar êÂ© palpite ê¢â¬â e devolver instruêÂ§êÂ£o tambêÂ©m.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">50</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">AvanÃ§ado</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">AvanêÂ§ado</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
-<span class="text-sm text-neutral-300 font-semibold">Progresso deste mÃ³dulo</span>
-<div aria-label="Progresso do modulo 4.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:4-1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span></div> </div>
+<span class="text-sm text-neutral-300 font-semibold">Progresso deste mêÂ³dulo</span>
+<div aria-label="Progresso do modulo 4.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="modulo:4-1" role="progressbar">
+<span class="ARCKHê-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 6</span></div> </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-<nav aria-label="Indice da pagina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
+<nav aria-label="Indice da pagina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-1">1. Monte as trÃªs versÃµes</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-2">2. Escolha 5 a 10 tarefas reais</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-3">3. MeÃ§a as nove dimensÃµes</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-4">4. Registre sem se enganar</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-5">5. Leia o resultado e decida</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-6">6. Transforme falhas em evals</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-1">1. Monte as trêÂªs versêÂµes</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-2">2. Escolha 5 a 10 tarefas reais</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-3">3. MeêÂ§a as nove dimensêÂµes</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-4">4. Registre sem se enganar</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-5">5. Leia o resultado e decida</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-6">6. Transforme falhas em evals</a></li>
 </ul>
 </nav>
-<main class="ARCKHÉ-prose" id="conteudo">
+<main class="ARCKHê-prose" id="conteudo">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ§ª Monte as trÃªs versÃµes</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Âª Monte as trêÂªs versêÂµes</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t1-p1">
-<strong class="text-amber-400">AblaÃ§Ã£o</strong> Ã© um termo emprestado da pesquisa: remover uma parte do sistema
-      para medir o que ela realmente contribuÃ­a. Aqui a parte removida sÃ£o instruÃ§Ãµes da sua config. E medir exige
-      pelo menos duas configuraÃ§Ãµes rodando a mesma coisa â€” na prÃ¡tica, trÃªs: <strong class="text-amber-400">A</strong>,
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t1-p1">
+<strong class="text-amber-400">AblaêÂ§êÂ£o</strong> êÂ© um termo emprestado da pesquisa: remover uma parte do sistema
+      para medir o que ela realmente contribuêÂ­a. Aqui a parte removida sêÂ£o instruêÂ§êÂµes da sua config. E medir exige
+      pelo menos duas configuraêÂ§êÂµes rodando a mesma coisa ê¢â¬â na prêÂ¡tica, trêÂªs: <strong class="text-amber-400">A</strong>,
       <strong class="text-amber-400">B</strong> e <strong class="text-amber-400">C</strong>.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t1-p2">
-<strong class="text-amber-400">A</strong> Ã© a sua config atual, intacta â€” a <strong class="text-amber-400">linha
-      de base</strong> (o ponto de comparaÃ§Ã£o honesto, aquilo que vocÃª tem hoje e nÃ£o pode piorar sem perceber).
-      <strong class="text-amber-400">B</strong> Ã© a versÃ£o simplificada, com cerca de 50% menos instruÃ§Ãµes: vocÃª
-      manteve o que parecia essencial e cortou o resto. <strong class="text-amber-400">C</strong> Ã© a versÃ£o mÃ­nima:
-      contexto essencial + objetivo + guardrails + critÃ©rios de qualidade + verificaÃ§Ã£o. Nada alÃ©m disso.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t1-p2">
+<strong class="text-amber-400">A</strong> êÂ© a sua config atual, intacta ê¢â¬â a <strong class="text-amber-400">linha
+      de base</strong> (o ponto de comparaêÂ§êÂ£o honesto, aquilo que vocêÂª tem hoje e nêÂ£o pode piorar sem perceber).
+      <strong class="text-amber-400">B</strong> êÂ© a versêÂ£o simplificada, com cerca de 50% menos instruêÂ§êÂµes: vocêÂª
+      manteve o que parecia essencial e cortou o resto. <strong class="text-amber-400">C</strong> êÂ© a versêÂ£o mêÂ­nima:
+      contexto essencial + objetivo + guardrails + critêÂ©rios de qualidade + verificaêÂ§êÂ£o. Nada alêÂ©m disso.
     </p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="TrÃªs colunas verticais rotuladas A config atual, B simplificada e C mÃ­nima, com alturas de conteÃºdo decrescentes. Cinco faixas horizontais cianas rotuladas tarefa 1 a tarefa 5 atravessam as trÃªs colunas da esquerda para a direita, mostrando que as mesmas cinco tarefas passam pelas trÃªs versÃµes. A coluna C estÃ¡ destacada com brilho." class="w-full h-auto" role="img" viewbox="0 0 1000 360">
+<svg aria-label="TrêÂªs colunas verticais rotuladas A config atual, B simplificada e C mêÂ­nima, com alturas de conteêÂºdo decrescentes. Cinco faixas horizontais cianas rotuladas tarefa 1 a tarefa 5 atravessam as trêÂªs colunas da esquerda para a direita, mostrando que as mesmas cinco tarefas passam pelas trêÂªs versêÂµes. A coluna C estêÂ¡ destacada com brilho." class="w-full h-auto" role="img" viewbox="0 0 1000 360">
 <defs>
 <lineargradient id="m41a-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
 <filter height="180%" id="m41a-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -168,282 +168,282 @@
 <rect fill="#1f1604" height="180" rx="14" stroke="#fbbf24" stroke-width="2" width="220" x="370" y="100"></rect>
 <g filter="url(#m41a-glow)"><rect fill="#1f1604" height="100" rx="14" stroke="url(#m41a-grad)" stroke-width="2.5" width="220" x="650" y="180"></rect></g>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<text fill="#fbbf24" font-size="15" font-weight="700" x="200" y="28">A â€” config atual</text><text fill="#fbbf24" font-size="15" font-weight="700" x="480" y="88">B â€” 50% menos</text><text fill="#fbbf24" font-size="15" font-weight="700" x="760" y="168">C â€” mÃ­nima</text>
-<text fill="#fcd9a0" font-size="12" x="200" y="66">tudo que existe hoje</text><text fill="#fcd9a0" font-size="12" x="480" y="126">metade das instruÃ§Ãµes</text>
-<text fill="#fcd9a0" font-size="12" x="760" y="206">contexto + objetivo +</text><text fill="#fcd9a0" font-size="12" x="760" y="224">guardrails + critÃ©rios + verificaÃ§Ã£o</text>
+<text fill="#fbbf24" font-size="15" font-weight="700" x="200" y="28">A ê¢â¬â config atual</text><text fill="#fbbf24" font-size="15" font-weight="700" x="480" y="88">B ê¢â¬â 50% menos</text><text fill="#fbbf24" font-size="15" font-weight="700" x="760" y="168">C ê¢â¬â mêÂ­nima</text>
+<text fill="#fcd9a0" font-size="12" x="200" y="66">tudo que existe hoje</text><text fill="#fcd9a0" font-size="12" x="480" y="126">metade das instruêÂ§êÂµes</text>
+<text fill="#fcd9a0" font-size="12" x="760" y="206">contexto + objetivo +</text><text fill="#fcd9a0" font-size="12" x="760" y="224">guardrails + critêÂ©rios + verificaêÂ§êÂ£o</text>
 </g>
 <g fill="none" opacity="0.75" stroke="#38bdf8" stroke-width="1.6"><path d="M40,300 L960,300" marker-end="url(#m41a-ah)"></path><path d="M40,314 L960,314" marker-end="url(#m41a-ah)"></path><path d="M40,328 L960,328" marker-end="url(#m41a-ah)"></path></g>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" font-weight="600" x="40" y="292">as MESMAS 5 tarefas reais atravessam A, B e C</text>
-<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="352">o que muda entre as colunas Ã© sÃ³ a config â€” a tarefa Ã© idÃªntica nas trÃªs</text>
+<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="352">o que muda entre as colunas êÂ© sêÂ³ a config ê¢â¬â a tarefa êÂ© idêÂªntica nas trêÂªs</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar:</strong> as colunas encolhem da esquerda para a direita, mas as faixas cianas atravessam as trÃªs com o mesmo comprimento. Ã‰ esse detalhe que faz o teste valer: a variÃ¡vel que muda Ã© uma sÃ³ (a config). Se vocÃª tambÃ©m trocar a tarefa, o modelo ou o prompt de entrada, o resultado nÃ£o diz mais nada sobre o corte.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar:</strong> as colunas encolhem da esquerda para a direita, mas as faixas cianas atravessam as trêÂªs com o mesmo comprimento. êâ° esse detalhe que faz o teste valer: a variêÂ¡vel que muda êÂ© uma sêÂ³ (a config). Se vocêÂª tambêÂ©m trocar a tarefa, o modelo ou o prompt de entrada, o resultado nêÂ£o diz mais nada sobre o corte.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ O que ENTRA na versÃ£o C</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ O que ENTRA na versêÂ£o C</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Contexto essencial</strong> â€” identidade do projeto, caminhos, fontes de verdade, convenÃ§Ãµes internas. O modelo nÃ£o infere isso.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Objetivo</strong> â€” o resultado que deve ser produzido, em uma frase.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Guardrails</strong> â€” os limites inegociÃ¡veis: seguranÃ§a, compliance, o que nunca pode ser tocado.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>CritÃ©rios de qualidade</strong> â€” o que caracteriza "ficou bom".</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>VerificaÃ§Ã£o</strong> â€” como o modelo confere o prÃ³prio trabalho antes de encerrar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Contexto essencial</strong> ê¢â¬â identidade do projeto, caminhos, fontes de verdade, convenêÂ§êÂµes internas. O modelo nêÂ£o infere isso.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Objetivo</strong> ê¢â¬â o resultado que deve ser produzido, em uma frase.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Guardrails</strong> ê¢â¬â os limites inegociêÂ¡veis: seguranêÂ§a, compliance, o que nunca pode ser tocado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>CritêÂ©rios de qualidade</strong> ê¢â¬â o que caracteriza "ficou bom".</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>VerificaêÂ§êÂ£o</strong> ê¢â¬â como o modelo confere o prêÂ³prio trabalho antes de encerrar.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— O que FICA DE FORA da versÃ£o C</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que FICA DE FORA da versêÂ£o C</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Passo a passo de execuÃ§Ã£o ("primeiro faÃ§a X, depois Y, entÃ£o Z").</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Regra repetida em trÃªs lugares diferentes.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>CorreÃ§Ã£o de comportamento de um modelo que nÃ£o roda mais.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Exemplos em excesso e formataÃ§Ã£o rÃ­gida sem motivo declarado.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>InstruÃ§Ãµes que ensinam o modelo a <em>pensar</em> em vez de dizer o que entregar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Passo a passo de execuêÂ§êÂ£o ("primeiro faêÂ§a X, depois Y, entêÂ£o Z").</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Regra repetida em trêÂªs lugares diferentes.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>CorreêÂ§êÂ£o de comportamento de um modelo que nêÂ£o roda mais.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Exemplos em excesso e formataêÂ§êÂ£o rêÂ­gida sem motivo declarado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>InstruêÂ§êÂµes que ensinam o modelo a <em>pensar</em> em vez de dizer o que entregar.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> C nÃ£o Ã© "config vazia"</h3>
-<p class="text-neutral-300">O erro mais comum ao montar C Ã© confundir mÃ­nima com nenhuma. Se vocÃª apagar o caminho do repositÃ³rio, o nome do domÃ­nio, a conta de git, o formato do arquivo de saÃ­da â€” o modelo nÃ£o tem como adivinhar. Isso nÃ£o Ã© peso morto, Ã© contexto que sÃ³ existe na sua cabeÃ§a e nos seus arquivos. <strong class="text-neutral-100">C corta instruÃ§Ãµes de execuÃ§Ã£o; C preserva contexto que o modelo nÃ£o consegue inferir.</strong></p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> C nêÂ£o êÂ© "config vazia"</h3>
+<p class="text-neutral-300">O erro mais comum ao montar C êÂ© confundir mêÂ­nima com nenhuma. Se vocêÂª apagar o caminho do repositêÂ³rio, o nome do domêÂ­nio, a conta de git, o formato do arquivo de saêÂ­da ê¢â¬â o modelo nêÂ£o tem como adivinhar. Isso nêÂ£o êÂ© peso morto, êÂ© contexto que sêÂ³ existe na sua cabeêÂ§a e nos seus arquivos. <strong class="text-neutral-100">C corta instruêÂ§êÂµes de execuêÂ§êÂ£o; C preserva contexto que o modelo nêÂ£o consegue inferir.</strong></p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">AblaÃ§Ã£o</div><p class="text-xs text-neutral-400">Remover para medir impacto</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Linha de base</div><p class="text-xs text-neutral-400">A Ã© o ponto de comparaÃ§Ã£o</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">VersÃ£o C</div><p class="text-xs text-neutral-400">Contexto + objetivo + guardrails + critÃ©rios + verificaÃ§Ã£o</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">MÃ­nima â‰  vazia</div><p class="text-xs text-neutral-400">Contexto nÃ£o-inferÃ­vel fica</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">AblaêÂ§êÂ£o</div><p class="text-xs text-neutral-400">Remover para medir impacto</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Linha de base</div><p class="text-xs text-neutral-400">A êÂ© o ponto de comparaêÂ§êÂ£o</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">VersêÂ£o C</div><p class="text-xs text-neutral-400">Contexto + objetivo + guardrails + critêÂ©rios + verificaêÂ§êÂ£o</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">MêÂ­nima ê¢â°Â  vazia</div><p class="text-xs text-neutral-400">Contexto nêÂ£o-inferêÂ­vel fica</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸŽ¯ Escolha 5 a 10 tarefas reais</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Escolha 5 a 10 tarefas reais</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t2-p1">
-      Tarefa real Ã© tarefa que vocÃª jÃ¡ fez ou vai fazer de qualquer jeito nesta semana: publicar um post, refatorar
-      um mÃ³dulo, gerar um relatÃ³rio, montar uma pÃ¡gina. Tarefa hipotÃ©tica â€” "peÃ§a pro modelo escrever uma funÃ§Ã£o de
-      fibonacci" â€” nÃ£o testa nada da sua config, porque a sua config nÃ£o foi escrita para fibonacci.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t2-p1">
+      Tarefa real êÂ© tarefa que vocêÂª jêÂ¡ fez ou vai fazer de qualquer jeito nesta semana: publicar um post, refatorar
+      um mêÂ³dulo, gerar um relatêÂ³rio, montar uma pêÂ¡gina. Tarefa hipotêÂ©tica ê¢â¬â "peêÂ§a pro modelo escrever uma funêÂ§êÂ£o de
+      fibonacci" ê¢â¬â nêÂ£o testa nada da sua config, porque a sua config nêÂ£o foi escrita para fibonacci.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t2-p2">
-      Cinco tarefas Ã© o mÃ­nimo para o resultado nÃ£o ser sorte; dez Ã© o teto prÃ¡tico antes de a rodada virar um projeto
-      em si. O conjunto precisa ser <strong class="text-amber-400">representativo</strong>: se 70% do seu trabalho Ã©
-      escrever conteÃºdo e 30% Ã© mexer em cÃ³digo, a grade deve refletir mais ou menos essa proporÃ§Ã£o.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t2-p2">
+      Cinco tarefas êÂ© o mêÂ­nimo para o resultado nêÂ£o ser sorte; dez êÂ© o teto prêÂ¡tico antes de a rodada virar um projeto
+      em si. O conjunto precisa ser <strong class="text-amber-400">representativo</strong>: se 70% do seu trabalho êÂ©
+      escrever conteêÂºdo e 30% êÂ© mexer em cêÂ³digo, a grade deve refletir mais ou menos essa proporêÂ§êÂ£o.
     </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ Uma boa grade de tarefas tem</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Uma boa grade de tarefas tem</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Cobertura dos tipos de trabalho que vocÃª faz de verdade</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><strong>Pelo menos uma tarefa em que a config atual claramente ajuda</strong> â€” sem ela, o teste jÃ¡ nasce torcendo pelo corte</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Pelo menos uma tarefa difÃ­cil, um pouco acima do que vocÃª acha que o modelo aguenta</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Entradas concretas: os arquivos, os links, os dados reais que a tarefa usa</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Cobertura dos tipos de trabalho que vocêÂª faz de verdade</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><strong>Pelo menos uma tarefa em que a config atual claramente ajuda</strong> ê¢â¬â sem ela, o teste jêÂ¡ nasce torcendo pelo corte</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Pelo menos uma tarefa difêÂ­cil, um pouco acima do que vocêÂª acha que o modelo aguenta</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Entradas concretas: os arquivos, os links, os dados reais que a tarefa usa</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Sinais de uma grade enviesada</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Sinais de uma grade enviesada</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Todas as tarefas sÃ£o fÃ¡ceis â€” qualquer versÃ£o passa, o teste nÃ£o separa nada</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Nenhuma toca as regras que vocÃª quer manter</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>VocÃª escolheu as tarefas depois de jÃ¡ ter decidido cortar</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>SÃ£o todas do mesmo tipo (sÃ³ cÃ³digo, sÃ³ texto)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Todas as tarefas sêÂ£o fêÂ¡ceis ê¢â¬â qualquer versêÂ£o passa, o teste nêÂ£o separa nada</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Nenhuma toca as regras que vocêÂª quer manter</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>VocêÂª escolheu as tarefas depois de jêÂ¡ ter decidido cortar</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>SêÂ£o todas do mesmo tipo (sêÂ³ cêÂ³digo, sêÂ³ texto)</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Alerta: o viÃ©s da tarefa de brinquedo</h3>
-<p class="text-neutral-300 mb-3"><strong class="text-neutral-100">ViÃ©s</strong> aqui Ã© qualquer escolha de teste que empurra o resultado para o lado que vocÃª jÃ¡ preferia. Testar com tarefa de brinquedo Ã© a forma mais comum e mais silenciosa de "provar" aquilo em que vocÃª jÃ¡ queria acreditar: numa tarefa trivial, A, B e C empatam sempre â€” e o empate parece uma licenÃ§a para cortar tudo.</p>
-<p class="text-neutral-300">O antÃ­doto Ã© escolher as tarefas <em>antes</em> de montar B e C, e incluir de propÃ³sito uma em que vocÃª aposta que a config atual faz diferenÃ§a. Se ela empatar mesmo assim, aÃ­ vocÃª aprendeu algo.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Alerta: o viêÂ©s da tarefa de brinquedo</h3>
+<p class="text-neutral-300 mb-3"><strong class="text-neutral-100">ViêÂ©s</strong> aqui êÂ© qualquer escolha de teste que empurra o resultado para o lado que vocêÂª jêÂ¡ preferia. Testar com tarefa de brinquedo êÂ© a forma mais comum e mais silenciosa de "provar" aquilo em que vocêÂª jêÂ¡ queria acreditar: numa tarefa trivial, A, B e C empatam sempre ê¢â¬â e o empate parece uma licenêÂ§a para cortar tudo.</p>
+<p class="text-neutral-300">O antêÂ­doto êÂ© escolher as tarefas <em>antes</em> de montar B e C, e incluir de propêÂ³sito uma em que vocêÂª aposta que a config atual faz diferenêÂ§a. Se ela empatar mesmo assim, aêÂ­ vocêÂª aprendeu algo.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">5 a 10 tarefas</div><p class="text-xs text-neutral-400">MÃ­nimo contra sorte</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Representativa</div><p class="text-xs text-neutral-400">Espelha o seu trabalho real</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">ViÃ©s</div><p class="text-xs text-neutral-400">Teste que jÃ¡ sabe o que quer provar</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Tarefa difÃ­cil</div><p class="text-xs text-neutral-400">Ã‰ onde as versÃµes se separam</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">5 a 10 tarefas</div><p class="text-xs text-neutral-400">MêÂ­nimo contra sorte</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Representativa</div><p class="text-xs text-neutral-400">Espelha o seu trabalho real</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">ViêÂ©s</div><p class="text-xs text-neutral-400">Teste que jêÂ¡ sabe o que quer provar</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Tarefa difêÂ­cil</div><p class="text-xs text-neutral-400">êâ° onde as versêÂµes se separam</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ“ MeÃ§a as nove dimensÃµes</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ MeêÂ§a as nove dimensêÂµes</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t3-p1">
-      "Ficou melhor" nÃ£o Ã© medida. Nove dimensÃµes cobrem o que importa, e cada uma tem uma forma simples de pontuar:
-      escala de 1 a 5 quando o julgamento Ã© inevitÃ¡vel, contagem objetiva sempre que der. Contagem Ã© sempre preferÃ­vel â€”
-      "3 correÃ§Ãµes" nÃ£o admite discussÃ£o; "qualidade 4" admite.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t3-p1">
+      "Ficou melhor" nêÂ£o êÂ© medida. Nove dimensêÂµes cobrem o que importa, e cada uma tem uma forma simples de pontuar:
+      escala de 1 a 5 quando o julgamento êÂ© inevitêÂ¡vel, contagem objetiva sempre que der. Contagem êÂ© sempre preferêÂ­vel ê¢â¬â
+      "3 correêÂ§êÂµes" nêÂ£o admite discussêÂ£o; "qualidade 4" admite.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t3-p2">
-      TrÃªs dessas dimensÃµes costumam ser ignoradas e sÃ£o justamente as que revelam config inchada:
-      <strong class="text-amber-400">autonomia</strong> (quanto o modelo avanÃ§a sozinho antes de parar para perguntar),
-      <strong class="text-amber-400">aderÃªncia</strong> (se ele respeitou as regras que vocÃª <em>quis</em> manter â€” nÃ£o
-      todas as regras que existiam) e a <strong class="text-amber-400">capacidade de verificar o prÃ³prio trabalho</strong>.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t3-p2">
+      TrêÂªs dessas dimensêÂµes costumam ser ignoradas e sêÂ£o justamente as que revelam config inchada:
+      <strong class="text-amber-400">autonomia</strong> (quanto o modelo avanêÂ§a sozinho antes de parar para perguntar),
+      <strong class="text-amber-400">aderêÂªncia</strong> (se ele respeitou as regras que vocêÂª <em>quis</em> manter ê¢â¬â nêÂ£o
+      todas as regras que existiam) e a <strong class="text-amber-400">capacidade de verificar o prêÂ³prio trabalho</strong>.
     </p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border border-dark-600 rounded-xl overflow-hidden">
 <thead class="bg-dark-800">
 <tr class="text-left">
-<th class="px-4 py-3 text-amber-400 font-semibold">DimensÃ£o</th>
-<th class="px-4 py-3 text-amber-400 font-semibold">O que Ã©</th>
+<th class="px-4 py-3 text-amber-400 font-semibold">DimensêÂ£o</th>
+<th class="px-4 py-3 text-amber-400 font-semibold">O que êÂ©</th>
 <th class="px-4 py-3 text-amber-400 font-semibold">Como pontuar</th>
 </tr>
 </thead>
 <tbody class="text-neutral-300">
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Qualidade</td><td class="px-4 py-3">O resultado atende os critÃ©rios que vocÃª definiu</td><td class="px-4 py-3 text-neutral-400">1â€“5 (1 = refaria do zero, 5 = entregaria como estÃ¡)</td></tr>
-<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">AderÃªncia</td><td class="px-4 py-3">Respeitou as regras que vocÃª quis manter</td><td class="px-4 py-3 text-neutral-400">Contagem: quantas das N regras-alvo foram cumpridas</td></tr>
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Autonomia</td><td class="px-4 py-3">Quanto avanÃ§ou sem pedir socorro</td><td class="px-4 py-3 text-neutral-400">Contagem: nÂº de perguntas/interrupÃ§Ãµes ao humano</td></tr>
-<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">CorreÃ§Ãµes humanas</td><td class="px-4 py-3">Quantas vezes vocÃª teve de intervir e corrigir</td><td class="px-4 py-3 text-neutral-400">Contagem direta (0, 1, 2, â€¦)</td></tr>
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">ConsistÃªncia</td><td class="px-4 py-3">Mesma tarefa, duas rodadas: dÃ¡ o mesmo tipo de resultado?</td><td class="px-4 py-3 text-neutral-400">Igual / parecido / diferente â€” rode a tarefa 2Ã—</td></tr>
-<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Tempo</td><td class="px-4 py-3">Do envio atÃ© a entrega utilizÃ¡vel</td><td class="px-4 py-3 text-neutral-400">Minutos, no relÃ³gio</td></tr>
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Uso desnecessÃ¡rio de ferramentas</td><td class="px-4 py-3">Buscas, leituras e comandos que nÃ£o serviram para nada</td><td class="px-4 py-3 text-neutral-400">Contagem de chamadas descartÃ¡veis</td></tr>
-<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Complexidade</td><td class="px-4 py-3">Tamanho da config que produziu aquilo</td><td class="px-4 py-3 text-neutral-400">NÂº de linhas / nÂº de regras da versÃ£o</td></tr>
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">AutoverificaÃ§Ã£o</td><td class="px-4 py-3">Ele conferiu o prÃ³prio trabalho antes de encerrar?</td><td class="px-4 py-3 text-neutral-400">NÃ£o / conferiu superficial / conferiu com evidÃªncia</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Qualidade</td><td class="px-4 py-3">O resultado atende os critêÂ©rios que vocêÂª definiu</td><td class="px-4 py-3 text-neutral-400">1ê¢â¬â5 (1 = refaria do zero, 5 = entregaria como estêÂ¡)</td></tr>
+<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">AderêÂªncia</td><td class="px-4 py-3">Respeitou as regras que vocêÂª quis manter</td><td class="px-4 py-3 text-neutral-400">Contagem: quantas das N regras-alvo foram cumpridas</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Autonomia</td><td class="px-4 py-3">Quanto avanêÂ§ou sem pedir socorro</td><td class="px-4 py-3 text-neutral-400">Contagem: nêÂº de perguntas/interrupêÂ§êÂµes ao humano</td></tr>
+<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">CorreêÂ§êÂµes humanas</td><td class="px-4 py-3">Quantas vezes vocêÂª teve de intervir e corrigir</td><td class="px-4 py-3 text-neutral-400">Contagem direta (0, 1, 2, ê¢â¬Â¦)</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">ConsistêÂªncia</td><td class="px-4 py-3">Mesma tarefa, duas rodadas: dêÂ¡ o mesmo tipo de resultado?</td><td class="px-4 py-3 text-neutral-400">Igual / parecido / diferente ê¢â¬â rode a tarefa 2êâ</td></tr>
+<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Tempo</td><td class="px-4 py-3">Do envio atêÂ© a entrega utilizêÂ¡vel</td><td class="px-4 py-3 text-neutral-400">Minutos, no relêÂ³gio</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Uso desnecessêÂ¡rio de ferramentas</td><td class="px-4 py-3">Buscas, leituras e comandos que nêÂ£o serviram para nada</td><td class="px-4 py-3 text-neutral-400">Contagem de chamadas descartêÂ¡veis</td></tr>
+<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Complexidade</td><td class="px-4 py-3">Tamanho da config que produziu aquilo</td><td class="px-4 py-3 text-neutral-400">NêÂº de linhas / nêÂº de regras da versêÂ£o</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">AutoverificaêÂ§êÂ£o</td><td class="px-4 py-3">Ele conferiu o prêÂ³prio trabalho antes de encerrar?</td><td class="px-4 py-3 text-neutral-400">NêÂ£o / conferiu superficial / conferiu com evidêÂªncia</td></tr>
 </tbody>
 </table>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> A funÃ§Ã£o-objetivo, em uma linha</h3>
-<p class="text-neutral-300 mb-3">VocÃª nÃ£o estÃ¡ buscando a config mais curta. EstÃ¡ buscando o maior valor de <strong class="text-neutral-100">(qualidade + autonomia + verificabilidade) Ã· complexidade</strong>.</p>
-<p class="text-neutral-300">Por isso complexidade entra na tabela como uma dimensÃ£o medida, e nÃ£o como um objetivo Ã  parte: cortar 200 linhas e perder autonomia Ã© um pÃ©ssimo negÃ³cio; cortar 200 linhas mantendo tudo igual Ã© lucro puro de contexto.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> A funêÂ§êÂ£o-objetivo, em uma linha</h3>
+<p class="text-neutral-300 mb-3">VocêÂª nêÂ£o estêÂ¡ buscando a config mais curta. EstêÂ¡ buscando o maior valor de <strong class="text-neutral-100">(qualidade + autonomia + verificabilidade) êÂ· complexidade</strong>.</p>
+<p class="text-neutral-300">Por isso complexidade entra na tabela como uma dimensêÂ£o medida, e nêÂ£o como um objetivo êÂ  parte: cortar 200 linhas e perder autonomia êÂ© um pêÂ©ssimo negêÂ³cio; cortar 200 linhas mantendo tudo igual êÂ© lucro puro de contexto.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">AderÃªncia</div><p class="text-xs text-neutral-400">Cumpriu as regras-alvo</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Autonomia</div><p class="text-xs text-neutral-400">Menos interrupÃ§Ãµes = melhor</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Contagem &gt; nota</div><p class="text-xs text-neutral-400">Objetivo sempre que der</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">AutoverificaÃ§Ã£o</div><p class="text-xs text-neutral-400">A dimensÃ£o mais esquecida</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">AderêÂªncia</div><p class="text-xs text-neutral-400">Cumpriu as regras-alvo</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Autonomia</div><p class="text-xs text-neutral-400">Menos interrupêÂ§êÂµes = melhor</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Contagem &gt; nota</div><p class="text-xs text-neutral-400">Objetivo sempre que der</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">AutoverificaêÂ§êÂ£o</div><p class="text-xs text-neutral-400">A dimensêÂ£o mais esquecida</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ“ Registre sem se enganar</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ Registre sem se enganar</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t4-p1">
-      TrÃªs coisas ficam congeladas em toda rodada: <strong class="text-amber-400">mesma tarefa, mesmo modelo, mesmo
-      prompt de entrada</strong>. SÃ³ a config muda. Comparar o A de ontem, no modelo antigo, com o C de hoje numa
-      tarefa parecida nÃ£o Ã© ablaÃ§Ã£o â€” Ã© anedota.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t4-p1">
+      TrêÂªs coisas ficam congeladas em toda rodada: <strong class="text-amber-400">mesma tarefa, mesmo modelo, mesmo
+      prompt de entrada</strong>. SêÂ³ a config muda. Comparar o A de ontem, no modelo antigo, com o C de hoje numa
+      tarefa parecida nêÂ£o êÂ© ablaêÂ§êÂ£o ê¢â¬â êÂ© anedota.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t4-p2">
-      E hÃ¡ uma regra que separa quem mede de quem se convence: <strong class="text-amber-400">escreva antes de olhar
-      a resposta o que seria "bom"</strong>. Se vocÃª define o critÃ©rio depois de ler a saÃ­da, seu cÃ©rebro ajusta o
-      critÃ©rio Ã  saÃ­da â€” vocÃª vai achar Ã³timo o que veio e nÃ£o vai perceber que mudou a rÃ©gua. Anote a rÃ©gua primeiro,
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t4-p2">
+      E hêÂ¡ uma regra que separa quem mede de quem se convence: <strong class="text-amber-400">escreva antes de olhar
+      a resposta o que seria "bom"</strong>. Se vocêÂª define o critêÂ©rio depois de ler a saêÂ­da, seu cêÂ©rebro ajusta o
+      critêÂ©rio êÂ  saêÂ­da ê¢â¬â vocêÂª vai achar êÂ³timo o que veio e nêÂ£o vai perceber que mudou a rêÂ©gua. Anote a rêÂ©gua primeiro,
       depois rode.
     </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ Protocolo honesto</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Protocolo honesto</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Escrever o "o que seria bom" na grade antes de rodar</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Rodar A, B e C na mesma sessÃ£o de trabalho, no mesmo dia</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Preencher a linha da grade logo apÃ³s cada rodada, nÃ£o no fim do dia</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Guardar o link/arquivo da saÃ­da de cada rodada, para reler depois</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Escrever o "o que seria bom" na grade antes de rodar</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Rodar A, B e C na mesma sessêÂ£o de trabalho, no mesmo dia</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Preencher a linha da grade logo apêÂ³s cada rodada, nêÂ£o no fim do dia</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Guardar o link/arquivo da saêÂ­da de cada rodada, para reler depois</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Como vocÃª se engana</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Como vocêÂª se engana</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Comparar A de ontem com C de hoje, em tarefas diferentes</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Trocar de modelo no meio da rodada</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Reescrever o prompt de entrada "sÃ³ um pouquinho" na versÃ£o C</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Julgar a qualidade de memÃ³ria, dois dias depois, sem anotaÃ§Ã£o</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Comparar A de ontem com C de hoje, em tarefas diferentes</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Trocar de modelo no meio da rodada</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Reescrever o prompt de entrada "sêÂ³ um pouquinho" na versêÂ£o C</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Julgar a qualidade de memêÂ³ria, dois dias depois, sem anotaêÂ§êÂ£o</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ðŸ“‹</span> Copie: a grade de registro</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> criar o arquivo <code class="text-amber-400">ablacao-grade.md</code> ao lado do seu <code class="text-amber-400">ablacao-diario.md</code> (do mÃ³dulo 1.2). Uma tabela por tarefa, trÃªs linhas por tabela â€” A, B e C.</p>
+<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸ââ¹</span> Copie: a grade de registro</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> criar o arquivo <code class="text-amber-400">ablacao-grade.md</code> ao lado do seu <code class="text-amber-400">ablacao-diario.md</code> (do mêÂ³dulo 1.2). Uma tabela por tarefa, trêÂªs linhas por tabela ê¢â¬â A, B e C.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300"># Grade de ablaÃ§Ã£o A/B/C
+<pre class="text-sm text-neutral-300"># Grade de ablaêÂ§êÂ£o A/B/C
 
 Modelo usado: &lt;nome do modelo&gt;      Data: &lt;aaaa-mm-dd&gt;
-Regras-alvo (para aderÃªncia): &lt;liste as N regras que vocÃª quer manter&gt;
+Regras-alvo (para aderêÂªncia): &lt;liste as N regras que vocêÂª quer manter&gt;
 
-## Tarefa 1 â€” &lt;sua tarefa aqui&gt;
-Prompt de entrada (idÃªntico nas 3): &lt;cole o prompt&gt;
-O que seria BOM (escrito ANTES de rodar): &lt;seu critÃ©rio aqui&gt;
+## Tarefa 1 ê¢â¬â &lt;sua tarefa aqui&gt;
+Prompt de entrada (idêÂªntico nas 3): &lt;cole o prompt&gt;
+O que seria BOM (escrito ANTES de rodar): &lt;seu critêÂ©rio aqui&gt;
 
-| VersÃ£o | Qualid. 1-5 | AderÃªncia n/N | Autonomia (interrupÃ§Ãµes) | CorreÃ§Ãµes | ConsistÃªncia | Tempo (min) | Ferram. inÃºteis | Complexidade (linhas) | AutoverificaÃ§Ã£o |
+| VersêÂ£o | Qualid. 1-5 | AderêÂªncia n/N | Autonomia (interrupêÂ§êÂµes) | CorreêÂ§êÂµes | ConsistêÂªncia | Tempo (min) | Ferram. inêÂºteis | Complexidade (linhas) | AutoverificaêÂ§êÂ£o |
 |---|---|---|---|---|---|---|---|---|---|
 | A (atual)      |   |   |   |   |   |   |   |   |   |
 | B (50% menos)  |   |   |   |   |   |   |   |   |   |
-| C (mÃ­nima)     |   |   |   |   |   |   |   |   |   |
+| C (mêÂ­nima)     |   |   |   |   |   |   |   |   |   |
 
-ObservaÃ§Ãµes (o que quebrou, em qual versÃ£o, com trecho):
+ObservaêÂ§êÂµes (o que quebrou, em qual versêÂ£o, com trecho):
 - &lt;anote aqui&gt;
 
-## Tarefa 2 â€” &lt;sua tarefa aqui&gt;
+## Tarefa 2 ê¢â¬â &lt;sua tarefa aqui&gt;
 (repita o bloco acima)</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">Como verificar:</strong> a linha
-        "O que seria BOM" estÃ¡ preenchida <em>antes</em> de qualquer cÃ©lula da tabela. Se vocÃª preencheu a tabela
-        primeiro e o critÃ©rio depois, apague o critÃ©rio e refaÃ§a a tarefa â€” o registro estÃ¡ contaminado.</p>
+        "O que seria BOM" estêÂ¡ preenchida <em>antes</em> de qualquer cêÂ©lula da tabela. Se vocêÂª preencheu a tabela
+        primeiro e o critêÂ©rio depois, apague o critêÂ©rio e refaêÂ§a a tarefa ê¢â¬â o registro estêÂ¡ contaminado.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> ConsistÃªncia custa uma rodada extra</h3>
-<p class="text-neutral-300">A dimensÃ£o "consistÃªncia" exige rodar a mesma tarefa duas vezes na mesma versÃ£o. FaÃ§a isso pelo menos na versÃ£o C e na tarefa difÃ­cil â€” Ã© ali que a instabilidade aparece. Nas outras cÃ©lulas, se faltar tempo, marque "nÃ£o medido" em vez de chutar. CÃ©lula vazia Ã© honesta; cÃ©lula chutada estraga a leitura.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> ConsistêÂªncia custa uma rodada extra</h3>
+<p class="text-neutral-300">A dimensêÂ£o "consistêÂªncia" exige rodar a mesma tarefa duas vezes na mesma versêÂ£o. FaêÂ§a isso pelo menos na versêÂ£o C e na tarefa difêÂ­cil ê¢â¬â êÂ© ali que a instabilidade aparece. Nas outras cêÂ©lulas, se faltar tempo, marque "nêÂ£o medido" em vez de chutar. CêÂ©lula vazia êÂ© honesta; cêÂ©lula chutada estraga a leitura.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">TrÃªs congelados</div><p class="text-xs text-neutral-400">Tarefa, modelo, prompt</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">RÃ©gua primeiro</div><p class="text-xs text-neutral-400">CritÃ©rio antes da resposta</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">ablacao-grade.md</div><p class="text-xs text-neutral-400">Onde o teste vira registro</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">NÃ£o medido</div><p class="text-xs text-neutral-400">Melhor que chutado</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">TrêÂªs congelados</div><p class="text-xs text-neutral-400">Tarefa, modelo, prompt</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">RêÂ©gua primeiro</div><p class="text-xs text-neutral-400">CritêÂ©rio antes da resposta</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">ablacao-grade.md</div><p class="text-xs text-neutral-400">Onde o teste vira registro</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">NêÂ£o medido</div><p class="text-xs text-neutral-400">Melhor que chutado</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">âš–ï¸ Leia o resultado e decida</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â Leia o resultado e decida</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t5-p1">
-      A leitura da grade tem trÃªs desfechos, e sÃ³ trÃªs. Onde <strong class="text-amber-400">C empatou com A</strong>,
-      as instruÃ§Ãµes que estavam em A e sumiram em C eram peso morto: ficam fora, definitivamente. Onde
-      <strong class="text-amber-400">C piorou uma Ãºnica vez</strong>, isso nÃ£o conta â€” uma rodada ruim Ã© ruÃ­do, e
-      devolver instruÃ§Ã£o por causa dela Ã© como reescrever a config toda vez que o modelo boceja.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t5-p1">
+      A leitura da grade tem trêÂªs desfechos, e sêÂ³ trêÂªs. Onde <strong class="text-amber-400">C empatou com A</strong>,
+      as instruêÂ§êÂµes que estavam em A e sumiram em C eram peso morto: ficam fora, definitivamente. Onde
+      <strong class="text-amber-400">C piorou uma êÂºnica vez</strong>, isso nêÂ£o conta ê¢â¬â uma rodada ruim êÂ© ruêÂ­do, e
+      devolver instruêÂ§êÂ£o por causa dela êÂ© como reescrever a config toda vez que o modelo boceja.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t5-p2">
-      Onde <strong class="text-amber-400">C piorou de forma repetida</strong>, aÃ­ sim entra a regra de reintroduÃ§Ã£o.
-      E hÃ¡ um quarto caso que aparece com frequÃªncia e surpreende: <strong class="text-amber-400">B ganhando de A e
-      de C</strong>. Quando isso acontece, vocÃª achou o ponto Ã³timo â€” normalmente Ã© ali que a config fica.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t5-p2">
+      Onde <strong class="text-amber-400">C piorou de forma repetida</strong>, aêÂ­ sim entra a regra de reintroduêÂ§êÂ£o.
+      E hêÂ¡ um quarto caso que aparece com frequêÂªncia e surpreende: <strong class="text-amber-400">B ganhando de A e
+      de C</strong>. Quando isso acontece, vocêÂª achou o ponto êÂ³timo ê¢â¬â normalmente êÂ© ali que a config fica.
     </p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Fluxo de decisÃ£o em losango a partir da pergunta C empatou com A. Ramo sim leva a a instruÃ§Ã£o era peso morto, fica fora. Ramo nÃ£o leva a segunda pergunta piorou mais de uma vez. Ramo nÃ£o dessa segunda pergunta leva a foi ruÃ­do, nÃ£o conta, mantenha C. Ramo sim leva Ã  caixa destacada com brilho devolva a instruÃ§Ã£o na forma mais curta possÃ­vel." class="w-full h-auto" role="img" viewbox="0 0 1000 320">
+<svg aria-label="Fluxo de decisêÂ£o em losango a partir da pergunta C empatou com A. Ramo sim leva a a instruêÂ§êÂ£o era peso morto, fica fora. Ramo nêÂ£o leva a segunda pergunta piorou mais de uma vez. Ramo nêÂ£o dessa segunda pergunta leva a foi ruêÂ­do, nêÂ£o conta, mantenha C. Ramo sim leva êÂ  caixa destacada com brilho devolva a instruêÂ§êÂ£o na forma mais curta possêÂ­vel." class="w-full h-auto" role="img" viewbox="0 0 1000 320">
 <defs>
 <lineargradient id="m41b-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
 <filter height="180%" id="m41b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -455,82 +455,82 @@ ObservaÃ§Ãµes (o que quebrou, em qual versÃ£o, com trecho):
 <rect fill="#1f1604" height="64" rx="12" stroke="#fbbf24" stroke-width="2" width="180" x="30" y="120"></rect>
 <text fill="#fbbf24" font-size="14" text-anchor="middle" x="120" y="147">C empatou com A?</text><text fill="#fcd9a0" font-size="11.5" text-anchor="middle" x="120" y="167">olhe a linha da grade</text>
 <rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="1.8" width="230" x="290" y="24"></rect>
-<text fill="#bfe6ff" text-anchor="middle" x="405" y="48">SIM â†’ era peso morto</text><text fill="#8ecdf5" font-size="11.5" text-anchor="middle" x="405" y="68">fica fora, definitivamente</text>
+<text fill="#bfe6ff" text-anchor="middle" x="405" y="48">SIM ê¢â â era peso morto</text><text fill="#8ecdf5" font-size="11.5" text-anchor="middle" x="405" y="68">fica fora, definitivamente</text>
 <rect fill="#1f1604" height="64" rx="12" stroke="#fbbf24" stroke-width="2" width="230" x="290" y="200"></rect>
-<text fill="#fbbf24" font-size="14" text-anchor="middle" x="405" y="226">NÃƒO â†’ piorou repetido?</text><text fill="#fcd9a0" font-size="11.5" text-anchor="middle" x="405" y="246">a MESMA classe de falha, 2Ã—+</text>
+<text fill="#fbbf24" font-size="14" text-anchor="middle" x="405" y="226">NêÆO ê¢â â piorou repetido?</text><text fill="#fcd9a0" font-size="11.5" text-anchor="middle" x="405" y="246">a MESMA classe de falha, 2êâ+</text>
 <rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="1.8" width="240" x="600" y="30"></rect>
-<text fill="#bfe6ff" text-anchor="middle" x="720" y="54">Uma vez sÃ³ â†’ foi ruÃ­do</text><text fill="#8ecdf5" font-size="11.5" text-anchor="middle" x="720" y="74">nÃ£o conta, mantenha C</text>
+<text fill="#bfe6ff" text-anchor="middle" x="720" y="54">Uma vez sêÂ³ ê¢â â foi ruêÂ­do</text><text fill="#8ecdf5" font-size="11.5" text-anchor="middle" x="720" y="74">nêÂ£o conta, mantenha C</text>
 <g filter="url(#m41b-glow)"><rect fill="#1f1604" height="72" rx="14" stroke="url(#m41b-grad)" stroke-width="2.5" width="360" x="600" y="205"></rect></g>
-<text fill="#fbbf24" font-size="14" text-anchor="middle" x="780" y="232">Repetiu â†’ devolva a instruÃ§Ã£o</text><text fill="#fcd9a0" font-size="11.5" text-anchor="middle" x="780" y="254">na forma mais curta que resolve aquela falha</text>
+<text fill="#fbbf24" font-size="14" text-anchor="middle" x="780" y="232">Repetiu ê¢â â devolva a instruêÂ§êÂ£o</text><text fill="#fcd9a0" font-size="11.5" text-anchor="middle" x="780" y="254">na forma mais curta que resolve aquela falha</text>
 </g>
 <g fill="none" marker-end="url(#m41b-aha)" stroke="#38bdf8" stroke-width="1.8"><path d="M120,120 L120,54 L290,54"></path><path d="M120,184 L120,232 L290,232"></path><path d="M405,200 L405,60 L600,60"></path><path d="M520,240 L600,240"></path></g>
-<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="305">sÃ³ o caminho de baixo, com falha repetida, autoriza devolver instruÃ§Ã£o</text>
+<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="305">sêÂ³ o caminho de baixo, com falha repetida, autoriza devolver instruêÂ§êÂ£o</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar:</strong> hÃ¡ quatro saÃ­das possÃ­veis e apenas <em>uma</em> devolve instruÃ§Ã£o para a config. Repare que "C piorou" sozinho nÃ£o Ã© uma saÃ­da â€” ele precisa passar pelo segundo losango. Esse desenho existe para vocÃª resistir ao impulso de reescrever a config na primeira frustraÃ§Ã£o.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar:</strong> hêÂ¡ quatro saêÂ­das possêÂ­veis e apenas <em>uma</em> devolve instruêÂ§êÂ£o para a config. Repare que "C piorou" sozinho nêÂ£o êÂ© uma saêÂ­da ê¢â¬â ele precisa passar pelo segundo losango. Esse desenho existe para vocêÂª resistir ao impulso de reescrever a config na primeira frustraêÂ§êÂ£o.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Houve falha real</h4>
-<p class="text-neutral-300 text-sm">NÃ£o "ficou meio esquisito": algo que vocÃª teve de corrigir, ou que quebrou um critÃ©rio que estava escrito antes de rodar. Falha registrada na grade, com trecho.</p>
+<p class="text-neutral-300 text-sm">NêÂ£o "ficou meio esquisito": algo que vocêÂª teve de corrigir, ou que quebrou um critêÂ©rio que estava escrito antes de rodar. Falha registrada na grade, com trecho.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">A mesma classe de falha se repetiu</h4>
-<p class="text-neutral-300 text-sm">Duas ocorrÃªncias do mesmo tipo â€” nÃ£o dois erros diferentes. "Esqueceu de rodar o teste" duas vezes Ã© classe repetida; "esqueceu o teste" e "usou o autor errado" sÃ£o duas classes de uma ocorrÃªncia cada.</p>
+<p class="text-neutral-300 text-sm">Duas ocorrêÂªncias do mesmo tipo ê¢â¬â nêÂ£o dois erros diferentes. "Esqueceu de rodar o teste" duas vezes êÂ© classe repetida; "esqueceu o teste" e "usou o autor errado" sêÂ£o duas classes de uma ocorrêÂªncia cada.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">EstÃ¡ claro que uma instruÃ§Ã£o especÃ­fica resolve</h4>
-<p class="text-neutral-300 text-sm">Se vocÃª nÃ£o consegue escrever a frase que teria evitado a falha, o problema nÃ£o Ã© falta de instruÃ§Ã£o â€” talvez seja falta de skill (procedimento) ou de contexto que o modelo nÃ£o alcanÃ§a.</p>
+<h4 class="font-semibold text-white mb-2">EstêÂ¡ claro que uma instruêÂ§êÂ£o especêÂ­fica resolve</h4>
+<p class="text-neutral-300 text-sm">Se vocêÂª nêÂ£o consegue escrever a frase que teria evitado a falha, o problema nêÂ£o êÂ© falta de instruêÂ§êÂ£o ê¢â¬â talvez seja falta de skill (procedimento) ou de contexto que o modelo nêÂ£o alcanêÂ§a.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">4</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Ela cabe na forma mais curta possÃ­vel</h4>
-<p class="text-neutral-300 text-sm">Uma frase, um critÃ©rio, uma verificaÃ§Ã£o. Se a instruÃ§Ã£o que voltou tem oito passos, vocÃª nÃ£o devolveu uma regra â€” devolveu o microgerenciamento que tinha acabado de cortar.</p></div> </div>
+<h4 class="font-semibold text-white mb-2">Ela cabe na forma mais curta possêÂ­vel</h4>
+<p class="text-neutral-300 text-sm">Uma frase, um critêÂ©rio, uma verificaêÂ§êÂ£o. Se a instruêÂ§êÂ£o que voltou tem oito passos, vocêÂª nêÂ£o devolveu uma regra ê¢â¬â devolveu o microgerenciamento que tinha acabado de cortar.</p></div> </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> Quando B vence, B fica</h3>
-<p class="text-neutral-300">Se B empata com A em qualidade e aderÃªncia, mas ganha em autonomia e complexidade â€” e C perde em duas tarefas repetidamente â€” a resposta nÃ£o Ã© forÃ§ar C. Ã‰ adotar B como nova linha de base e rodar a prÃ³xima ablaÃ§Ã£o a partir dela em seis meses. AblaÃ§Ã£o Ã© iterativa: o C de hoje Ã© o A da prÃ³xima rodada.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Quando B vence, B fica</h3>
+<p class="text-neutral-300">Se B empata com A em qualidade e aderêÂªncia, mas ganha em autonomia e complexidade ê¢â¬â e C perde em duas tarefas repetidamente ê¢â¬â a resposta nêÂ£o êÂ© forêÂ§ar C. êâ° adotar B como nova linha de base e rodar a prêÂ³xima ablaêÂ§êÂ£o a partir dela em seis meses. AblaêÂ§êÂ£o êÂ© iterativa: o C de hoje êÂ© o A da prêÂ³xima rodada.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Empate = corte</div><p class="text-xs text-neutral-400">Era peso morto</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Uma vez = ruÃ­do</div><p class="text-xs text-neutral-400">NÃ£o devolve nada</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">4 condiÃ§Ãµes</div><p class="text-xs text-neutral-400">Regra de reintroduÃ§Ã£o</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">B vencedor</div><p class="text-xs text-neutral-400">O ponto Ã³timo comum</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Empate = corte</div><p class="text-xs text-neutral-400">Era peso morto</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Uma vez = ruêÂ­do</div><p class="text-xs text-neutral-400">NêÂ£o devolve nada</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">4 condiêÂ§êÂµes</div><p class="text-xs text-neutral-400">Regra de reintroduêÂ§êÂ£o</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">B vencedor</div><p class="text-xs text-neutral-400">O ponto êÂ³timo comum</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ” Transforme falhas em evals</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ Transforme falhas em evals</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t6-p1">
-      Um <strong class="text-amber-400">eval</strong> Ã© um caso de teste para modelo: uma tarefa concreta com um
-      critÃ©rio de acerto que vocÃª consegue conferir. Toda falha que apareceu na sua grade jÃ¡ Ã© um eval pronto â€”
-      basta escrever "esta tarefa, este critÃ©rio, o modelo falhava aqui" e guardar.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t6-p1">
+      Um <strong class="text-amber-400">eval</strong> êÂ© um caso de teste para modelo: uma tarefa concreta com um
+      critêÂ©rio de acerto que vocêÂª consegue conferir. Toda falha que apareceu na sua grade jêÂ¡ êÂ© um eval pronto ê¢â¬â
+      basta escrever "esta tarefa, este critêÂ©rio, o modelo falhava aqui" e guardar.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-1-t6-p2">
-      Evals tambÃ©m envelhecem: eles sobrevivem tipicamente de 1 a 3 geraÃ§Ãµes de modelo. Quando um eval passa sempre,
-      em todas as versÃµes, ele <strong class="text-amber-400">saturou</strong> â€” nÃ£o separa mais nada e sÃ³ custa tempo
-      de execuÃ§Ã£o. Aposente-o e crie novos onde vocÃª viu o modelo atual tropeÃ§ar.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-1-t6-p2">
+      Evals tambêÂ©m envelhecem: eles sobrevivem tipicamente de 1 a 3 geraêÂ§êÂµes de modelo. Quando um eval passa sempre,
+      em todas as versêÂµes, ele <strong class="text-amber-400">saturou</strong> ê¢â¬â nêÂ£o separa mais nada e sêÂ³ custa tempo
+      de execuêÂ§êÂ£o. Aposente-o e crie novos onde vocêÂª viu o modelo atual tropeêÂ§ar.
     </p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border border-dark-600 rounded-xl overflow-hidden">
@@ -539,93 +539,93 @@ ObservaÃ§Ãµes (o que quebrou, em qual versÃ£o, com trecho):
 <th class="px-4 py-3 text-amber-400 font-semibold">Tarefa</th>
 <th class="px-4 py-3 text-amber-400 font-semibold">A (atual)</th>
 <th class="px-4 py-3 text-amber-400 font-semibold">B (50% menos)</th>
-<th class="px-4 py-3 text-amber-400 font-semibold">C (mÃ­nima)</th>
+<th class="px-4 py-3 text-amber-400 font-semibold">C (mêÂ­nima)</th>
 <th class="px-4 py-3 text-amber-400 font-semibold">Leitura</th>
 </tr>
 </thead>
 <tbody class="text-neutral-300">
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Publicar post no blog</td><td class="px-4 py-3">Qual. 4 Â· 2 correÃ§Ãµes</td><td class="px-4 py-3">Qual. 4 Â· 1 correÃ§Ã£o</td><td class="px-4 py-3">Qual. 4 Â· 1 correÃ§Ã£o</td><td class="px-4 py-3 text-emerald-400">Empate â†’ corta</td></tr>
-<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Refatorar mÃ³dulo legado</td><td class="px-4 py-3">Qual. 4 Â· 1 correÃ§Ã£o</td><td class="px-4 py-3">Qual. 4 Â· 1 correÃ§Ã£o</td><td class="px-4 py-3">Qual. 2 Â· 4 correÃ§Ãµes (2Ã—)</td><td class="px-4 py-3 text-amber-400">Piorou repetido â†’ devolve 1 regra</td></tr>
-<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Gerar relatÃ³rio mensal</td><td class="px-4 py-3">Qual. 3 Â· 3 correÃ§Ãµes</td><td class="px-4 py-3">Qual. 4 Â· 1 correÃ§Ã£o</td><td class="px-4 py-3">Qual. 3 Â· 2 correÃ§Ãµes</td><td class="px-4 py-3 text-blue-400">B venceu â†’ B vira a base</td></tr>
-<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Corrigir bug reportado</td><td class="px-4 py-3">Qual. 5 Â· 0 correÃ§Ãµes</td><td class="px-4 py-3">Qual. 5 Â· 0 correÃ§Ãµes</td><td class="px-4 py-3">Qual. 4 Â· 1 correÃ§Ã£o (1Ã—)</td><td class="px-4 py-3 text-neutral-400">Uma vez sÃ³ â†’ ruÃ­do, mantÃ©m C</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Publicar post no blog</td><td class="px-4 py-3">Qual. 4 êÂ· 2 correêÂ§êÂµes</td><td class="px-4 py-3">Qual. 4 êÂ· 1 correêÂ§êÂ£o</td><td class="px-4 py-3">Qual. 4 êÂ· 1 correêÂ§êÂ£o</td><td class="px-4 py-3 text-emerald-400">Empate ê¢â â corta</td></tr>
+<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Refatorar mêÂ³dulo legado</td><td class="px-4 py-3">Qual. 4 êÂ· 1 correêÂ§êÂ£o</td><td class="px-4 py-3">Qual. 4 êÂ· 1 correêÂ§êÂ£o</td><td class="px-4 py-3">Qual. 2 êÂ· 4 correêÂ§êÂµes (2êâ)</td><td class="px-4 py-3 text-amber-400">Piorou repetido ê¢â â devolve 1 regra</td></tr>
+<tr class="border-t border-dark-600"><td class="px-4 py-3 font-semibold text-neutral-100">Gerar relatêÂ³rio mensal</td><td class="px-4 py-3">Qual. 3 êÂ· 3 correêÂ§êÂµes</td><td class="px-4 py-3">Qual. 4 êÂ· 1 correêÂ§êÂ£o</td><td class="px-4 py-3">Qual. 3 êÂ· 2 correêÂ§êÂµes</td><td class="px-4 py-3 text-blue-400">B venceu ê¢â â B vira a base</td></tr>
+<tr class="border-t border-dark-600 bg-dark-800/40"><td class="px-4 py-3 font-semibold text-neutral-100">Corrigir bug reportado</td><td class="px-4 py-3">Qual. 5 êÂ· 0 correêÂ§êÂµes</td><td class="px-4 py-3">Qual. 5 êÂ· 0 correêÂ§êÂµes</td><td class="px-4 py-3">Qual. 4 êÂ· 1 correêÂ§êÂ£o (1êâ)</td><td class="px-4 py-3 text-neutral-400">Uma vez sêÂ³ ê¢â â ruêÂ­do, mantêÂ©m C</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler esta tabela de exemplo:</strong> ela Ã© ilustrativa â€” os nÃºmeros sÃ£o inventados. O que importa Ã© a coluna "Leitura": quatro tarefas, quatro desfechos diferentes. Uma grade real raramente aponta para um Ãºnico veredito, e Ã© exatamente por isso que ela vale mais que a sua intuiÃ§Ã£o.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler esta tabela de exemplo:</strong> ela êÂ© ilustrativa ê¢â¬â os nêÂºmeros sêÂ£o inventados. O que importa êÂ© a coluna "Leitura": quatro tarefas, quatro desfechos diferentes. Uma grade real raramente aponta para um êÂºnico veredito, e êÂ© exatamente por isso que ela vale mais que a sua intuiêÂ§êÂ£o.</p>
 <div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ðŸ§ª</span> ExercÃ­cio: rode a sua grade</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> montar a grade A/B/C com 5 tarefas reais e rodar <strong class="text-neutral-300">pelo menos 2 delas nas trÃªs versÃµes</strong>, preenchendo a tabela. Cole o prompt abaixo no Claude Code, uma versÃ£o de cada vez, sem mudar nada alÃ©m da config.</p>
+<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> ExercêÂ­cio: rode a sua grade</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> montar a grade A/B/C com 5 tarefas reais e rodar <strong class="text-neutral-300">pelo menos 2 delas nas trêÂªs versêÂµes</strong>, preenchendo a tabela. Cole o prompt abaixo no Claude Code, uma versêÂ£o de cada vez, sem mudar nada alêÂ©m da config.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300">Rodada de ablaÃ§Ã£o â€” versÃ£o &lt;A | B | C&gt;
+<pre class="text-sm text-neutral-300">Rodada de ablaêÂ§êÂ£o ê¢â¬â versêÂ£o &lt;A | B | C&gt;
 
-Tarefa: &lt;sua tarefa aqui, exatamente como vocÃª a pediria num dia normal&gt;
+Tarefa: &lt;sua tarefa aqui, exatamente como vocêÂª a pediria num dia normal&gt;
 Entradas: &lt;arquivos, links, dados reais que a tarefa usa&gt;
 
-FaÃ§a a tarefa atÃ© o fim. Ao terminar, responda tambÃ©m:
-1. Quais critÃ©rios vocÃª usou para decidir que estava pronto?
-2. Como vocÃª verificou o prÃ³prio trabalho? Cite a evidÃªncia (comando,
+FaêÂ§a a tarefa atêÂ© o fim. Ao terminar, responda tambêÂ©m:
+1. Quais critêÂ©rios vocêÂª usou para decidir que estava pronto?
+2. Como vocêÂª verificou o prêÂ³prio trabalho? Cite a evidêÂªncia (comando,
    arquivo conferido, teste rodado).
-3. Em que ponto vocÃª ficou em dÃºvida e teria perguntado a um humano?
+3. Em que ponto vocêÂª ficou em dêÂºvida e teria perguntado a um humano?
 
-NÃ£o peÃ§a confirmaÃ§Ã£o no meio do caminho a menos que seja bloqueante.</pre>
+NêÂ£o peêÂ§a confirmaêÂ§êÂ£o no meio do caminho a menos que seja bloqueante.</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<p class="text-sm text-neutral-300"><strong class="text-amber-400">Como verificar (critÃ©rio de saÃ­da):</strong>
-<code class="text-amber-400">ablacao-grade.md</code> com <strong>â‰¥2 tarefas Ã— 3 versÃµes</strong> preenchida; e,
-        para cada instruÃ§Ã£o que voltou para a config, a falha que a justificou estÃ¡ registrada com trecho e
-        <strong>se repetiu ao menos duas vezes</strong>. Se voltou instruÃ§Ã£o sem falha repetida registrada, apague-a
+<p class="text-sm text-neutral-300"><strong class="text-amber-400">Como verificar (critêÂ©rio de saêÂ­da):</strong>
+<code class="text-amber-400">ablacao-grade.md</code> com <strong>ê¢â°Â¥2 tarefas êâ 3 versêÂµes</strong> preenchida; e,
+        para cada instruêÂ§êÂ£o que voltou para a config, a falha que a justificou estêÂ¡ registrada com trecho e
+        <strong>se repetiu ao menos duas vezes</strong>. Se voltou instruêÂ§êÂ£o sem falha repetida registrada, apague-a
         e rode de novo.</p>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Agora troque pelo seu:</strong> as
-        respostas 1, 2 e 3 do modelo alimentam trÃªs colunas da grade direto â€” critÃ©rios de qualidade, autoverificaÃ§Ã£o
-        e autonomia. Cole-as no campo "ObservaÃ§Ãµes" da tarefa.</p>
+        respostas 1, 2 e 3 do modelo alimentam trêÂªs colunas da grade direto ê¢â¬â critêÂ©rios de qualidade, autoverificaêÂ§êÂ£o
+        e autonomia. Cole-as no campo "ObservaêÂ§êÂµes" da tarefa.</p>
 </div>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHÉ-check="modulo-4-1#q1">
-<p class="font-medium mb-4">Checagem rÃ¡pida (nÃ£o bloqueia nada): na tarefa "refatorar mÃ³dulo legado", a versÃ£o C esqueceu de rodar os testes â€” uma vez. Nas outras tarefas, C empatou com A. O que vocÃª faz?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Devolvo jÃ¡ a instruÃ§Ã£o de rodar testes â€” falhou uma vez, pode falhar de novo</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Registro a falha, mantenho C e rodo a mesma tarefa de novo para ver se a falha se repete</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Volto para a versÃ£o A inteira â€” se C falhou em algo, o corte foi um erro</button>
+<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHê-check="modulo-4-1#q1">
+<p class="font-medium mb-4">Checagem rêÂ¡pida (nêÂ£o bloqueia nada): na tarefa "refatorar mêÂ³dulo legado", a versêÂ£o C esqueceu de rodar os testes ê¢â¬â uma vez. Nas outras tarefas, C empatou com A. O que vocêÂª faz?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Devolvo jêÂ¡ a instruêÂ§êÂ£o de rodar testes ê¢â¬â falhou uma vez, pode falhar de novo</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Registro a falha, mantenho C e rodo a mesma tarefa de novo para ver se a falha se repete</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Volto para a versêÂ£o A inteira ê¢â¬â se C falhou em algo, o corte foi um erro</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> O eval que nasce da falha</h3>
-<p class="text-neutral-300">Cada linha "ObservaÃ§Ãµes" da sua grade vira um eval de uma frase: <em>"tarefa X, com config C, deve rodar os testes antes de encerrar â€” evidÃªncia: saÃ­da do comando de teste no log"</em>. Guarde esses casos num Ãºnico arquivo e reexecute todos quando sair um modelo novo. Ã‰ assim que a prÃ³xima ablaÃ§Ã£o comeÃ§a jÃ¡ com rÃ©gua pronta.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> O eval que nasce da falha</h3>
+<p class="text-neutral-300">Cada linha "ObservaêÂ§êÂµes" da sua grade vira um eval de uma frase: <em>"tarefa X, com config C, deve rodar os testes antes de encerrar ê¢â¬â evidêÂªncia: saêÂ­da do comando de teste no log"</em>. Guarde esses casos num êÂºnico arquivo e reexecute todos quando sair um modelo novo. êâ° assim que a prêÂ³xima ablaêÂ§êÂ£o comeêÂ§a jêÂ¡ com rêÂ©gua pronta.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Eval</div><p class="text-xs text-neutral-400">Caso de teste conferÃ­vel</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Falha â†’ eval</div><p class="text-xs text-neutral-400">NÃ£o se perde nada observado</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Saturou</div><p class="text-xs text-neutral-400">Passa sempre, aposente</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">1 a 3 geraÃ§Ãµes</div><p class="text-xs text-neutral-400">Validade tÃ­pica de um eval</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Eval</div><p class="text-xs text-neutral-400">Caso de teste conferêÂ­vel</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Falha ê¢â â eval</div><p class="text-xs text-neutral-400">NêÂ£o se perde nada observado</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Saturou</div><p class="text-xs text-neutral-400">Passa sempre, aposente</p></div><div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">1 a 3 geraêÂ§êÂµes</div><p class="text-xs text-neutral-400">Validade têÂ­pica de um eval</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ RESUMO ============ -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ“Œ</span> Resumo do MÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸âÅ</span> Resumo do MêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">TrÃªs versÃµes</strong><span class="text-neutral-400"> â€” A atual, B com 50% menos, C mÃ­nima. C nÃ£o Ã© vazia: contexto nÃ£o-inferÃ­vel permanece.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Tarefas reais</strong><span class="text-neutral-400"> â€” 5 a 10, representativas, com uma difÃ­cil e uma em que a config atual claramente ajuda.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Nove dimensÃµes</strong><span class="text-neutral-400"> â€” contagem objetiva sempre que der; autoverificaÃ§Ã£o Ã© a mais esquecida.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">RÃ©gua antes da resposta</strong><span class="text-neutral-400"> â€” mesma tarefa, mesmo modelo, mesmo prompt; e "o que seria bom" escrito antes de rodar.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Empate corta, ruÃ­do nÃ£o conta</strong><span class="text-neutral-400"> â€” sÃ³ falha repetida devolve instruÃ§Ã£o, e na forma mais curta possÃ­vel.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Falha vira eval</strong><span class="text-neutral-400"> â€” o conjunto pessoal de casos sobrevive de 1 a 3 geraÃ§Ãµes; aposente os saturados.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">TrêÂªs versêÂµes</strong><span class="text-neutral-400"> ê¢â¬â A atual, B com 50% menos, C mêÂ­nima. C nêÂ£o êÂ© vazia: contexto nêÂ£o-inferêÂ­vel permanece.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Tarefas reais</strong><span class="text-neutral-400"> ê¢â¬â 5 a 10, representativas, com uma difêÂ­cil e uma em que a config atual claramente ajuda.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Nove dimensêÂµes</strong><span class="text-neutral-400"> ê¢â¬â contagem objetiva sempre que der; autoverificaêÂ§êÂ£o êÂ© a mais esquecida.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">RêÂ©gua antes da resposta</strong><span class="text-neutral-400"> ê¢â¬â mesma tarefa, mesmo modelo, mesmo prompt; e "o que seria bom" escrito antes de rodar.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Empate corta, ruêÂ­do nêÂ£o conta</strong><span class="text-neutral-400"> ê¢â¬â sêÂ³ falha repetida devolve instruêÂ§êÂ£o, e na forma mais curta possêÂ­vel.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Falha vira eval</strong><span class="text-neutral-400"> ê¢â¬â o conjunto pessoal de casos sobrevive de 1 a 3 geraêÂ§êÂµes; aposente os saturados.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-amber-400 mb-2">PrÃ³ximo MÃ³dulo:</h3>
-<p class="text-neutral-300">4.2 â€” O ciclo contÃ­nuo: transformar a auditoria em rotina periÃ³dica, com gatilhos de re-auditoria e polÃ­tica de ablaÃ§Ã£o escrita.</p>
+<h3 class="font-semibold text-amber-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
+<p class="text-neutral-300">4.2 ê¢â¬â O ciclo contêÂ­nuo: transformar a auditoria em rotina periêÂ³dica, com gatilhos de re-auditoria e polêÂ­tica de ablaêÂ§êÂ£o escrita.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="modulo-4-2.html">PrÃ³ximo MÃ³dulo â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="modulo-4-2.html">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
 </div>
 </div>
 </section>
@@ -634,13 +634,13 @@ NÃ£o peÃ§a confirmaÃ§Ã£o no meio do caminho a menos que seja bloqueante.
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Auditoria de AblaÃ§Ã£o â€” ARCKHÉ Â· 2026</p>
+<p>Auditoria de AblaêÂ§êÂ£o ê¢â¬â ARCKHê êÂ· 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </p>
-<p class="text-xs">MÃ©todo e visÃ£o: Boris Cherny (Anthropic) â€” palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+<p class="text-xs">MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic) ê¢â¬â palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
 </div>
 </footer>
 <script>
@@ -665,20 +665,20 @@ NÃ£o peÃ§a confirmaÃ§Ã£o no meio do caminho a menos que seja bloqueante.
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}'); p.theme = dark ? 'ARCKHê-dark' : 'claro'; localStorage.setItem('ARCKHê.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   window.addEventListener('DOMContentLoaded', function () {
-    if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-      ARCKHÉ.registerCheck('modulo-4-1#q1', {
+    if (window.ARCKHê && ARCKHê.registerCheck) {
+      ARCKHê.registerCheck('modulo-4-1#q1', {
         answer: 1,
         explain: {
-          0: 'NÃ£o. Uma ocorrÃªncia Ã© ruÃ­do. Devolver instruÃ§Ã£o na primeira falha Ã© justamente como a config engorda de novo â€” cada frustraÃ§Ã£o isolada vira mais uma linha permanente que ninguÃ©m ousa apagar depois.',
-          1: 'Isso. A regra de reintroduÃ§Ã£o exige falha REAL e repetida da MESMA classe. Registrar e rodar de novo custa uma rodada e evita devolver uma instruÃ§Ã£o que talvez nunca precisasse existir.',
-          2: 'NÃ£o. Voltar A inteira joga fora todos os empates que vocÃª jÃ¡ provou nas outras tarefas. A decisÃ£o Ã© por instruÃ§Ã£o, com base na falha especÃ­fica â€” nÃ£o um botÃ£o de desfazer geral.'
+          0: 'NêÂ£o. Uma ocorrêÂªncia êÂ© ruêÂ­do. Devolver instruêÂ§êÂ£o na primeira falha êÂ© justamente como a config engorda de novo ê¢â¬â cada frustraêÂ§êÂ£o isolada vira mais uma linha permanente que ninguêÂ©m ousa apagar depois.',
+          1: 'Isso. A regra de reintroduêÂ§êÂ£o exige falha REAL e repetida da MESMA classe. Registrar e rodar de novo custa uma rodada e evita devolver uma instruêÂ§êÂ£o que talvez nunca precisasse existir.',
+          2: 'NêÂ£o. Voltar A inteira joga fora todos os empates que vocêÂª jêÂ¡ provou nas outras tarefas. A decisêÂ£o êÂ© por instruêÂ§êÂ£o, com base na falha especêÂ­fica ê¢â¬â nêÂ£o um botêÂ£o de desfazer geral.'
         }
       });
     }

@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>Module 4.2 â€” The Continuous Cycle | Ablation Audit</title>
+<meta content="ablacao" name="ARCKHê-course"/>
+<title>Module 4.2 ê¢â¬â The Continuous Cycle | Ablation Audit</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -36,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -65,27 +65,27 @@
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <link href="../../../assets/curso.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span>
+<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Why delete</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnose</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Audit</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Prove and maintain</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="My journey" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="My journey" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -102,15 +102,15 @@
 <span class="text-amber-400">Module 4.2</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="4-2" data-ARCKHÉ-track="4">
+<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="4-2" data-ARCKHê-track="4">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MODULE 4.2 Â· LAST IN THE COURSE</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ” The continuous cycle</h1>
+<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MODULE 4.2 êÂ· LAST IN THE COURSE</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ The continuous cycle</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-      Ablation is not <strong class="text-amber-400">heroic cleanup</strong> all at onceâ€”itâ€™s routine.
+      Ablation is not <strong class="text-amber-400">heroic cleanup</strong> all at onceê¢â¬âitê¢â¬â¢s routine.
       Here you close the loop: the 5-step cycle, the triggers that call for re-auditing, the empirical mindset
       that replaces overengineering, and the <strong class="text-amber-400">ablation policy</strong> that makes all of this
-      survive the next model release. At the end, the courseâ€™s final project.
+      survive the next model release. At the end, the courseê¢â¬â¢s final project.
     </p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
@@ -121,8 +121,8 @@
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
 <span class="text-sm text-neutral-300 font-semibold">Progress in this module</span>
-<div aria-label="Module 4.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:4-2" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 6</span>
+<div aria-label="Module 4.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="modulo:4-2" role="progressbar">
+<span class="ARCKHê-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHê-meter-count text-neutral-400 ml-2">0 of 6</span>
 </div>
 </div>
 </div>
@@ -130,31 +130,31 @@
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHê-toc-pos">1</span> of <span class="ARCKHê-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-1">1. Run the 5-step cycle</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-2">2. Recognize the triggers</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-3">3. Unlearn overengineering</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-4">4. Calibrate what still needs to be resolved</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-5">5. One-sentence routines</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-amber-400" href="#topico-6">6. Write your policy</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-1">1. Run the 5-step cycle</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-2">2. Recognize the triggers</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-3">3. Unlearn overengineering</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-4">4. Calibrate what still needs to be resolved</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-5">5. One-sentence routines</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-amber-400" href="#topico-6">6. Write your policy</a></li>
 </ul>
 </nav>
-<main class="ARCKHÉ-prose" id="conteudo">
+<main class="ARCKHê-prose" id="conteudo">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ”„ Run the 5-step cycle</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<h2 class="text-2xl font-bold">ê°Å¸ââ Run the 5-step cycle</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t1-p1">
-      Everything you learned in the first three tracks fits into a five-step cycle that repeats. It doesnâ€™t end:
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t1-p1">
+      Everything you learned in the first three tracks fits into a five-step cycle that repeats. It doesnê¢â¬â¢t end:
       each round produces a smaller configuration than the last, and each new model restarts the cycle. The point of the module
-      isnâ€™t to do the audit <em>once</em> â€” is setting up the mechanism that gets you to do it again six months from now,
+      isnê¢â¬â¢t to do the audit <em>once</em> ê¢â¬â is setting up the mechanism that gets you to do it again six months from now,
       without relying on motivation or a crisis.
     </p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -170,49 +170,49 @@
 <g fill="none" opacity="0.75" stroke="#fbbf24" stroke-width="2"><path d="M215,150 L305,150" marker-end="url(#m42a-ah)"></path><path d="M425,150 L515,150" marker-end="url(#m42a-ah)"></path><path d="M635,150 L725,150" marker-end="url(#m42a-ah)"></path><path d="M810,192 C810,265 700,290 620,290" marker-end="url(#m42a-ah)"></path></g>
 <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
 <rect fill="#1f1604" height="44" rx="12" stroke="#fbbf24" stroke-width="2" width="120" x="95" y="128"></rect>
-<text fill="#fbbf24" font-size="11" text-anchor="middle" x="155" y="147">1 Â· RUN</text>
+<text fill="#fbbf24" font-size="11" text-anchor="middle" x="155" y="147">1 êÂ· RUN</text>
 <text fill="#fcd9a0" font-size="11" text-anchor="middle" x="155" y="163">/audit-ablacao</text>
 <rect fill="#1f1604" height="44" rx="12" stroke="#fbbf24" stroke-width="2" width="120" x="305" y="128"></rect>
-<text fill="#fbbf24" font-size="11" text-anchor="middle" x="365" y="147">2 Â· CUT</text>
+<text fill="#fbbf24" font-size="11" text-anchor="middle" x="365" y="147">2 êÂ· CUT</text>
 <text fill="#fcd9a0" font-size="11" text-anchor="middle" x="365" y="163">Top 10, another session</text>
 <rect fill="#1f1604" height="44" rx="12" stroke="#fbbf24" stroke-width="2" width="120" x="515" y="128"></rect>
-<text fill="#fbbf24" font-size="11" text-anchor="middle" x="575" y="147">3 Â· USE</text>
+<text fill="#fbbf24" font-size="11" text-anchor="middle" x="575" y="147">3 êÂ· USE</text>
 <text fill="#fcd9a0" font-size="11" text-anchor="middle" x="575" y="163">real work, days</text>
 <g filter="url(#m42a-glow)"><rect fill="#1f1604" height="48" rx="12" stroke="url(#m42a-grad)" stroke-width="2.6" width="170" x="725" y="126"></rect></g>
-<text fill="#fbbf24" font-size="11" text-anchor="middle" x="810" y="146">4 Â· NOTE AND RETURN</text>
+<text fill="#fbbf24" font-size="11" text-anchor="middle" x="810" y="146">4 êÂ· NOTE AND RETURN</text>
 <text fill="#fcd9a0" font-size="11" text-anchor="middle" x="810" y="163">only when it repeats</text>
 <rect fill="#1f1604" height="44" rx="12" stroke="#fbbf24" stroke-width="2" width="180" x="440" y="268"></rect>
-<text fill="#fbbf24" font-size="11" text-anchor="middle" x="530" y="287">5 Â· REPEAT</text>
-<text fill="#fcd9a0" font-size="11" text-anchor="middle" x="530" y="303">the cycleâ€™s return path</text>
+<text fill="#fbbf24" font-size="11" text-anchor="middle" x="530" y="287">5 êÂ· REPEAT</text>
+<text fill="#fcd9a0" font-size="11" text-anchor="middle" x="530" y="303">the cycleê¢â¬â¢s return path</text>
 </g>
 <path d="M440,290 C330,290 155,270 155,192" fill="none" marker-end="url(#m42a-ahc)" stroke="#38bdf8" stroke-dasharray="10 6" stroke-width="2.6"></path>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="245" y="245">~6 months Â· or a new model</text>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="810" y="205">â†‘ the step almost everyone skips</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="245" y="245">~6 months êÂ· or a new model</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="810" y="205">ê¢â â the step almost everyone skips</text>
 <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="380">the loop never opens: each pass produces a config smaller than the last</text>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">What to look at:</strong> the dotted cyan line is the only edge that closes the loopâ€”without it,
-      youâ€™ve done a cleanup, not installed a cycle. And notice the emphasis on node 4: thatâ€™s where most people fail, because returning
-      an instruction after the first failure seems careful, but in practice itâ€™s how the configuration starts to bloat again. The entire
+<strong class="text-neutral-300">What to look at:</strong> the dotted cyan line is the only edge that closes the loopê¢â¬âwithout it,
+      youê¢â¬â¢ve done a cleanup, not installed a cycle. And notice the emphasis on node 4: thatê¢â¬â¢s where most people fail, because returning
+      an instruction after the first failure seems careful, but in practice itê¢â¬â¢s how the configuration starts to bloat again. The entire
       discipline of the course lives in this box.
     </p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Run <code class="text-amber-400">/audit-ablacao</code> in the selected scope</h4><p class="text-neutral-300 text-sm">Global, one project, or a set of skills. The skill only diagnoses: it reads, classifies, and proposesâ€”it doesn't edit, move, or delete. The deliverable is a 10-section report.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Run <code class="text-amber-400">/audit-ablacao</code> in the selected scope</h4><p class="text-neutral-300 text-sm">Global, one project, or a set of skills. The skill only diagnoses: it reads, classifies, and proposesê¢â¬âit doesn't edit, move, or delete. The deliverable is a 10-section report.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Cut the Top 10 by impact Ã· risk â€” in a separate session</h4><p class="text-neutral-300 text-sm">The skill doesnâ€™t apply anything. Applying changes is your decision, in a new request, with the config under git so you can roll back. Start with redundancies and conflicts (almost zero risk), then legacy instructions, then micromanagement.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Cut the Top 10 by impact êÂ· risk ê¢â¬â in a separate session</h4><p class="text-neutral-300 text-sm">The skill doesnê¢â¬â¢t apply anything. Applying changes is your decision, in a new request, with the config under git so you can roll back. Start with redundancies and conflicts (almost zero risk), then legacy instructions, then micromanagement.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Use it on real work for a few days</h4><p class="text-neutral-300 text-sm">Not in a hypothetical test. An invented test exercises what you imagine matters; real work exercises what actually mattersâ€”and that's where the failure appears.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Use it on real work for a few days</h4><p class="text-neutral-300 text-sm">Not in a hypothetical test. An invented test exercises what you imagine matters; real work exercises what actually mattersê¢â¬âand that's where the failure appears.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-amber-500/40"><h4 class="font-semibold text-amber-400 mb-2">Document the failures and restore only when they repeat</h4><p class="text-neutral-300 text-sm">This is the step almost everyone skips. Record the failure; only add an instruction back when <strong>the same class of failure</strong> if it repeats â€” in the shortest form possible. A single failure is noise; a repeated failure is a signal.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-amber-500/40"><h4 class="font-semibold text-amber-400 mb-2">Document the failures and restore only when they repeat</h4><p class="text-neutral-300 text-sm">This is the step almost everyone skips. Record the failure; only add an instruction back when <strong>the same class of failure</strong> if it repeats ê¢â¬â in the shortest form possible. A single failure is noise; a repeated failure is a signal.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">5</span></div>
@@ -220,31 +220,31 @@
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ’¡</span> Why step 4 gets skipped the most</h3>
-<p class="text-neutral-300 text-sm">Because one painful mistake already seems like enough justification. The model makes a mistake on a task, you write the rule right away â€” and youâ€™ve just traded a one-off mistake for a permanent cost: that line will be read in 100% of future runs, including ones that have nothing to do with it. Taking notes and waiting for it to happen again costs three days of patience and saves years of burned context.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Why step 4 gets skipped the most</h3>
+<p class="text-neutral-300 text-sm">Because one painful mistake already seems like enough justification. The model makes a mistake on a task, you write the rule right away ê¢â¬â and youê¢â¬â¢ve just traded a one-off mistake for a permanent cost: that line will be read in 100% of future runs, including ones that have nothing to do with it. Taking notes and waiting for it to happen again costs three days of patience and saves years of burned context.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Key concepts</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
 <div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">A cycle, not a cleanup</div><p class="text-xs text-neutral-400">Return, not a one-time event</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Separate session</div><p class="text-xs text-neutral-400">Audit â‰  apply</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Real work</div><p class="text-xs text-neutral-400">A hypothetical test doesnâ€™t count</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Separate session</div><p class="text-xs text-neutral-400">Audit ê¢â°Â  apply</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Real work</div><p class="text-xs text-neutral-400">A hypothetical test doesnê¢â¬â¢t count</p></div>
 <div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Repeated failure</div><p class="text-xs text-neutral-400">Only trigger for reintroduction</p></div>
 </div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button></div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸš¨ Recognize the re-audit triggers</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<h2 class="text-2xl font-bold">ê°Å¸Å¡Â¨ Recognize the re-audit triggers</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t2-p1">
-      The six-month schedule is the floor, not the ceiling. There are signs that say â€œaudit now, donâ€™t wait for the dateâ€ â€” and
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t2-p1">
+      The six-month schedule is the floor, not the ceiling. There are signs that say ê¢â¬Åaudit now, donê¢â¬â¢t wait for the dateê¢â¬Â ê¢â¬â and
       almost all of them are easy to observe: a number that crossed a threshold, behavior that became unpredictable,
       or something someone said to you. The table below connects each trigger to the <strong class="text-amber-400">scope</strong>
       that it asks for: not every signal calls for auditing everything.
@@ -259,112 +259,112 @@
 </tr>
 </thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">New model released</td><td class="px-4 py-3 text-neutral-300">Everything: global + projects + skills</td><td class="px-4 py-3 text-neutral-400">Every instruction written to fix the previous modelâ€™s weakness became a candidate for dead weight.</td></tr>
-<tr><td class="px-4 py-3 text-neutral-200"><code class="text-amber-400">CLAUDE.md</code> exceeded ~150 lines</td><td class="px-4 py-3 text-neutral-300">That file only</td><td class="px-4 py-3 text-neutral-400">Beyond that, itâ€™s almost always procedure disguised as a global ruleâ€”material for <code>MOVE</code> for a skill.</td></tr>
+<tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">New model released</td><td class="px-4 py-3 text-neutral-300">Everything: global + projects + skills</td><td class="px-4 py-3 text-neutral-400">Every instruction written to fix the previous modelê¢â¬â¢s weakness became a candidate for dead weight.</td></tr>
+<tr><td class="px-4 py-3 text-neutral-200"><code class="text-amber-400">CLAUDE.md</code> exceeded ~150 lines</td><td class="px-4 py-3 text-neutral-300">That file only</td><td class="px-4 py-3 text-neutral-400">Beyond that, itê¢â¬â¢s almost always procedure disguised as a global ruleê¢â¬âmaterial for <code>MOVE</code> for a skill.</td></tr>
 <tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">3+ skills competing for the same trigger</td><td class="px-4 py-3 text-neutral-300">The set of skills, not the CLAUDE.md</td><td class="px-4 py-3 text-neutral-400">The trigger became a lottery. The solution is usually <code>MERGE</code>, a narrower scope or direct invocation.</td></tr>
 <tr><td class="px-4 py-3 text-neutral-200">"No one knows what this rule is protecting anymore"</td><td class="px-4 py-3 text-neutral-300">The block that contains the rule</td><td class="px-4 py-3 text-neutral-400">A rule no one dares delete is a rule with no owner. It goes to <code>TEST</code>, never for <code>KEEP</code> out of fear.</td></tr>
-<tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">You explained the same rule to someone else twice</td><td class="px-4 py-3 text-neutral-300">The rule and its neighbors</td><td class="px-4 py-3 text-neutral-400">If it needs a human explanation to be understood, itâ€™s poorly written â€” or shouldnâ€™t exist.</td></tr>
+<tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">You explained the same rule to someone else twice</td><td class="px-4 py-3 text-neutral-300">The rule and its neighbors</td><td class="px-4 py-3 text-neutral-400">If it needs a human explanation to be understood, itê¢â¬â¢s poorly written ê¢â¬â or shouldnê¢â¬â¢t exist.</td></tr>
 </tbody>
 </table>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Œ</span> The most underestimated trigger</h3>
-<p class="text-neutral-300 text-sm">The last one in the table. When you explain the same rule to a colleague for the second time, it has failed as textâ€”and if it fails with a human who can ask you a follow-up question, it fails even more with the model, which wonâ€™t ask. This trigger doesnâ€™t show up in any metric; it shows up in what you say. Pay attention to it.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ</span> The most underestimated trigger</h3>
+<p class="text-neutral-300 text-sm">The last one in the table. When you explain the same rule to a colleague for the second time, it has failed as textê¢â¬âand if it fails with a human who can ask you a follow-up question, it fails even more with the model, which wonê¢â¬â¢t ask. This trigger doesnê¢â¬â¢t show up in any metric; it shows up in what you say. Pay attention to it.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ Re-audit now</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Re-audit now</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>A new model came out, and your config is the same as it was two models ago</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>You've added rules in recent months and never removed any</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Two rules in your config contradict each other, and you donâ€™t know which one takes precedence</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>A new model came out, and your config is the same as it was two models ago</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>You've added rules in recent months and never removed any</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Two rules in your config contradict each other, and you donê¢â¬â¢t know which one takes precedence</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Not a re-audit trigger</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Not a re-audit trigger</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>A task went wrong todayâ€”that calls for diagnosis, not a general cleanup</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>You read a post saying that "a large CLAUDE.md is bad" â€” measure yours, not the average</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Wanting to tinker on a Friday with no real work to test it afterward</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>A task went wrong todayê¢â¬âthat calls for diagnosis, not a general cleanup</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>You read a post saying that "a large CLAUDE.md is bad" ê¢â¬â measure yours, not the average</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Wanting to tinker on a Friday with no real work to test it afterward</span></li>
 </ul>
 </div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button></div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ§ª Unlearn overengineering</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<h2 class="text-2xl font-bold">ê°Å¸Â§Âª Unlearn overengineering</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t3-p1">
-      Boris keeps coming back to the same topic: working with a model has become <strong class="text-amber-400">empirical, not theoretical</strong>. You donâ€™t infer what the model needs from principles â€” you test, observe where it
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t3-p1">
+      Boris keeps coming back to the same topic: working with a model has become <strong class="text-amber-400">empirical, not theoretical</strong>. You donê¢â¬â¢t infer what the model needs from principles ê¢â¬â you test, observe where it
       struggles, and adjust based on what <em>saw</em>. This means letting go of two kinds of baggage: what you learned about
-      how earlier models behaved, and assumptions from computer science theory about what â€œshouldâ€ be difficult.
+      how earlier models behaved, and assumptions from computer science theory about what ê¢â¬Åshouldê¢â¬Â be difficult.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t3-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t3-p2">
       The third requirement is the most uncomfortable: stay willing to retest ideas that failed in the past, because
-      the reason they failed may have disappeared. Boris describes <strong class="text-amber-400">overengineering</strong> as a failure mode <em>recurring</em> â€” and unlearning this habit as a real journey for experienced builders.
+      the reason they failed may have disappeared. Boris describes <strong class="text-amber-400">overengineering</strong> as a failure mode <em>recurring</em> ê¢â¬â and unlearning this habit as a real journey for experienced builders.
       The more years of engineering experience you have, the stronger the reflex to specify everything, and the more work it takes to undo it.
     </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Two words before moving on</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Two words before moving on</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-neutral-100">Overengineering:</strong> overengineeringâ€”solving a problem that called for less with too much structure, too many rules, and too many steps. In an agent config, it appears as an instruction that scripts every step instead of giving an objective and criteria.</li>
-<li><strong class="text-neutral-100">Eval:</strong> abbreviation for <em>evaluation</em> â€” a test case for your agent: a task with an expected result that you rerun with each model version to see whether it improved or got worse. Evals age too: retire the ones the model always aces.</li>
+<li><strong class="text-neutral-100">Overengineering:</strong> overengineeringê¢â¬âsolving a problem that called for less with too much structure, too many rules, and too many steps. In an agent config, it appears as an instruction that scripts every step instead of giving an objective and criteria.</li>
+<li><strong class="text-neutral-100">Eval:</strong> abbreviation for <em>evaluation</em> ê¢â¬â a test case for your agent: a task with an expected result that you rerun with each model version to see whether it improved or got worse. Evals age too: retire the ones the model always aces.</li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Old mindset (theoretical)</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Old mindset (theoretical)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"This is hard for models" â€” a deduction based on what you saw two models ago</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"In theory, this problem is intractable, so I need to decompose it by hand"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"I tried this once and it didn't work" â€” archived forever</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Writing the rule <em>before</em> to see the failure, just in case</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Measure prompt quality by its length and level of detail</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"This is hard for models" ê¢â¬â a deduction based on what you saw two models ago</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"In theory, this problem is intractable, so I need to decompose it by hand"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"I tried this once and it didn't work" ê¢â¬â archived forever</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Writing the rule <em>before</em> to see the failure, just in case</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Measure prompt quality by its length and level of detail</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ Empirical mindset</h4>
+<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Empirical mindset</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>â€œLetâ€™s seeâ€ â€” run the task and observe where the model actually stumbles</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Give the whole task first; break it down only if observation calls for it</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Scheduled retesting of past failures with each new version</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Write the rule <em>afterward</em> from the second occurrence of the same failure</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Measure prompt quality by the verified result</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>ê¢â¬ÅLetê¢â¬â¢s seeê¢â¬Â ê¢â¬â run the task and observe where the model actually stumbles</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Give the whole task first; break it down only if observation calls for it</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Scheduled retesting of past failures with each new version</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Write the rule <em>afterward</em> from the second occurrence of the same failure</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Measure prompt quality by the verified result</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> The detail that makes a difference: retest what failed</h3>
-<p class="text-neutral-300 text-sm">The list of â€œthings AI canâ€™t get rightâ€ that you carry around in your head was built using models that no longer exist. Every item on it is a disproven hypothesis, not a fact. Pick one item from that list with each new model and retest itâ€”itâ€™s the cheapest way to discover new capabilities, and the only one that doesnâ€™t depend on someone telling you.</p>
+<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> The detail that makes a difference: retest what failed</h3>
+<p class="text-neutral-300 text-sm">The list of ê¢â¬Åthings AI canê¢â¬â¢t get rightê¢â¬Â that you carry around in your head was built using models that no longer exist. Every item on it is a disproven hypothesis, not a fact. Pick one item from that list with each new model and retest itê¢â¬âitê¢â¬â¢s the cheapest way to discover new capabilities, and the only one that doesnê¢â¬â¢t depend on someone telling you.</p>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button></div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ§­ Calibrate whatâ€™s still unresolved</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Calibrate whatê¢â¬â¢s still unresolved</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t4-p1">
-      Boris has said publicly that programming is solved â€” and added the caveat that tends to disappear from the quote:
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t4-p1">
+      Boris has said publicly that programming is solved ê¢â¬â and added the caveat that tends to disappear from the quote:
       solved <strong class="text-amber-400">for the kind of programming it does</strong>, not for everyone.
       The caveat matters to you for a practical reason: in areas where the model still struggles, the remedy
-      isnâ€™t to write a longer instruction. Itâ€™s to tighten verification.
+      isnê¢â¬â¢t to write a longer instruction. Itê¢â¬â¢s to tighten verification.
     </p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border border-dark-600 rounded-xl overflow-hidden">
 <thead class="bg-dark-700">
 <tr>
-<th class="text-left px-4 py-3 text-amber-400 font-semibold">Area thatâ€™s still difficult</th>
+<th class="text-left px-4 py-3 text-amber-400 font-semibold">Area thatê¢â¬â¢s still difficult</th>
 <th class="text-left px-4 py-3 text-amber-400 font-semibold">How this looks in practice</th>
 <th class="text-left px-4 py-3 text-amber-400 font-semibold">Verification that pays off</th>
 </tr>
@@ -372,50 +372,50 @@
 <tbody class="divide-y divide-dark-600">
 <tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">Very deep system codebases</td><td class="px-4 py-3 text-neutral-400">A plausible change that violates an invariant buried in another layer.</td><td class="px-4 py-3 text-neutral-300">Integration test that exercises the layer below, not just the one you changed.</td></tr>
 <tr><td class="px-4 py-3 text-neutral-200">Distributed systems</td><td class="px-4 py-3 text-neutral-400">Works on the machine, fails under concurrency, message ordering, or network partition.</td><td class="px-4 py-3 text-neutral-300">Run under load and with injected failures; check the final state, not just the return value.</td></tr>
-<tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">Detailed visual verification</td><td class="px-4 py-3 text-neutral-400">Something shifted by one pixel passes as â€œthe same.â€ Opus 5 made a major leap in vision and computer use, but it still isnâ€™t perfect.</td><td class="px-4 py-3 text-neutral-300">Automated image comparison with a threshold, a reference screenshot, and a human review at the end.</td></tr>
+<tr class="bg-dark-800/60"><td class="px-4 py-3 text-neutral-200">Detailed visual verification</td><td class="px-4 py-3 text-neutral-400">Something shifted by one pixel passes as ê¢â¬Åthe same.ê¢â¬Â Opus 5 made a major leap in vision and computer use, but it still isnê¢â¬â¢t perfect.</td><td class="px-4 py-3 text-neutral-300">Automated image comparison with a threshold, a reference screenshot, and a human review at the end.</td></tr>
 </tbody>
 </table>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Warning: the trap in this section</h3>
-<p class="text-neutral-300 text-sm">Read â€œthis is still difficult hereâ€ and respond with <em>three more instruction paragraphs in the <code>CLAUDE.md</code></em> is exactly the reflex the entire course tried to dismantle. A long instruction can't fix a capability limit; it just burns context while the limit remains. In these areas: stronger verification, narrower scope, human review at the right point. Never longer prose.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Warning: the trap in this section</h3>
+<p class="text-neutral-300 text-sm">Read ê¢â¬Åthis is still difficult hereê¢â¬Â and respond with <em>three more instruction paragraphs in the <code>CLAUDE.md</code></em> is exactly the reflex the entire course tried to dismantle. A long instruction can't fix a capability limit; it just burns context while the limit remains. In these areas: stronger verification, narrower scope, human review at the right point. Never longer prose.</p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ”­</span> Calibration isn't giving up</h3>
-<p class="text-neutral-300 text-sm">This list is a snapshot of today, and the rule from section 3 applies here too: retest. Visual verification, which used to be a dead end, has advanced a lot from one model to the next. Treat every item as "not yet" and set a review dateâ€”not as "never."</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ­</span> Calibration isn't giving up</h3>
+<p class="text-neutral-300 text-sm">This list is a snapshot of today, and the rule from section 3 applies here too: retest. Visual verification, which used to be a dead end, has advanced a lot from one model to the next. Treat every item as "not yet" and set a review dateê¢â¬ânot as "never."</p>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button></div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">âš™ï¸ Automate with one-sentence routines (bonus)</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â Automate with one-sentence routines (bonus)</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t5-p1">
       This section is a bonus: it solves a different problem from the rest of the course. Loops and routines aren't about a
-      large task divided into partsâ€”they're about a <strong class="text-amber-400">a repetitive task run on a schedule</strong>.
+      large task divided into partsê¢â¬âthey're about a <strong class="text-amber-400">a repetitive task run on a schedule</strong>.
       A <strong class="text-amber-400">loop</strong> is essentially a cron job running Claude locally. A
       <strong class="text-amber-400">routine</strong> is the same thing in the cloud, so you can close your laptop.
     </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Four words before you continue</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Four words before you continue</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-neutral-100">Cron job:</strong> a scheduled task that the system runs on its own at a fixed timeâ€”â€œevery day at 3 a.m.,â€ â€œevery hour.â€ It comes from <code>cron</code>, the classic Unix scheduler.</li>
-<li><strong class="text-neutral-100">Routine:</strong> the same schedule, but running in the cloud â€” it doesn't depend on your computer being on.</li>
-<li><strong class="text-neutral-100">PR (pull request):</strong> a proposed code change opened in a repository, with the diff visible, for someone to review and approve before it goes in. Itâ€™s how the routine delivers work without applying anything on its own.</li>
-<li><strong class="text-neutral-100">Scaffolding:</strong> scaffoldingâ€”temporary code that exists only to support something during a phase (for example, toggling an experiment on and off) and becomes junk when the phase ends.</li>
+<li><strong class="text-neutral-100">Cron job:</strong> a scheduled task that the system runs on its own at a fixed timeê¢â¬âê¢â¬Åevery day at 3 a.m.,ê¢â¬Â ê¢â¬Åevery hour.ê¢â¬Â It comes from <code>cron</code>, the classic Unix scheduler.</li>
+<li><strong class="text-neutral-100">Routine:</strong> the same schedule, but running in the cloud ê¢â¬â it doesn't depend on your computer being on.</li>
+<li><strong class="text-neutral-100">PR (pull request):</strong> a proposed code change opened in a repository, with the diff visible, for someone to review and approve before it goes in. Itê¢â¬â¢s how the routine delivers work without applying anything on its own.</li>
+<li><strong class="text-neutral-100">Scaffolding:</strong> scaffoldingê¢â¬âtemporary code that exists only to support something during a phase (for example, toggling an experiment on and off) and becomes junk when the phase ends.</li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t5-p2">
-      Two properties matter: each run <strong>doesnâ€™t share context</strong> with the previous one, though it can share memory; and scheduling can be every five minutes, every hour, or daily. Anthropic currently runs 20 to 30 daily routines on its own productsâ€”and the detail that changes everything: <strong class="text-amber-400">each
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t5-p2">
+      Two properties matter: each run <strong>doesnê¢â¬â¢t share context</strong> with the previous one, though it can share memory; and scheduling can be every five minutes, every hour, or daily. Anthropic currently runs 20 to 30 daily routines on its own productsê¢â¬âand the detail that changes everything: <strong class="text-amber-400">each
       one is a single prompt, often one sentence</strong>. The model figures out the implementation details on its own.
     </p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="On the left, a highlighted daily scheduling clock glows. Five amber edges fan out from it to five boxes, each with a one-sentence routine: remove dead code, publish completed experiments, write missing tests, delete useless tests, and police abstractions. On the right, arrows converge in cyan on a single block labeled codebase, with the tag opens a PR, doesnâ€™t apply it automatically." class="w-full h-auto" role="img" viewbox="0 0 1000 400">
+<svg aria-label="On the left, a highlighted daily scheduling clock glows. Five amber edges fan out from it to five boxes, each with a one-sentence routine: remove dead code, publish completed experiments, write missing tests, delete useless tests, and police abstractions. On the right, arrows converge in cyan on a single block labeled codebase, with the tag opens a PR, doesnê¢â¬â¢t apply it automatically." class="w-full h-auto" role="img" viewbox="0 0 1000 400">
 <defs>
 <lineargradient id="m42b-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
 <filter height="180%" id="m42b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -429,33 +429,33 @@
 <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="95" y="213">daily</text>
 <g fill="none" opacity="0.7" stroke="#fbbf24" stroke-width="1.8"><path d="M141,180 C230,70 260,60 320,58" marker-end="url(#m42b-ah)"></path><path d="M141,190 C230,140 260,128 320,126" marker-end="url(#m42b-ah)"></path><path d="M141,200 L320,194" marker-end="url(#m42b-ah)"></path><path d="M141,212 C230,262 260,262 320,262" marker-end="url(#m42b-ah)"></path><path d="M141,222 C230,330 260,330 320,330" marker-end="url(#m42b-ah)"></path></g>
 <g font-family="Inter,sans-serif" font-size="11.5">
-<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="38"></rect><text fill="#fcd9a0" x="345" y="63">â€œclean up dead codeâ€</text>
-<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="106"></rect><text fill="#fcd9a0" x="345" y="131">â€œpublish experiments at 100%â€</text>
-<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="174"></rect><text fill="#fcd9a0" x="345" y="199">â€œwrite tests where coverage is lowâ€</text>
-<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="242"></rect><text fill="#fcd9a0" x="345" y="267">â€œdelete useless testsâ€</text>
-<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="310"></rect><text fill="#fcd9a0" x="345" y="335">â€œunify nearly duplicate abstractionsâ€</text>
+<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="38"></rect><text fill="#fcd9a0" x="345" y="63">ê¢â¬Åclean up dead codeê¢â¬Â</text>
+<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="106"></rect><text fill="#fcd9a0" x="345" y="131">ê¢â¬Åpublish experiments at 100%ê¢â¬Â</text>
+<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="174"></rect><text fill="#fcd9a0" x="345" y="199">ê¢â¬Åwrite tests where coverage is lowê¢â¬Â</text>
+<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="242"></rect><text fill="#fcd9a0" x="345" y="267">ê¢â¬Ådelete useless testsê¢â¬Â</text>
+<rect fill="#1f1604" height="40" rx="10" stroke="#fbbf24" stroke-width="1.8" width="290" x="330" y="310"></rect><text fill="#fcd9a0" x="345" y="335">ê¢â¬Åunify nearly duplicate abstractionsê¢â¬Â</text>
 </g>
 <g fill="none" opacity="0.85" stroke="#38bdf8" stroke-width="2"><path d="M620,58 C720,58 760,150 830,180" marker-end="url(#m42b-ahc)"></path><path d="M620,126 C720,126 760,165 830,190" marker-end="url(#m42b-ahc)"></path><path d="M620,194 L830,196" marker-end="url(#m42b-ahc)"></path><path d="M620,262 C720,262 760,225 830,205" marker-end="url(#m42b-ahc)"></path><path d="M620,330 C720,330 760,245 830,215" marker-end="url(#m42b-ahc)"></path></g>
 <rect fill="#0e1b26" height="96" rx="14" stroke="#38bdf8" stroke-width="2.2" width="140" x="838" y="150"></rect>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="908" y="186">based on</text>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="908" y="204">code</text>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="908" y="226">opens a PR, doesnâ€™t apply it</text>
-<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="475" y="385">one sentence each Â· no human trigger Â· the model chooses the method</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="908" y="226">opens a PR, doesnê¢â¬â¢t apply it</text>
+<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="475" y="385">one sentence each êÂ· no human trigger êÂ· the model chooses the method</text>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">What to look at:</strong> notice the size of the boxes in the middle â€” itâ€™s the entire prompt for
+<strong class="text-neutral-300">What to look at:</strong> notice the size of the boxes in the middle ê¢â¬â itê¢â¬â¢s the entire prompt for
       each routine, one sentence. Nobody wrote "use static and dynamic analysis" in the dead code routine; the model
       chose those methods on its own. And look at the label on the right: the deliverable is a PR, not an applied change.
-      Itâ€™s the same discipline as the audit skill â€” propose and leave the decision to a human.
+      Itê¢â¬â¢s the same discipline as the audit skill ê¢â¬â propose and leave the decision to a human.
     </p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4">The five routines Anthropic runs</h3>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li><strong class="text-amber-400">Clean up dead code.</strong> Runs daily, uses static and dynamic analysis, and opens a PR removing what it finds. No one explicitly requested these methods â€” the model figured them out on its own.</li>
+<li><strong class="text-amber-400">Clean up dead code.</strong> Runs daily, uses static and dynamic analysis, and opens a PR removing what it finds. No one explicitly requested these methods ê¢â¬â the model figured them out on its own.</li>
 <li><strong class="text-amber-400">Publish completed experiments.</strong> Finds experiments already released to 100% of users, removes the experiment scaffolding, and publishes the result.</li>
 <li><strong class="text-amber-400">Write missing tests</strong> in areas of the codebase with low coverage.</li>
-<li><strong class="text-amber-400">Delete useless tests</strong> â€” including low-value tests added by older models or by people over time.</li>
+<li><strong class="text-amber-400">Delete useless tests</strong> ê¢â¬â including low-value tests added by older models or by people over time.</li>
 <li><strong class="text-amber-400">Abstraction police.</strong> Finds nearly duplicated abstractions that diverged over time and merges them back into one.</li>
 </ul>
 <p class="text-sm text-neutral-400 mt-4">
@@ -465,170 +465,170 @@
 </div>
 <!-- CODE BOX 1 -->
 <div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ðŸ§ª</span> Copy and run: your re-audit as a periodic reminder</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objective:</strong> turn step 5 of the cycle into something that happens without relying on your memory. Two optionsâ€”the one-line version, which works on any machine, and the routine version, for those who already use cloud scheduling.</p>
+<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> Copy and run: your re-audit as a periodic reminder</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objective:</strong> turn step 5 of the cycle into something that happens without relying on your memory. Two optionsê¢â¬âthe one-line version, which works on any machine, and the routine version, for those who already use cloud scheduling.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300"># --- OpÃ§Ã£o A: cron job local (roda no seu computador) ---
+<pre class="text-sm text-neutral-300"># --- OpêÂ§êÂ£o A: cron job local (roda no seu computador) ---
 # abre o editor de agendamentos:
 crontab -e
 
 # cola esta linha: dia 1, a cada 6 meses (janeiro e julho), 9h
 0 9 1 1,7 * echo "ABLACAO: rodar /audit-ablacao na config global" &gt;&gt; ~/ablacao-lembretes.txt
 
-# --- OpÃ§Ã£o B: routine (roda na nuvem, notebook fechado) ---
-# o prompt inteiro da routine Ã© UMA frase:
-"Rode uma auditoria de ablaÃ§Ã£o em ~/.claude/CLAUDE.md e ~/.claude/skills/,
- e me entregue o Top 10 por impacto Ã· risco. NÃ£o altere nenhum arquivo."
+# --- OpêÂ§êÂ£o B: routine (roda na nuvem, notebook fechado) ---
+# o prompt inteiro da routine êÂ© UMA frase:
+"Rode uma auditoria de ablaêÂ§êÂ£o em ~/.claude/CLAUDE.md e ~/.claude/skills/,
+ e me entregue o Top 10 por impacto êÂ· risco. NêÂ£o altere nenhum arquivo."
 
-# --- OpÃ§Ã£o C: sem nada instalado ---
-# evento recorrente semestral no calendÃ¡rio, com este tÃ­tulo:
-"AblaÃ§Ã£o: rodar /audit-ablacao + abrir ablacao-diario.md"</pre>
+# --- OpêÂ§êÂ£o C: sem nada instalado ---
+# evento recorrente semestral no calendêÂ¡rio, com este têÂ­tulo:
+"AblaêÂ§êÂ£o: rodar /audit-ablacao + abrir ablacao-diario.md"</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">How to verify:</strong></p>
 <ul class="space-y-2 text-neutral-300 text-sm mt-2">
 <li><strong class="text-amber-400">1.</strong> Run <code class="text-amber-400">crontab -l</code> and confirm that the line appears in the listing.</li>
 <li><strong class="text-amber-400">2.</strong> Temporarily change the schedule to 2 minutes from now and check that <code class="text-amber-400">~/ablacao-lembretes.txt</code> got one line. Then return to the semiannual review.</li>
-<li><strong class="text-amber-400">3.</strong> If you used option B, confirm that the routineâ€™s sentence explicitly prohibits changing files â€” an audit that starts making changes is one you canâ€™t trust.</li>
+<li><strong class="text-amber-400">3.</strong> If you used option B, confirm that the routineê¢â¬â¢s sentence explicitly prohibits changing files ê¢â¬â an audit that starts making changes is one you canê¢â¬â¢t trust.</li>
 </ul>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Now replace it with yours:</strong> replace the paths with
-        <code class="text-amber-400">&lt;a config que vocÃª realmente audita&gt;</code> and the month by
-        <code class="text-amber-400">&lt;seus dois meses do ano&gt;</code>. If you have more than one active project, make one line per scope â€” auditing everything together turns into a report nobody reads.</p>
+        <code class="text-amber-400">&lt;a config que vocêÂª realmente audita&gt;</code> and the month by
+        <code class="text-amber-400">&lt;seus dois meses do ano&gt;</code>. If you have more than one active project, make one line per scope ê¢â¬â auditing everything together turns into a report nobody reads.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Ž</span> Why â€œone sentenceâ€ and not a manual</h3>
-<p class="text-neutral-300 text-sm">The routine is the final test of the courseâ€™s thesis: if a one-sentence prompt, with no step-by-step instructions, produces useful PRs daily in a codebase the size of Claude Codeâ€™s, then your 12-step procedure wasnâ€™t ensuring qualityâ€”it was just making you feel in control.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ½</span> Why ê¢â¬Åone sentenceê¢â¬Â and not a manual</h3>
+<p class="text-neutral-300 text-sm">The routine is the final test of the courseê¢â¬â¢s thesis: if a one-sentence prompt, with no step-by-step instructions, produces useful PRs daily in a codebase the size of Claude Codeê¢â¬â¢s, then your 12-step procedure wasnê¢â¬â¢t ensuring qualityê¢â¬âit was just making you feel in control.</p>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button></div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ“ Write your ablation policy</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Mark a question on this topic" type="button">
+<h2 class="text-2xl font-bold">ê°Å¸âÂ Write your ablation policy</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Mark a question on this topic" type="button">
 <span aria-hidden="true">?</span><span>I have a question</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t6-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t6-p1">
       Final module and course exercise: write your <strong class="text-amber-400">ablation policy</strong> personal
-      in <strong>â‰¤10 lines</strong>. It needs four things: when to re-audit, what you never cut,
-      the reintroduction rule, and where the logs and evals live. Less than that isnâ€™t a policy; more than that wonâ€™t get read.
+      in <strong>ê¢â°Â¤10 lines</strong>. It needs four things: when to re-audit, what you never cut,
+      the reintroduction rule, and where the logs and evals live. Less than that isnê¢â¬â¢t a policy; more than that wonê¢â¬â¢t get read.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t6-p2">
-      And it will <strong class="text-amber-400">where it will be reread</strong> â€” as a separate skill or note, with a date set,
-      not as another paragraph in the <code class="text-amber-400">CLAUDE.md</code>. If you paste the policy there, youâ€™ve just
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m4-2-t6-p2">
+      And it will <strong class="text-amber-400">where it will be reread</strong> ê¢â¬â as a separate skill or note, with a date set,
+      not as another paragraph in the <code class="text-amber-400">CLAUDE.md</code>. If you paste the policy there, youê¢â¬â¢ve just
       created zombie line number 1 for the next audit: text about ablation being loaded in 100% of runs,
       including those that have nothing to do with auditing configuration.
     </p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> The irony that closes the course</h3>
-<p class="text-neutral-300 text-sm">Finish eight modules on not inflating the <code>CLAUDE.md</code> and celebrating by adding ten lines to it would be a perfect endingâ€”for a comedy. A policy is a procedure with a known trigger, so it belongs in a skill (or a note with a reminder). You already know the rule: <strong>what's always true stays in the <code>CLAUDE.md</code>; whatâ€™s true only when the task is that specific becomes a skill.</strong></p>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> The irony that closes the course</h3>
+<p class="text-neutral-300 text-sm">Finish eight modules on not inflating the <code>CLAUDE.md</code> and celebrating by adding ten lines to it would be a perfect endingê¢â¬âfor a comedy. A policy is a procedure with a known trigger, so it belongs in a skill (or a note with a reminder). You already know the rule: <strong>what's always true stays in the <code>CLAUDE.md</code>; whatê¢â¬â¢s true only when the task is that specific becomes a skill.</strong></p>
 </div>
 <!-- CODE BOX 2 -->
 <div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ðŸ“‹</span> Copy and fill in: policy template (â‰¤10 lines)</h3>
+<h3 class="text-lg font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸ââ¹</span> Copy and fill in: policy template (ê¢â°Â¤10 lines)</h3>
 <p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objective:</strong> save as <code class="text-amber-400">~/.claude/skills/politica-ablacao/SKILL.md</code> (or as a pinned note, if you prefer). Fill in everything between <code class="text-amber-400">&lt; &gt;</code> with your real-world case.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300">## PolÃ­tica de ablaÃ§Ã£o â€” &lt;seu nome&gt;
+<pre class="text-sm text-neutral-300">## PolêÂ­tica de ablaêÂ§êÂ£o ê¢â¬â &lt;seu nome&gt;
 
-1. Re-auditar: a cada 6 meses (prÃ³xima: &lt;DD/MM/AAAA&gt;) e a cada modelo novo.
+1. Re-auditar: a cada 6 meses (prêÂ³xima: &lt;DD/MM/AAAA&gt;) e a cada modelo novo.
 2. Gatilho extra: CLAUDE.md &gt; 150 linhas, 3+ skills no mesmo gatilho, regra sem dono.
-3. Escopo padrÃ£o: &lt;global | projeto X | conjunto de skills Y&gt;.
-4. Nunca cortar sem teste: identidade, caminhos/fontes de verdade, seguranÃ§a,
-   compliance, contratos de interface, integraÃ§Ãµes, convenÃ§Ãµes internas.
-5. ReintroduÃ§Ã£o: sÃ³ apÃ³s a MESMA falha repetir 2x em trabalho real,
-   e na forma mais curta possÃ­vel.
-6. Aplicar cortes sempre em sessÃ£o separada da auditoria, com a config sob git.
-7. DiÃ¡rio de falhas: &lt;caminho/ablacao-diario.md&gt;.
-8. Evals pessoais: &lt;caminho/evals/&gt; â€” aposentar as saturadas a cada re-auditoria.
-9. Toda remoÃ§Ã£o aplicada registra: trecho citado + risco + como testar.
-10. Toda versÃ£o nova precisa ter pelo menos uma verificaÃ§Ã£o objetiva.</pre>
+3. Escopo padrêÂ£o: &lt;global | projeto X | conjunto de skills Y&gt;.
+4. Nunca cortar sem teste: identidade, caminhos/fontes de verdade, seguranêÂ§a,
+   compliance, contratos de interface, integraêÂ§êÂµes, convenêÂ§êÂµes internas.
+5. ReintroduêÂ§êÂ£o: sêÂ³ apêÂ³s a MESMA falha repetir 2x em trabalho real,
+   e na forma mais curta possêÂ­vel.
+6. Aplicar cortes sempre em sessêÂ£o separada da auditoria, com a config sob git.
+7. DiêÂ¡rio de falhas: &lt;caminho/ablacao-diario.md&gt;.
+8. Evals pessoais: &lt;caminho/evals/&gt; ê¢â¬â aposentar as saturadas a cada re-auditoria.
+9. Toda remoêÂ§êÂ£o aplicada registra: trecho citado + risco + como testar.
+10. Toda versêÂ£o nova precisa ter pelo menos uma verificaêÂ§êÂ£o objetiva.</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">How to verify:</strong></p>
 <ul class="space-y-2 text-neutral-300 text-sm mt-2">
-<li><strong class="text-amber-400">1.</strong> None remain <code class="text-amber-400">&lt; &gt;</code> in the fileâ€”if itâ€™s still there, the policy is still a template, not yours.</li>
-<li><strong class="text-amber-400">2.</strong> Line 1 has a concrete date, not â€œin a few months.â€</li>
-<li><strong class="text-amber-400">3.</strong> The file is NOT inside the <code class="text-amber-400">CLAUDE.md</code>. Run <code class="text-amber-400">grep -c "PolÃ­tica de ablaÃ§Ã£o" ~/.claude/CLAUDE.md</code> â€” needs to return <code class="text-amber-400">0</code>.</li>
+<li><strong class="text-amber-400">1.</strong> None remain <code class="text-amber-400">&lt; &gt;</code> in the fileê¢â¬âif itê¢â¬â¢s still there, the policy is still a template, not yours.</li>
+<li><strong class="text-amber-400">2.</strong> Line 1 has a concrete date, not ê¢â¬Åin a few months.ê¢â¬Â</li>
+<li><strong class="text-amber-400">3.</strong> The file is NOT inside the <code class="text-amber-400">CLAUDE.md</code>. Run <code class="text-amber-400">grep -c "PolêÂ­tica de ablaêÂ§êÂ£o" ~/.claude/CLAUDE.md</code> ê¢â¬â needs to return <code class="text-amber-400">0</code>.</li>
 <li><strong class="text-amber-400">4.</strong> The paths in lines 7 and 8 really exist: <code class="text-amber-400">ls &lt;caminho&gt;</code> works without errors.</li>
 </ul>
 </div>
 </div>
 <!-- PROJETO FINAL -->
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center"><span class="mr-2">ðŸŽ“</span> Final course project</h3>
-<p class="text-neutral-300 text-sm mb-4">You deliver four items, all about your own configuration â€” nothing hypothetical:</p>
+<h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸Å½â</span> Final course project</h3>
+<p class="text-neutral-300 text-sm mb-4">You deliver four items, all about your own configuration ê¢â¬â nothing hypothetical:</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">1 Â· Skill report</div><p class="text-xs text-neutral-400">The 10 sections, saved in <code>.md</code> (module 3.1)</p></div>
-<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">2 Â· CLAUDE.md before/after</div><p class="text-xs text-neutral-400">With the diff visible (module 3.2)</p></div>
-<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">3 Â· A/B/C table</div><p class="text-xs text-neutral-400">â‰¥2 real tasks Ã— 3 versions (module 4.1)</p></div>
-<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">4 Â· Ablation policy</div><p class="text-xs text-neutral-400">â‰¤10 lines, outside CLAUDE.md (this module)</p></div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">1 êÂ· Skill report</div><p class="text-xs text-neutral-400">The 10 sections, saved in <code>.md</code> (module 3.1)</p></div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">2 êÂ· CLAUDE.md before/after</div><p class="text-xs text-neutral-400">With the diff visible (module 3.2)</p></div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">3 êÂ· A/B/C table</div><p class="text-xs text-neutral-400">ê¢â°Â¥2 real tasks êâ 3 versions (module 4.1)</p></div>
+<div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-semibold text-sm mb-1">4 êÂ· Ablation policy</div><p class="text-xs text-neutral-400">ê¢â°Â¤10 lines, outside CLAUDE.md (this module)</p></div>
 </div>
 <h4 class="font-semibold text-amber-400 mb-2 text-sm">Approval criteria</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span>All four items are present.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span>Every applied removal has <strong>quoted excerpt + risk + how to test</strong>.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span>Every returned instruction has <strong>repeated failure recorded</strong> â€” no reintroducing things out of caution.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span>The final version has <strong>at least one objective check</strong> where there wasn't one before.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span>All four items are present.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span>Every applied removal has <strong>quoted excerpt + risk + how to test</strong>.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span>Every returned instruction has <strong>repeated failure recorded</strong> ê¢â¬â no reintroducing things out of caution.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span>The final version has <strong>at least one objective check</strong> where there wasn't one before.</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">âœ“</span> Exit criterion for this module</h3>
-<p class="text-neutral-300 text-sm">Written policy, with the <strong>date of the next scheduled re-audit</strong> â€” and you can tell, by looking at the <code>CLAUDE.md</code> final, <strong>why each remaining line survived</strong>. If thereâ€™s a line where the answer is â€œwho knows, itâ€™s always been there,â€ itâ€™s the first line of your next audit.</p>
+<h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê¢Åâ</span> Exit criterion for this module</h3>
+<p class="text-neutral-300 text-sm">Written policy, with the <strong>date of the next scheduled re-audit</strong> ê¢â¬â and you can tell, by looking at the <code>CLAUDE.md</code> final, <strong>why each remaining line survived</strong>. If thereê¢â¬â¢s a line where the answer is ê¢â¬Åwho knows, itê¢â¬â¢s always been there,ê¢â¬Â itê¢â¬â¢s the first line of your next audit.</p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHÉ-check="modulo-4-2#q1">
+<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHê-check="modulo-4-2#q1">
 <p class="font-medium mb-4">Quick check (doesn't block anything): you finished the audit, cut the Top 10, and wrote your policy in 8 lines. Where should it live?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">At the top of the <code>CLAUDE.md</code> global, so the model always remembers the discipline</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">As a separate skill (or note), with the next re-audit date marked</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Nowhereâ€”after doing the audit once, the discipline was already</button>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">At the top of the <code>CLAUDE.md</code> global, so the model always remembers the discipline</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">As a separate skill (or note), with the next re-audit date marked</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Nowhereê¢â¬âafter doing the audit once, the discipline was already</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Mark as read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Mark as read</span></button></div>
 </section>
 <!-- ============ RESUMO E FIM DO CURSO ============ -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ</span> Module Summary and end of course</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸ÂÂ</span> Module Summary and end of course</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">5-step cycle</strong><span class="text-neutral-400"> â€” run it, cut it in a separate session, use it in real work, take notes, and restore it only if the issue recurs; repeat every ~6 months or with a new model.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Re-audit triggers</strong><span class="text-neutral-400"> â€” new model, 150 lines, 3+ skills with the same trigger, rule with no owner, rule youâ€™ve explained twice.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Empirical mindset</strong><span class="text-neutral-400"> â€” test and observe instead of deducing; retest what failed before; overengineering is the experienced builderâ€™s recurring failure mode.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Where it remains unresolved</strong><span class="text-neutral-400"> â€” deep systems, distributed systems, fine-grained visual verification. The answer: stronger verification, not longer instructions.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">One-sentence Routines</strong><span class="text-neutral-400"> â€” 20 to 30 daily ones at Anthropic, each a single prompt; your re-audit could become one.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Ablation policy</strong><span class="text-neutral-400"> â€” â‰¤10 lines, with a scheduled date for when it will be reviewed: a skill or note, never another paragraph in CLAUDE.md.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5-step cycle</strong><span class="text-neutral-400"> ê¢â¬â run it, cut it in a separate session, use it in real work, take notes, and restore it only if the issue recurs; repeat every ~6 months or with a new model.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Re-audit triggers</strong><span class="text-neutral-400"> ê¢â¬â new model, 150 lines, 3+ skills with the same trigger, rule with no owner, rule youê¢â¬â¢ve explained twice.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Empirical mindset</strong><span class="text-neutral-400"> ê¢â¬â test and observe instead of deducing; retest what failed before; overengineering is the experienced builderê¢â¬â¢s recurring failure mode.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Where it remains unresolved</strong><span class="text-neutral-400"> ê¢â¬â deep systems, distributed systems, fine-grained visual verification. The answer: stronger verification, not longer instructions.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">One-sentence Routines</strong><span class="text-neutral-400"> ê¢â¬â 20 to 30 daily ones at Anthropic, each a single prompt; your re-audit could become one.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Ablation policy</strong><span class="text-neutral-400"> ê¢â¬â ê¢â°Â¤10 lines, with a scheduled date for when it will be reviewed: a skill or note, never another paragraph in CLAUDE.md.</span></div></div>
 </div>
 <div class="bg-dark-800/60 rounded-xl border border-dark-600 p-6 mb-8">
 <h3 class="font-semibold text-amber-400 mb-4">The entire course, in four lines</h3>
 <ul class="space-y-3 text-sm">
-<li class="flex items-start space-x-3"><span class="text-emerald-400 font-bold">T1</span><span class="text-neutral-300"><strong class="text-white">Why delete</strong> â€” configuration gets stale: each instruction fixes a specific modelâ€™s weakness and becomes dead weight when that weakness goes away.</span></li>
-<li class="flex items-start space-x-3"><span class="text-blue-400 font-bold">T2</span><span class="text-neutral-300"><strong class="text-white">How to diagnose</strong> â€” 10 categories, 6 decisions, 7 questions; and turning micromanagement into an objective + guardrails + criteria + verification.</span></li>
-<li class="flex items-start space-x-3"><span class="text-purple-400 font-bold">T3</span><span class="text-neutral-300"><strong class="text-white">Audit for real</strong> â€” the skill that reads, classifies, and proposes without touching anything; and turning the Top 10 into safe cuts, with skills as the unit for trimming.</span></li>
-<li class="flex items-start space-x-3"><span class="text-amber-400 font-bold">T4</span><span class="text-neutral-300"><strong class="text-white">Prove and maintain</strong> â€” A/B/C on real tasks to prove it didnâ€™t get worse, and the continuous cycle to keep the sediment from returning.</span></li>
+<li class="flex items-start space-x-3"><span class="text-emerald-400 font-bold">T1</span><span class="text-neutral-300"><strong class="text-white">Why delete</strong> ê¢â¬â configuration gets stale: each instruction fixes a specific modelê¢â¬â¢s weakness and becomes dead weight when that weakness goes away.</span></li>
+<li class="flex items-start space-x-3"><span class="text-blue-400 font-bold">T2</span><span class="text-neutral-300"><strong class="text-white">How to diagnose</strong> ê¢â¬â 10 categories, 6 decisions, 7 questions; and turning micromanagement into an objective + guardrails + criteria + verification.</span></li>
+<li class="flex items-start space-x-3"><span class="text-purple-400 font-bold">T3</span><span class="text-neutral-300"><strong class="text-white">Audit for real</strong> ê¢â¬â the skill that reads, classifies, and proposes without touching anything; and turning the Top 10 into safe cuts, with skills as the unit for trimming.</span></li>
+<li class="flex items-start space-x-3"><span class="text-amber-400 font-bold">T4</span><span class="text-neutral-300"><strong class="text-white">Prove and maintain</strong> ê¢â¬â A/B/C on real tasks to prove it didnê¢â¬â¢t get worse, and the continuous cycle to keep the sediment from returning.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800/60 rounded-xl border border-amber-500/30 p-6 mb-8">
 <h3 class="font-semibold text-amber-400 mb-4">The four deliverables of the final project</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">1 Â· Report</div><p class="text-xs text-neutral-400">10 sections, saved in .md</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">2 Â· Before/after</div><p class="text-xs text-neutral-400">CLAUDE.md with diff</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">3 Â· A/B/C table</div><p class="text-xs text-neutral-400">â‰¥2 real tasks</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">4 Â· Policy</div><p class="text-xs text-neutral-400">â‰¤10 lines, dated</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">1 êÂ· Report</div><p class="text-xs text-neutral-400">10 sections, saved in .md</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">2 êÂ· Before/after</div><p class="text-xs text-neutral-400">CLAUDE.md with diff</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">3 êÂ· A/B/C table</div><p class="text-xs text-neutral-400">ê¢â°Â¥2 real tasks</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">4 êÂ· Policy</div><p class="text-xs text-neutral-400">ê¢â°Â¤10 lines, dated</p></div>
 </div>
 </div>
 <p class="text-neutral-300 mb-8 leading-relaxed">
         This is the end of the course. You came in with a config that kept growing on its own and leave with one you can defend
-        line by lineâ€”and, more importantly, with the habit of reviewing that defense when the world changes. The hard part
+        line by lineê¢â¬âand, more importantly, with the habit of reviewing that defense when the world changes. The hard part
         wasn't deleting things; it was resisting the urge to write a rule after the first failure. Save the date of your next
         re-audit somewhere that will hold you accountable. It'll come sooner than you think.
       </p>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to Track</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../../index.html">Return to the beginning of the course â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Back to Track</a>
+<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../../index.html">Return to the beginning of the course ê¢â â</a>
 </div>
 </div>
 </section>
@@ -637,13 +637,13 @@ crontab -e
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Ablation Audit â€” ARCKHÉ Â· 2026</p>
+<p>Ablation Audit ê¢â¬â ARCKHê êÂ· 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </p>
-<p class="text-xs">Method and vision: Boris Cherny (Anthropic) â€” talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p>
+<p class="text-xs">Method and vision: Boris Cherny (Anthropic) ê¢â¬â talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p>
 </div>
 </footer>
 <script>
@@ -668,20 +668,20 @@ crontab -e
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}'); p.theme = dark ? 'ARCKHê-dark' : 'claro'; localStorage.setItem('ARCKHê.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   window.addEventListener('DOMContentLoaded', function () {
-    if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-      ARCKHÉ.registerCheck('modulo-4-2#q1', {
+    if (window.ARCKHê && ARCKHê.registerCheck) {
+      ARCKHê.registerCheck('modulo-4-2#q1', {
         answer: 1,
         explain: {
-          0: 'NÃ£o. Colar a polÃ­tica no CLAUDE.md a faz ser lida em 100% das execuÃ§Ãµes, inclusive nas que nÃ£o tÃªm nada a ver com auditar configuraÃ§Ã£o â€” vocÃª acabou de criar a linha zumbi nÂº 1 da prÃ³xima auditoria.',
-          1: 'Isso. PolÃ­tica Ã© procedimento com gatilho conhecido: vira skill (ou nota fixada), com a data da prÃ³xima re-auditoria marcada, onde vocÃª vai reler quando a data chegar.',
-          2: 'NÃ£o. Sem gatilho escrito e sem data, a disciplina dura atÃ© a primeira semana corrida. O ponto do mÃ³dulo Ã© justamente trocar forÃ§a de vontade por rotina agendada.'
+          0: 'NêÂ£o. Colar a polêÂ­tica no CLAUDE.md a faz ser lida em 100% das execuêÂ§êÂµes, inclusive nas que nêÂ£o têÂªm nada a ver com auditar configuraêÂ§êÂ£o ê¢â¬â vocêÂª acabou de criar a linha zumbi nêÂº 1 da prêÂ³xima auditoria.',
+          1: 'Isso. PolêÂ­tica êÂ© procedimento com gatilho conhecido: vira skill (ou nota fixada), com a data da prêÂ³xima re-auditoria marcada, onde vocêÂª vai reler quando a data chegar.',
+          2: 'NêÂ£o. Sem gatilho escrito e sem data, a disciplina dura atêÂ© a primeira semana corrida. O ponto do mêÂ³dulo êÂ© justamente trocar forêÂ§a de vontade por rotina agendada.'
         }
       });
     }

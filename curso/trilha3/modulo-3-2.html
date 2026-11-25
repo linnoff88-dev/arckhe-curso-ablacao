@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>MÃ³dulo 3.2 â€” Do relatÃ³rio aos cortes | Auditoria de AblaÃ§Ã£o</title>
+<meta content="ablacao" name="ARCKHê-course"/>
+<title>MêÂ³dulo 3.2 ê¢â¬â Do relatêÂ³rio aos cortes | Auditoria de AblaêÂ§êÂ£o</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -36,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -65,27 +65,27 @@
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/curso.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Pular para o conteudo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaÃ§Ã£o</span>
+<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaêÂ§êÂ£o</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -97,29 +97,29 @@
 </nav>
 <nav aria-label="Trilha de navegacao" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-purple-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-purple-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Trilha 3</a><span>/</span>
-<span class="text-purple-400">MÃ³dulo 3.2</span>
+<span class="text-purple-400">MêÂ³dulo 3.2</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3">
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="3-2" data-ARCKHê-track="3">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ”§ Do relatÃ³rio aos cortes: skill Ã© a unidade certa</h1>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ§ Do relatêÂ³rio aos cortes: skill êÂ© a unidade certa</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-      O relatÃ³rio aponta. Este mÃ³dulo Ã© sobre <strong class="text-purple-400">aplicar</strong> â€” na ordem certa, com volta garantida, e usando a ferramenta que emagrece a config sem perder nada: <strong class="text-purple-400">mover procedimento do <code>CLAUDE.md</code> para uma skill</strong>.
+      O relatêÂ³rio aponta. Este mêÂ³dulo êÂ© sobre <strong class="text-purple-400">aplicar</strong> ê¢â¬â na ordem certa, com volta garantida, e usando a ferramenta que emagrece a config sem perder nada: <strong class="text-purple-400">mover procedimento do <code>CLAUDE.md</code> para uma skill</strong>.
     </p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">50</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">IntermediÃ¡rio</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">IntermediêÂ¡rio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
-<span class="text-sm text-neutral-300 font-semibold">Progresso deste mÃ³dulo</span>
-<div aria-label="Progresso do modulo 3.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span>
+<span class="text-sm text-neutral-300 font-semibold">Progresso deste mêÂ³dulo</span>
+<div aria-label="Progresso do modulo 3.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="modulo:3-2" role="progressbar">
+<span class="ARCKHê-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 6</span>
 </div>
 </div>
 </div>
@@ -127,159 +127,159 @@
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-<nav aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-1">1. Separe auditar de aplicar</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-2">2. Ataque na ordem certa</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-3">3. Mova procedimento para skill</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-4">4. Chame a skill direto</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-5">5. Escolha o remÃ©dio certo</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-6">6. Aplique suas 3 primeiras mudanÃ§as</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-purple-400" href="#topico-1">1. Separe auditar de aplicar</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-purple-400" href="#topico-2">2. Ataque na ordem certa</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-purple-400" href="#topico-3">3. Mova procedimento para skill</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-purple-400" href="#topico-4">4. Chame a skill direto</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-purple-400" href="#topico-5">5. Escolha o remêÂ©dio certo</a></li>
+<li><a class="ARCKHê-toc-link text-neutral-400 hover:text-purple-400" href="#topico-6">6. Aplique suas 3 primeiras mudanêÂ§as</a></li>
 </ul>
 </nav>
-<main class="ARCKHÉ-prose" id="conteudo">
+<main class="ARCKHê-prose" id="conteudo">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ”€ Separe auditar de aplicar</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸ââ¬ Separe auditar de aplicar</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">
-      A skill <code class="text-purple-400">audit-ablacao</code> Ã© diagnÃ³stico: ela lÃª, classifica e propÃµe, e nunca edita, move, apaga ou commita. Isso nÃ£o Ã© limitaÃ§Ã£o, Ã© desenho. Aplicar Ã© um <strong class="text-purple-400">pedido separado, em outra sessÃ£o</strong> â€” por dois motivos. Primeiro: diagnÃ³stico feito no mesmo fÃ´lego da mÃ£o no teclado sai contaminado pela pressa de mexer; vocÃª comeÃ§a a justificar o corte que jÃ¡ quer dar. Segundo: o relatÃ³rio precisa continuar existindo <em>intacto</em> depois, para vocÃª conferir se o que foi aplicado Ã© mesmo o que foi recomendado. Auditoria que jÃ¡ sai mexendo Ã© auditoria em que vocÃª nÃ£o confia.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t1-p1">
+      A skill <code class="text-purple-400">audit-ablacao</code> êÂ© diagnêÂ³stico: ela lêÂª, classifica e propêÂµe, e nunca edita, move, apaga ou commita. Isso nêÂ£o êÂ© limitaêÂ§êÂ£o, êÂ© desenho. Aplicar êÂ© um <strong class="text-purple-400">pedido separado, em outra sessêÂ£o</strong> ê¢â¬â por dois motivos. Primeiro: diagnêÂ³stico feito no mesmo fêÂ´lego da mêÂ£o no teclado sai contaminado pela pressa de mexer; vocêÂª comeêÂ§a a justificar o corte que jêÂ¡ quer dar. Segundo: o relatêÂ³rio precisa continuar existindo <em>intacto</em> depois, para vocêÂª conferir se o que foi aplicado êÂ© mesmo o que foi recomendado. Auditoria que jêÂ¡ sai mexendo êÂ© auditoria em que vocêÂª nêÂ£o confia.
     </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Duas palavras antes de seguir</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Duas palavras antes de seguir</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-neutral-100">Skill:</strong> uma pasta com um arquivo <code class="text-purple-400">SKILL.md</code> que ensina ao Claude Code um procedimento especÃ­fico. Ela sÃ³ Ã© carregada quando a tarefa Ã© aquela â€” diferente do <code class="text-purple-400">CLAUDE.md</code>, que Ã© lido sempre.</li>
-<li><strong class="text-neutral-100">Contexto:</strong> a janela de texto que o modelo estÃ¡ "vendo" naquela execuÃ§Ã£o. Tudo que ocupa contexto â€” inclusive regra que nÃ£o tem nada a ver com a tarefa â€” Ã© espaÃ§o que sai do trabalho de verdade.</li>
-<li><strong class="text-neutral-100">Snapshot:</strong> uma cÃ³pia congelada do estado atual da sua config, Ã  qual vocÃª consegue voltar com um comando. Um commit de git Ã© o snapshot mais barato que existe.</li>
+<li><strong class="text-neutral-100">Skill:</strong> uma pasta com um arquivo <code class="text-purple-400">SKILL.md</code> que ensina ao Claude Code um procedimento especêÂ­fico. Ela sêÂ³ êÂ© carregada quando a tarefa êÂ© aquela ê¢â¬â diferente do <code class="text-purple-400">CLAUDE.md</code>, que êÂ© lido sempre.</li>
+<li><strong class="text-neutral-100">Contexto:</strong> a janela de texto que o modelo estêÂ¡ "vendo" naquela execuêÂ§êÂ£o. Tudo que ocupa contexto ê¢â¬â inclusive regra que nêÂ£o tem nada a ver com a tarefa ê¢â¬â êÂ© espaêÂ§o que sai do trabalho de verdade.</li>
+<li><strong class="text-neutral-100">Snapshot:</strong> uma cêÂ³pia congelada do estado atual da sua config, êÂ  qual vocêÂª consegue voltar com um comando. Um commit de git êÂ© o snapshot mais barato que existe.</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Nunca corte sem snapshot</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Nunca corte sem snapshot</h3>
 <p class="text-neutral-300 text-sm mb-3">
-        AblaÃ§Ã£o sÃ³ Ã© mÃ©todo porque Ã© <strong class="text-red-300">reversÃ­vel</strong>. Se vocÃª nÃ£o consegue voltar em um comando ao estado anterior, vocÃª nÃ£o estÃ¡ fazendo um experimento â€” estÃ¡ torcendo. E a primeira vez que um corte quebrar alguma coisa sem volta, vocÃª abandona o processo inteiro e nunca mais mexe na config.
+        AblaêÂ§êÂ£o sêÂ³ êÂ© mêÂ©todo porque êÂ© <strong class="text-red-300">reversêÂ­vel</strong>. Se vocêÂª nêÂ£o consegue voltar em um comando ao estado anterior, vocêÂª nêÂ£o estêÂ¡ fazendo um experimento ê¢â¬â estêÂ¡ torcendo. E a primeira vez que um corte quebrar alguma coisa sem volta, vocêÂª abandona o processo inteiro e nunca mais mexe na config.
       </p>
 <p class="text-neutral-300 text-sm">
-        Regra dura: <strong class="text-red-300">nenhuma linha sai antes de o commit "antes" existir.</strong> Sem git, no mÃ­nimo um <code class="text-red-300">cp -r ~/.claude ~/.claude.bak-AAAA-MM-DD</code>.
+        Regra dura: <strong class="text-red-300">nenhuma linha sai antes de o commit "antes" existir.</strong> Sem git, no mêÂ­nimo um <code class="text-red-300">cp -r ~/.claude ~/.claude.bak-AAAA-MM-DD</code>.
       </p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p2">
-      Colocar a config sob git Ã© trabalho de trinta segundos e paga em toda a trilha 4, quando vocÃª for comparar as versÃµes A, B e C. FaÃ§a isso na pasta da config global (<code class="text-purple-400">~/.claude</code>) ou na raiz do projeto, dependendo do escopo que vocÃª auditou.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t1-p2">
+      Colocar a config sob git êÂ© trabalho de trinta segundos e paga em toda a trilha 4, quando vocêÂª for comparar as versêÂµes A, B e C. FaêÂ§a isso na pasta da config global (<code class="text-purple-400">~/.claude</code>) ou na raiz do projeto, dependendo do escopo que vocêÂª auditou.
     </p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ“¦</span> Copiar e rodar: config sob git</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¦</span> Copiar e rodar: config sob git</h3>
 <p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> ter um ponto de retorno nomeado antes de qualquer corte.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300"># escopo global â€” a pasta de config do Claude Code
+<pre class="text-sm text-neutral-300"># escopo global ê¢â¬â a pasta de config do Claude Code
 cd ~/.claude
 
 git init -b main            # so na primeira vez
 git add -A
 git commit -m "antes da ablacao"
 
-# escopo projeto â€” a config que anda com o repo
+# escopo projeto ê¢â¬â a config que anda com o repo
 # cd ~/projetos/&lt;seu-projeto&gt;
 # git add CLAUDE.md .claude/
 # git commit -m "antes da ablacao"</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Como verificar:</strong> rode <code class="text-purple-400">git status</code>. Se a saÃ­da disser <code class="text-purple-400">nothing to commit, working tree clean</code>, seu ponto de retorno existe. Teste a volta antes de precisar dela: <code class="text-purple-400">git diff</code> depois de um corte mostra exatamente o que saiu, e <code class="text-purple-400">git checkout -- CLAUDE.md</code> desfaz.</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">Como verificar:</strong> rode <code class="text-purple-400">git status</code>. Se a saêÂ­da disser <code class="text-purple-400">nothing to commit, working tree clean</code>, seu ponto de retorno existe. Teste a volta antes de precisar dela: <code class="text-purple-400">git diff</code> depois de um corte mostra exatamente o que saiu, e <code class="text-purple-400">git checkout -- CLAUDE.md</code> desfaz.</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">âœ“ SessÃ£o de aplicaÃ§Ã£o saudÃ¡vel</h4>
+<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ SessêÂ£o de aplicaêÂ§êÂ£o saudêÂ¡vel</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>SessÃ£o nova, com o relatÃ³rio em <code>.md</code> aberto ao lado</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Commit "antes" jÃ¡ feito e <code>git status</code> limpo</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Uma mudanÃ§a por vez, com o trecho do relatÃ³rio colado no pedido</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>O relatÃ³rio permanece intocado â€” ele Ã© a prova do que foi decidido</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>SessêÂ£o nova, com o relatêÂ³rio em <code>.md</code> aberto ao lado</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Commit "antes" jêÂ¡ feito e <code>git status</code> limpo</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Uma mudanêÂ§a por vez, com o trecho do relatêÂ³rio colado no pedido</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>O relatêÂ³rio permanece intocado ê¢â¬â ele êÂ© a prova do que foi decidido</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Sinais de que vai dar errado</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Sinais de que vai dar errado</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"JÃ¡ que vocÃª estÃ¡ aqui, aplica tudo" na mesma sessÃ£o da auditoria</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Config fora do git, "depois eu versiono"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Dez mudanÃ§as num commit sÃ³ â€” se algo quebrar, vocÃª nÃ£o sabe qual foi</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>RelatÃ³rio sobrescrito pela prÃ³pria sessÃ£o que aplicou os cortes</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"JêÂ¡ que vocêÂª estêÂ¡ aqui, aplica tudo" na mesma sessêÂ£o da auditoria</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Config fora do git, "depois eu versiono"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Dez mudanêÂ§as num commit sêÂ³ ê¢â¬â se algo quebrar, vocêÂª nêÂ£o sabe qual foi</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>RelatêÂ³rio sobrescrito pela prêÂ³pria sessêÂ£o que aplicou os cortes</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸŽ¯ Ataque na ordem certa</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Ataque na ordem certa</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">
-      A seÃ§Ã£o 10 do relatÃ³rio entrega o <strong class="text-purple-400">Top 10 por impacto Ã· risco</strong> â€” as mudanÃ§as que devolvem mais contexto pelo menor risco de quebrar comportamento. Mas ela nÃ£o Ã© uma fila para vocÃª atacar de cima a baixo no mesmo dia. A ordem prÃ¡tica Ã© por <em>categoria de risco</em>, em quatro ondas, e ela existe para construir confianÃ§a no processo antes de vocÃª chegar perto do que dÃ¡ medo.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t2-p1">
+      A seêÂ§êÂ£o 10 do relatêÂ³rio entrega o <strong class="text-purple-400">Top 10 por impacto êÂ· risco</strong> ê¢â¬â as mudanêÂ§as que devolvem mais contexto pelo menor risco de quebrar comportamento. Mas ela nêÂ£o êÂ© uma fila para vocêÂª atacar de cima a baixo no mesmo dia. A ordem prêÂ¡tica êÂ© por <em>categoria de risco</em>, em quatro ondas, e ela existe para construir confianêÂ§a no processo antes de vocêÂª chegar perto do que dêÂ¡ medo.
     </p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Onda 1 â€” RedundÃ¢ncias e conflitos</h4>
+<h4 class="font-semibold text-white mb-2">Onda 1 ê¢â¬â RedundêÂ¢ncias e conflitos</h4>
 <p class="text-sm text-neutral-400 mb-3">Risco quase zero. Ganho imediato.</p>
 <p class="text-neutral-300 text-sm">
-            A mesma regra escrita em trÃªs lugares vira uma sÃ³; duas regras que se contradizem viram uma decisÃ£o. VocÃª nÃ£o estÃ¡ removendo comportamento â€” estÃ¡ removendo <em>cÃ³pias</em>. NinguÃ©m perde nada, e a config encolhe visivelmente jÃ¡ no primeiro dia. BÃ´nus: acaba o dia em que uma cÃ³pia muda e as outras nÃ£o.
+            A mesma regra escrita em trêÂªs lugares vira uma sêÂ³; duas regras que se contradizem viram uma decisêÂ£o. VocêÂª nêÂ£o estêÂ¡ removendo comportamento ê¢â¬â estêÂ¡ removendo <em>cêÂ³pias</em>. NinguêÂ©m perde nada, e a config encolhe visivelmente jêÂ¡ no primeiro dia. BêÂ´nus: acaba o dia em que uma cêÂ³pia muda e as outras nêÂ£o.
           </p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Onda 2 â€” Legado / obsoleta</h4>
+<h4 class="font-semibold text-white mb-2">Onda 2 ê¢â¬â Legado / obsoleta</h4>
 <p class="text-sm text-neutral-400 mb-3">Risco baixo, mas exige uma checagem.</p>
 <p class="text-neutral-300 text-sm">
-            InstruÃ§Ãµes datadas: conserto de fraqueza de um modelo que jÃ¡ saiu de cena, exceÃ§Ã£o com data de 2024, contorno de bug jÃ¡ corrigido. A checagem Ã© simples â€” o motivo original ainda existe? Se vocÃª nÃ£o consegue nomear o motivo, Ã© forte indÃ­cio de que ele morreu.
+            InstruêÂ§êÂµes datadas: conserto de fraqueza de um modelo que jêÂ¡ saiu de cena, exceêÂ§êÂ£o com data de 2024, contorno de bug jêÂ¡ corrigido. A checagem êÂ© simples ê¢â¬â o motivo original ainda existe? Se vocêÂª nêÂ£o consegue nomear o motivo, êÂ© forte indêÂ­cio de que ele morreu.
           </p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Onda 3 â€” Microgerenciamento â†’ critÃ©rio</h4>
-<p class="text-sm text-neutral-400 mb-3">Risco mÃ©dio: vocÃª troca a forma, nÃ£o remove a intenÃ§Ã£o.</p>
+<h4 class="font-semibold text-white mb-2">Onda 3 ê¢â¬â Microgerenciamento ê¢â â critêÂ©rio</h4>
+<p class="text-sm text-neutral-400 mb-3">Risco mêÂ©dio: vocêÂª troca a forma, nêÂ£o remove a intenêÂ§êÂ£o.</p>
 <p class="text-neutral-300 text-sm">
-            O passo a passo rÃ­gido de doze etapas vira "tarefa + guardrails + critÃ©rio de saÃ­da". A intenÃ§Ã£o sobrevive inteira; o que vocÃª devolve Ã© a liberdade de o modelo achar um caminho melhor que o seu. Aqui jÃ¡ vale observar o comportamento por alguns dias antes de dar por boa.
+            O passo a passo rêÂ­gido de doze etapas vira "tarefa + guardrails + critêÂ©rio de saêÂ­da". A intenêÂ§êÂ£o sobrevive inteira; o que vocêÂª devolve êÂ© a liberdade de o modelo achar um caminho melhor que o seu. Aqui jêÂ¡ vale observar o comportamento por alguns dias antes de dar por boa.
           </p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Onda 4 â€” O que ficou em <code>TEST</code></h4>
-<p class="text-sm text-neutral-400 mb-3">Risco desconhecido â€” por isso Ã© a Ãºltima.</p>
+<h4 class="font-semibold text-white mb-2">Onda 4 ê¢â¬â O que ficou em <code>TEST</code></h4>
+<p class="text-sm text-neutral-400 mb-3">Risco desconhecido ê¢â¬â por isso êÂ© a êÂºltima.</p>
 <p class="text-neutral-300 text-sm">
-<code class="text-purple-400">TEST</code> Ã© a decisÃ£o que a skill toma quando fica em dÃºvida: pode ser peso morto, pode estar segurando algo. Essas nÃ£o se aplicam por convicÃ§Ã£o, se aplicam por experimento â€” e o experimento Ã© o plano A/B/C da trilha 4. Adiar essa onda nÃ£o Ã© covardia, Ã© sequÃªncia.
+<code class="text-purple-400">TEST</code> êÂ© a decisêÂ£o que a skill toma quando fica em dêÂºvida: pode ser peso morto, pode estar segurando algo. Essas nêÂ£o se aplicam por convicêÂ§êÂ£o, se aplicam por experimento ê¢â¬â e o experimento êÂ© o plano A/B/C da trilha 4. Adiar essa onda nêÂ£o êÂ© covardia, êÂ© sequêÂªncia.
           </p>
 </div>
 </div>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ðŸ’¡</span> Por que comeÃ§ar pelo risco quase zero</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Por que comeêÂ§ar pelo risco quase zero</h3>
 <p class="text-neutral-300 mb-4">
-        A tentaÃ§Ã£o Ã© comeÃ§ar pelo maior corte â€” aquele bloco de 80 linhas que vocÃª sempre achou inÃºtil. Ã‰ o <strong class="text-purple-400">corte heroico</strong>, e ele Ã© a armadilha clÃ¡ssica: uma coisa quebra, vocÃª nÃ£o sabe qual das 80 linhas era necessÃ¡ria, reverte tudo e conclui que "a config estava certa do jeito que estava".
+        A tentaêÂ§êÂ£o êÂ© comeêÂ§ar pelo maior corte ê¢â¬â aquele bloco de 80 linhas que vocêÂª sempre achou inêÂºtil. êâ° o <strong class="text-purple-400">corte heroico</strong>, e ele êÂ© a armadilha clêÂ¡ssica: uma coisa quebra, vocêÂª nêÂ£o sabe qual das 80 linhas era necessêÂ¡ria, reverte tudo e conclui que "a config estava certa do jeito que estava".
       </p>
 <ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>Ondas 1 e 2 te dÃ£o dias de evidÃªncia de que cortar nÃ£o quebra â€” isso Ã© o que compra sua confianÃ§a para as ondas 3 e 4</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>MudanÃ§as pequenas e separadas por commit deixam o culpado Ã³bvio quando algo muda de comportamento</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>NÃ£o estamos maximizando reduÃ§Ã£o â€” o alvo Ã© <strong class="text-purple-400">qualidade + autonomia + verificabilidade Ã· complexidade</strong></span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>Ondas 1 e 2 te dêÂ£o dias de evidêÂªncia de que cortar nêÂ£o quebra ê¢â¬â isso êÂ© o que compra sua confianêÂ§a para as ondas 3 e 4</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>MudanêÂ§as pequenas e separadas por commit deixam o culpado êÂ³bvio quando algo muda de comportamento</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>NêÂ£o estamos maximizando reduêÂ§êÂ£o ê¢â¬â o alvo êÂ© <strong class="text-purple-400">qualidade + autonomia + verificabilidade êÂ· complexidade</strong></span></li>
 </ul>
 </div>
 <div class="overflow-x-auto mb-6">
@@ -294,30 +294,30 @@ git commit -m "antes da ablacao"
 </tr>
 </thead>
 <tbody class="divide-y divide-dark-600">
-<tr><td class="py-3 pr-4 text-purple-400 font-semibold">1</td><td class="py-3 pr-4 text-neutral-300">RedundÃ¢ncia / conflito</td><td class="py-3 pr-4 text-neutral-300">quase zero</td><td class="py-3 pr-4 text-neutral-300">a regra continua existindo â€” em um lugar sÃ³</td><td class="py-3 text-neutral-300">primeira sessÃ£o</td></tr>
-<tr><td class="py-3 pr-4 text-purple-400 font-semibold">2</td><td class="py-3 pr-4 text-neutral-300">Legado / obsoleta</td><td class="py-3 pr-4 text-neutral-300">baixo</td><td class="py-3 pr-4 text-neutral-300">vocÃª nÃ£o consegue nomear o motivo original</td><td class="py-3 text-neutral-300">primeira sessÃ£o</td></tr>
-<tr><td class="py-3 pr-4 text-purple-400 font-semibold">3</td><td class="py-3 pr-4 text-neutral-300">Microgerenciamento â†’ critÃ©rio</td><td class="py-3 pr-4 text-neutral-300">mÃ©dio</td><td class="py-3 pr-4 text-neutral-300">a saÃ­da continua passando no critÃ©rio novo</td><td class="py-3 text-neutral-300">depois de dias de uso real</td></tr>
-<tr><td class="py-3 pr-4 text-purple-400 font-semibold">4</td><td class="py-3 pr-4 text-neutral-300"><code>TEST</code></td><td class="py-3 pr-4 text-neutral-300">desconhecido</td><td class="py-3 pr-4 text-neutral-300">sÃ³ por experimento A/B/C</td><td class="py-3 text-neutral-300">trilha 4</td></tr>
+<tr><td class="py-3 pr-4 text-purple-400 font-semibold">1</td><td class="py-3 pr-4 text-neutral-300">RedundêÂ¢ncia / conflito</td><td class="py-3 pr-4 text-neutral-300">quase zero</td><td class="py-3 pr-4 text-neutral-300">a regra continua existindo ê¢â¬â em um lugar sêÂ³</td><td class="py-3 text-neutral-300">primeira sessêÂ£o</td></tr>
+<tr><td class="py-3 pr-4 text-purple-400 font-semibold">2</td><td class="py-3 pr-4 text-neutral-300">Legado / obsoleta</td><td class="py-3 pr-4 text-neutral-300">baixo</td><td class="py-3 pr-4 text-neutral-300">vocêÂª nêÂ£o consegue nomear o motivo original</td><td class="py-3 text-neutral-300">primeira sessêÂ£o</td></tr>
+<tr><td class="py-3 pr-4 text-purple-400 font-semibold">3</td><td class="py-3 pr-4 text-neutral-300">Microgerenciamento ê¢â â critêÂ©rio</td><td class="py-3 pr-4 text-neutral-300">mêÂ©dio</td><td class="py-3 pr-4 text-neutral-300">a saêÂ­da continua passando no critêÂ©rio novo</td><td class="py-3 text-neutral-300">depois de dias de uso real</td></tr>
+<tr><td class="py-3 pr-4 text-purple-400 font-semibold">4</td><td class="py-3 pr-4 text-neutral-300"><code>TEST</code></td><td class="py-3 pr-4 text-neutral-300">desconhecido</td><td class="py-3 pr-4 text-neutral-300">sêÂ³ por experimento A/B/C</td><td class="py-3 text-neutral-300">trilha 4</td></tr>
 </tbody>
 </table>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ“¦ Mova procedimento para skill</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Mova procedimento para skill</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">
-      Este Ã© o argumento central do mÃ³dulo. Regra que vive no <code class="text-purple-400">CLAUDE.md</code> Ã© lida em <strong class="text-purple-400">toda</strong> execuÃ§Ã£o â€” inclusive nas ~90% de tarefas que nÃ£o tÃªm nada a ver com ela. A <em>mesma</em> regra dentro de uma skill sÃ³ custa contexto quando a tarefa Ã© aquela. Isso Ã© <strong class="text-purple-400">load-on-demand</strong>: carregar sob demanda, em vez de sempre. Mover procedimento do <code class="text-purple-400">CLAUDE.md</code> para uma skill Ã© a forma mais barata de emagrecer a config <em>sem perder nada</em> â€” Ã© exatamente o que o relatÃ³rio chama de <code class="text-purple-400">MOVE</code> e de <code class="text-purple-400">LOAD-ON-DEMAND</code>.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t3-p1">
+      Este êÂ© o argumento central do mêÂ³dulo. Regra que vive no <code class="text-purple-400">CLAUDE.md</code> êÂ© lida em <strong class="text-purple-400">toda</strong> execuêÂ§êÂ£o ê¢â¬â inclusive nas ~90% de tarefas que nêÂ£o têÂªm nada a ver com ela. A <em>mesma</em> regra dentro de uma skill sêÂ³ custa contexto quando a tarefa êÂ© aquela. Isso êÂ© <strong class="text-purple-400">load-on-demand</strong>: carregar sob demanda, em vez de sempre. Mover procedimento do <code class="text-purple-400">CLAUDE.md</code> para uma skill êÂ© a forma mais barata de emagrecer a config <em>sem perder nada</em> ê¢â¬â êÂ© exatamente o que o relatêÂ³rio chama de <code class="text-purple-400">MOVE</code> e de <code class="text-purple-400">LOAD-ON-DEMAND</code>.
     </p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Comparacao de custo de contexto. Em cima, dez execucoes de tarefas diferentes, todas com uma barra roxa larga representando o CLAUDE.md gordo lido integralmente em cada uma. Embaixo, as mesmas dez execucoes com uma barra roxa fina de CLAUDE.md minimo, e apenas uma delas carrega tambem um bloco ciano de skill sob demanda." class="w-full h-auto" role="img" viewbox="0 0 1000 300">
@@ -327,7 +327,7 @@ git commit -m "antes da ablacao"
 <pattern height="32" id="m32a-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
 </defs>
 <rect fill="url(#m32a-grid)" height="300" width="1000" x="0" y="0"></rect>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="30" y="34">ANTES â€” procedimento mora no CLAUDE.md: lido nas 10 execuÃ§Ãµes</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="30" y="34">ANTES ê¢â¬â procedimento mora no CLAUDE.md: lido nas 10 execuêÂ§êÂµes</text>
 <g>
 <rect fill="none" height="72" opacity="0.35" rx="12" stroke="#a855f7" stroke-dasharray="8 6" stroke-width="1.4" width="920" x="30" y="48"></rect>
 <g fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10">
@@ -336,7 +336,7 @@ git commit -m "antes da ablacao"
 <g text-anchor="middle"><text x="81" y="102">exec 1</text><text x="171" y="102">exec 2</text><text x="261" y="102">exec 3</text><text x="351" y="102">exec 4</text><text x="441" y="102">exec 5</text><text x="531" y="102">exec 6</text><text x="621" y="102">exec 7</text><text x="711" y="102">exec 8</text><text x="801" y="102">exec 9</text><text x="891" y="102">exec 10</text></g>
 </g>
 </g>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="30" y="164">DEPOIS â€” procedimento virou skill: carregado sÃ³ na execuÃ§Ã£o que Ã© daquela tarefa</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="30" y="164">DEPOIS ê¢â¬â procedimento virou skill: carregado sêÂ³ na execuêÂ§êÂ£o que êÂ© daquela tarefa</text>
 <g>
 <rect fill="none" height="80" opacity="0.35" rx="12" stroke="#a855f7" stroke-dasharray="8 6" stroke-width="1.4" width="920" x="30" y="178"></rect>
 <g fill="#c4b5fd" font-family="Inter,sans-serif" font-size="10">
@@ -344,7 +344,7 @@ git commit -m "antes da ablacao"
 <g filter="url(#m32a-glow)"><rect fill="#1a1230" height="52" rx="7" stroke="url(#m32a-grad)" stroke-width="2" width="70" x="316" y="192"></rect></g>
 <g fill="#a855f7" opacity="0.75" stroke="none"><rect height="7" rx="3" width="62" x="50" y="196"></rect><rect height="7" rx="3" width="62" x="140" y="196"></rect><rect height="7" rx="3" width="62" x="230" y="196"></rect><rect height="7" rx="3" width="62" x="320" y="196"></rect><rect height="7" rx="3" width="62" x="410" y="196"></rect><rect height="7" rx="3" width="62" x="500" y="196"></rect><rect height="7" rx="3" width="62" x="590" y="196"></rect><rect height="7" rx="3" width="62" x="680" y="196"></rect><rect height="7" rx="3" width="62" x="770" y="196"></rect><rect height="7" rx="3" width="62" x="860" y="196"></rect></g>
 <rect fill="#38bdf8" height="20" opacity="0.65" rx="4" stroke="none" width="62" x="320" y="207"></rect>
-<g text-anchor="middle"><text x="81" y="238">exec 1</text><text x="171" y="238">exec 2</text><text x="261" y="238">exec 3</text><text fill="#9ad6ff" x="351" y="238">exec 4 Â· skill</text><text x="441" y="238">exec 5</text><text x="531" y="238">exec 6</text><text x="621" y="238">exec 7</text><text x="711" y="238">exec 8</text><text x="801" y="238">exec 9</text><text x="891" y="238">exec 10</text></g>
+<g text-anchor="middle"><text x="81" y="238">exec 1</text><text x="171" y="238">exec 2</text><text x="261" y="238">exec 3</text><text fill="#9ad6ff" x="351" y="238">exec 4 êÂ· skill</text><text x="441" y="238">exec 5</text><text x="531" y="238">exec 6</text><text x="621" y="238">exec 7</text><text x="711" y="238">exec 8</text><text x="801" y="238">exec 9</text><text x="891" y="238">exec 10</text></g>
 </g>
 </g>
 <g font-family="Inter,sans-serif" font-size="12">
@@ -353,16 +353,16 @@ git commit -m "antes da ablacao"
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">O que olhar:</strong> o bloco roxo nÃ£o sumiu â€” ele encolheu e o resto virou o bloco ciano, que aparece <em>uma vez</em> em vez de dez. Nenhuma instruÃ§Ã£o foi perdida; o que mudou foi <em>quantas vezes</em> vocÃª paga por ela. Ã‰ por isso que <code class="text-purple-400">MOVE</code> costuma render mais que <code class="text-purple-400">REMOVE</code> nas primeiras ondas: vocÃª emagrece sem precisar decidir se alguma coisa Ã© dispensÃ¡vel.
+<strong class="text-neutral-300">O que olhar:</strong> o bloco roxo nêÂ£o sumiu ê¢â¬â ele encolheu e o resto virou o bloco ciano, que aparece <em>uma vez</em> em vez de dez. Nenhuma instruêÂ§êÂ£o foi perdida; o que mudou foi <em>quantas vezes</em> vocêÂª paga por ela. êâ° por isso que <code class="text-purple-400">MOVE</code> costuma render mais que <code class="text-purple-400">REMOVE</code> nas primeiras ondas: vocêÂª emagrece sem precisar decidir se alguma coisa êÂ© dispensêÂ¡vel.
     </p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ§ª</span> Copiar e rodar: criar a skill e recortar o bloco</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> tirar um procedimento do <code class="text-purple-400">CLAUDE.md</code> e colocÃ¡-lo numa skill que sÃ³ carrega quando Ã© chamada.</p>
+<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> Copiar e rodar: criar a skill e recortar o bloco</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> tirar um procedimento do <code class="text-purple-400">CLAUDE.md</code> e colocêÂ¡-lo numa skill que sêÂ³ carrega quando êÂ© chamada.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
 <pre class="text-sm text-neutral-300"># 1. criar a pasta da skill (global; use .claude/skills/ para so o projeto)
 mkdir -p ~/.claude/skills/&lt;nome-da-skill&gt;
 
-# 2. escrever o SKILL.md â€” o frontmatter e o bloco YAML entre --- no topo,
+# 2. escrever o SKILL.md ê¢â¬â o frontmatter e o bloco YAML entre --- no topo,
 #    que da nome e descricao a skill (e o que o Claude Code le pra saber que ela existe)
 cat &gt; ~/.claude/skills/&lt;nome-da-skill&gt;/SKILL.md &lt;&lt;'EOF'
 ---
@@ -376,7 +376,7 @@ description: &lt;quando usar, em uma frase, com as palavras que voce realmente u
 EOF
 
 # 3. remover o bloco do CLAUDE.md (agora ele vive na skill)
-#    edite o arquivo e apague as linhas movidas â€” deixe UM ponteiro curto se precisar:
+#    edite o arquivo e apague as linhas movidas ê¢â¬â deixe UM ponteiro curto se precisar:
 #    "Procedimento de &lt;assunto&gt;: /&lt;nome-da-skill&gt;"
 
 # 4. registrar o antes/depois
@@ -384,108 +384,108 @@ wc -l ~/.claude/CLAUDE.md
 git -C ~/.claude add -A &amp;&amp; git -C ~/.claude commit -m "move: &lt;assunto&gt; do CLAUDE.md para skill"</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Como verificar:</strong> reinicie a sessÃ£o, chame <code class="text-purple-400">/&lt;nome-da-skill&gt;</code> e confirme que o procedimento responde igual ao que respondia antes. Depois rode uma tarefa <em>que nÃ£o Ã© aquela</em> e confirme que o comportamento tambÃ©m nÃ£o mudou â€” Ã© isso que prova que vocÃª moveu, e nÃ£o perdeu.</p>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Cuidado com o ponteiro:</strong> se o "ponteiro curto" no <code class="text-purple-400">CLAUDE.md</code> comeÃ§ar a crescer e reexplicar o procedimento, vocÃª recriou o problema. Uma linha, no mÃ¡ximo â€” ou nenhuma, se vocÃª pretende invocar direto (tÃ³pico 4).</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">Como verificar:</strong> reinicie a sessêÂ£o, chame <code class="text-purple-400">/&lt;nome-da-skill&gt;</code> e confirme que o procedimento responde igual ao que respondia antes. Depois rode uma tarefa <em>que nêÂ£o êÂ© aquela</em> e confirme que o comportamento tambêÂ©m nêÂ£o mudou ê¢â¬â êÂ© isso que prova que vocêÂª moveu, e nêÂ£o perdeu.</p>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Cuidado com o ponteiro:</strong> se o "ponteiro curto" no <code class="text-purple-400">CLAUDE.md</code> comeêÂ§ar a crescer e reexplicar o procedimento, vocêÂª recriou o problema. Uma linha, no mêÂ¡ximo ê¢â¬â ou nenhuma, se vocêÂª pretende invocar direto (têÂ³pico 4).</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">âœ“ Fica no <code>CLAUDE.md</code> â€” verdade SEMPRE</h4>
+<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Fica no <code>CLAUDE.md</code> ê¢â¬â verdade SEMPRE</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span><strong>Identidade</strong> â€” o que Ã© este projeto, quem Ã© o pÃºblico, qual o domÃ­nio</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span><strong>Guardrails</strong> â€” o que nunca fazer, limites que valem em qualquer tarefa</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span><strong>Fontes de verdade</strong> â€” onde moram as chaves, os dados, o arquivo canÃ´nico</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span><strong>SeguranÃ§a e compliance</strong> â€” o que nÃ£o pode vazar, o que nÃ£o pode ser publicado</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span><strong>ConvenÃ§Ãµes internas</strong> que o modelo nÃ£o tem como inferir sozinho</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span><strong>Identidade</strong> ê¢â¬â o que êÂ© este projeto, quem êÂ© o pêÂºblico, qual o domêÂ­nio</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span><strong>Guardrails</strong> ê¢â¬â o que nunca fazer, limites que valem em qualquer tarefa</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span><strong>Fontes de verdade</strong> ê¢â¬â onde moram as chaves, os dados, o arquivo canêÂ´nico</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span><strong>SeguranêÂ§a e compliance</strong> ê¢â¬â o que nêÂ£o pode vazar, o que nêÂ£o pode ser publicado</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span><strong>ConvenêÂ§êÂµes internas</strong> que o modelo nêÂ£o tem como inferir sozinho</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Sai do <code>CLAUDE.md</code> â€” vira skill</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Sai do <code>CLAUDE.md</code> ê¢â¬â vira skill</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Procedimento</strong> â€” "para fazer X, siga estes passos"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Formato</strong> â€” gabarito de saÃ­da, estrutura de documento, template</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Receita</strong> â€” sequÃªncia de comandos de deploy, publicaÃ§Ã£o, build</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>IntegraÃ§Ã£o</strong> â€” como falar com uma API/ferramenta especÃ­fica</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span><strong>Roteamento</strong> â€” "quando eu pedir X, use a skill Y" (veja o tÃ³pico 4)</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Procedimento</strong> ê¢â¬â "para fazer X, siga estes passos"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Formato</strong> ê¢â¬â gabarito de saêÂ­da, estrutura de documento, template</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Receita</strong> ê¢â¬â sequêÂªncia de comandos de deploy, publicaêÂ§êÂ£o, build</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>IntegraêÂ§êÂ£o</strong> ê¢â¬â como falar com uma API/ferramenta especêÂ­fica</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><strong>Roteamento</strong> ê¢â¬â "quando eu pedir X, use a skill Y" (veja o têÂ³pico 4)</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">âŒ¨ï¸ Chame a skill direto</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê¢ÅÂ¨ê¯Â¸Â Chame a skill direto</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">
-      Uma skill normalmente Ã© acionada por <strong class="text-purple-400">gatilho</strong> â€” o modelo compara a sua frase com o campo <code class="text-purple-400">description</code> do frontmatter e decide se aquela skill se aplica. Isso funciona, mas Ã© uma loteria: se vocÃª escreveu "guia" e a descriÃ§Ã£o diz "landing page", a skill nÃ£o dispara. InvocaÃ§Ã£o explÃ­cita (<code class="text-purple-400">/nome-da-skill</code>) elimina a loteria por completo: vocÃª para de depender de a descriÃ§Ã£o casar com a sua frase.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t4-p1">
+      Uma skill normalmente êÂ© acionada por <strong class="text-purple-400">gatilho</strong> ê¢â¬â o modelo compara a sua frase com o campo <code class="text-purple-400">description</code> do frontmatter e decide se aquela skill se aplica. Isso funciona, mas êÂ© uma loteria: se vocêÂª escreveu "guia" e a descriêÂ§êÂ£o diz "landing page", a skill nêÂ£o dispara. InvocaêÂ§êÂ£o explêÂ­cita (<code class="text-purple-400">/nome-da-skill</code>) elimina a loteria por completo: vocêÂª para de depender de a descriêÂ§êÂ£o casar com a sua frase.
     </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ðŸ’¡</span> InvocaÃ§Ã£o explÃ­cita mata a regra de roteamento</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> InvocaêÂ§êÂ£o explêÂ­cita mata a regra de roteamento</h3>
 <p class="text-neutral-300 mb-4">
-        Quando vÃ¡rias skills competem pelo mesmo assunto, o reflexo Ã© escrever no <code class="text-purple-400">CLAUDE.md</code>: <em>"quando eu pedir um guia, use a skill X, nÃ£o a Y"</em>. Essa linha Ã© ela mesma mais uma linha zumbi â€” lida em toda execuÃ§Ã£o, existindo sÃ³ para desempatar um caso raro. InvocaÃ§Ã£o explÃ­cita Ã© o desempate, e Ã© de graÃ§a: vocÃª digita <code class="text-purple-400">/x</code> e acabou a disputa.
+        Quando vêÂ¡rias skills competem pelo mesmo assunto, o reflexo êÂ© escrever no <code class="text-purple-400">CLAUDE.md</code>: <em>"quando eu pedir um guia, use a skill X, nêÂ£o a Y"</em>. Essa linha êÂ© ela mesma mais uma linha zumbi ê¢â¬â lida em toda execuêÂ§êÂ£o, existindo sêÂ³ para desempatar um caso raro. InvocaêÂ§êÂ£o explêÂ­cita êÂ© o desempate, e êÂ© de graêÂ§a: vocêÂª digita <code class="text-purple-400">/x</code> e acabou a disputa.
       </p>
 <ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>Cada regra de roteamento removida Ã© contexto devolvido em <strong>todas</strong> as execuÃ§Ãµes</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>Se vocÃª <em>sabe</em> o que quer, dizer o nome Ã© sempre mais barato e mais preciso que descrever</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>Gatilho continua Ãºtil para quando vocÃª <em>nÃ£o</em> sabe que a skill existe â€” mas nÃ£o precisa ser reforÃ§ado por regra global</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>Cada regra de roteamento removida êÂ© contexto devolvido em <strong>todas</strong> as execuêÂ§êÂµes</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>Se vocêÂª <em>sabe</em> o que quer, dizer o nome êÂ© sempre mais barato e mais preciso que descrever</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>Gatilho continua êÂºtil para quando vocêÂª <em>nêÂ£o</em> sabe que a skill existe ê¢â¬â mas nêÂ£o precisa ser reforêÂ§ado por regra global</span></li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p2">
-      Onde a skill mora tambÃ©m importa. Skill em <code class="text-purple-400">~/.claude/skills/</code> vale para tudo que vocÃª faz; skill em <code class="text-purple-400">.claude/skills/</code> dentro do projeto <strong class="text-purple-400">versiona junto com o cÃ³digo</strong>. Isso muda o regime de manutenÃ§Ã£o: o procedimento anda com o repo, entra no pull request, Ã© revisÃ¡vel por outra pessoa, e â€” crucialmente â€” nÃ£o vaza para os outros projetos. Uma receita de deploy especÃ­fica do projeto A nÃ£o tem por que ocupar contexto quando vocÃª estÃ¡ trabalhando no projeto B.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t4-p2">
+      Onde a skill mora tambêÂ©m importa. Skill em <code class="text-purple-400">~/.claude/skills/</code> vale para tudo que vocêÂª faz; skill em <code class="text-purple-400">.claude/skills/</code> dentro do projeto <strong class="text-purple-400">versiona junto com o cêÂ³digo</strong>. Isso muda o regime de manutenêÂ§êÂ£o: o procedimento anda com o repo, entra no pull request, êÂ© revisêÂ¡vel por outra pessoa, e ê¢â¬â crucialmente ê¢â¬â nêÂ£o vaza para os outros projetos. Uma receita de deploy especêÂ­fica do projeto A nêÂ£o tem por que ocupar contexto quando vocêÂª estêÂ¡ trabalhando no projeto B.
     </p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm">
 <thead>
 <tr class="border-b border-dark-600 text-left">
-<th class="py-3 pr-4 text-neutral-400 font-semibold">Onde a instruÃ§Ã£o mora</th>
+<th class="py-3 pr-4 text-neutral-400 font-semibold">Onde a instruêÂ§êÂ£o mora</th>
 <th class="py-3 pr-4 text-neutral-400 font-semibold">Custo de contexto</th>
 <th class="py-3 pr-4 text-neutral-400 font-semibold">Escopo</th>
-<th class="py-3 text-neutral-400 font-semibold">RevisÃ¡vel em PR</th>
+<th class="py-3 text-neutral-400 font-semibold">RevisêÂ¡vel em PR</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-dark-600">
-<tr><td class="py-3 pr-4 text-neutral-300"><code>~/.claude/CLAUDE.md</code></td><td class="py-3 pr-4 text-red-400">toda execuÃ§Ã£o, em todo projeto</td><td class="py-3 pr-4 text-neutral-300">tudo</td><td class="py-3 text-neutral-300">nÃ£o</td></tr>
-<tr><td class="py-3 pr-4 text-neutral-300"><code>CLAUDE.md</code> do projeto</td><td class="py-3 pr-4 text-neutral-300">toda execuÃ§Ã£o naquele projeto</td><td class="py-3 pr-4 text-neutral-300">o projeto</td><td class="py-3 text-neutral-300">sim</td></tr>
-<tr><td class="py-3 pr-4 text-neutral-300"><code>~/.claude/skills/</code></td><td class="py-3 pr-4 text-purple-400">sÃ³ quando invocada/acionada</td><td class="py-3 pr-4 text-neutral-300">tudo</td><td class="py-3 text-neutral-300">nÃ£o</td></tr>
-<tr><td class="py-3 pr-4 text-neutral-300"><code>.claude/skills/</code> do projeto</td><td class="py-3 pr-4 text-purple-400">sÃ³ quando invocada/acionada</td><td class="py-3 pr-4 text-neutral-300">o projeto</td><td class="py-3 text-purple-400">sim</td></tr>
+<tr><td class="py-3 pr-4 text-neutral-300"><code>~/.claude/CLAUDE.md</code></td><td class="py-3 pr-4 text-red-400">toda execuêÂ§êÂ£o, em todo projeto</td><td class="py-3 pr-4 text-neutral-300">tudo</td><td class="py-3 text-neutral-300">nêÂ£o</td></tr>
+<tr><td class="py-3 pr-4 text-neutral-300"><code>CLAUDE.md</code> do projeto</td><td class="py-3 pr-4 text-neutral-300">toda execuêÂ§êÂ£o naquele projeto</td><td class="py-3 pr-4 text-neutral-300">o projeto</td><td class="py-3 text-neutral-300">sim</td></tr>
+<tr><td class="py-3 pr-4 text-neutral-300"><code>~/.claude/skills/</code></td><td class="py-3 pr-4 text-purple-400">sêÂ³ quando invocada/acionada</td><td class="py-3 pr-4 text-neutral-300">tudo</td><td class="py-3 text-neutral-300">nêÂ£o</td></tr>
+<tr><td class="py-3 pr-4 text-neutral-300"><code>.claude/skills/</code> do projeto</td><td class="py-3 pr-4 text-purple-400">sêÂ³ quando invocada/acionada</td><td class="py-3 pr-4 text-neutral-300">o projeto</td><td class="py-3 text-purple-400">sim</td></tr>
 </tbody>
 </table>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4">Conceitos-chave</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">Gatilho</div><p class="text-xs text-neutral-400">DescriÃ§Ã£o casa com sua frase â€” ou nÃ£o</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">InvocaÃ§Ã£o direta</div><p class="text-xs text-neutral-400"><code>/nome</code> â€” sem loteria</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">Regra zumbi</div><p class="text-xs text-neutral-400">Roteamento no CLAUDE.md Ã© uma delas</p></div>
-<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">Skill de projeto</div><p class="text-xs text-neutral-400">Versiona no repo, nÃ£o vaza</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">Gatilho</div><p class="text-xs text-neutral-400">DescriêÂ§êÂ£o casa com sua frase ê¢â¬â ou nêÂ£o</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">InvocaêÂ§êÂ£o direta</div><p class="text-xs text-neutral-400"><code>/nome</code> ê¢â¬â sem loteria</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">Regra zumbi</div><p class="text-xs text-neutral-400">Roteamento no CLAUDE.md êÂ© uma delas</p></div>
+<div class="bg-dark-700/50 rounded-lg p-4"><div class="text-purple-400 font-semibold text-sm mb-1">Skill de projeto</div><p class="text-xs text-neutral-400">Versiona no repo, nêÂ£o vaza</p></div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ’Š Escolha o remÃ©dio certo</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ  Escolha o remêÂ©dio certo</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">
-      Quando o modelo tropeÃ§a, o reflexo Ã© despejar mais uma regra no <code class="text-purple-400">CLAUDE.md</code>. No ciclo do Boris existem <strong class="text-purple-400">trÃªs remÃ©dios</strong>, e escolher o certo Ã© o que impede a config de voltar a engordar: <strong class="text-purple-400">prompt melhor</strong> (a instruÃ§Ã£o estava obscura) Â· <strong class="text-purple-400">skill</strong> (falta procedimento repetÃ­vel) Â· <strong class="text-purple-400">MCP</strong> (falta contexto ou acesso que ele nÃ£o alcanÃ§a). MCP Ã© o protocolo pelo qual o Claude Code conversa com uma fonte externa â€” um banco, uma API, um sistema de arquivos remoto â€” que ele nÃ£o teria como enxergar sozinho.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t5-p1">
+      Quando o modelo tropeêÂ§a, o reflexo êÂ© despejar mais uma regra no <code class="text-purple-400">CLAUDE.md</code>. No ciclo do Boris existem <strong class="text-purple-400">trêÂªs remêÂ©dios</strong>, e escolher o certo êÂ© o que impede a config de voltar a engordar: <strong class="text-purple-400">prompt melhor</strong> (a instruêÂ§êÂ£o estava obscura) êÂ· <strong class="text-purple-400">skill</strong> (falta procedimento repetêÂ­vel) êÂ· <strong class="text-purple-400">MCP</strong> (falta contexto ou acesso que ele nêÂ£o alcanêÂ§a). MCP êÂ© o protocolo pelo qual o Claude Code conversa com uma fonte externa ê¢â¬â um banco, uma API, um sistema de arquivos remoto ê¢â¬â que ele nêÂ£o teria como enxergar sozinho.
     </p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Arvore de decisao. No topo, uma caixa tropeco. Dela sai uma pergunta: a instrucao estava clara? Se nao, ramo para prompt melhor. Se sim, segunda pergunta: ele tinha acesso a informacao? Se nao, ramo para MCP. Se sim, terceira pergunta: e um procedimento que se repete? Se sim, ramo destacado para skill. Se nao, ramo para nao conserte ainda, observe de novo." class="w-full h-auto" role="img" viewbox="0 0 1000 320">
@@ -504,78 +504,78 @@ git -C ~/.claude add -A &amp;&amp; git -C ~/.claude commit -m "move: &lt;assunto
 <g fill="#1a1230" stroke="#a855f7" stroke-width="2"><rect height="42" rx="12" width="180" x="410" y="18"></rect><rect height="46" rx="12" width="180" x="110" y="150"></rect><rect height="46" rx="12" width="180" x="710" y="214"></rect></g>
 <rect fill="#0e1b26" height="46" rx="12" stroke="#38bdf8" stroke-width="1.6" width="220" x="90" y="258"></rect>
 <g filter="url(#m32b-glow)"><rect fill="#1a1230" height="42" rx="12" stroke="url(#m32b-grad)" stroke-width="2" width="240" x="380" y="272"></rect></g>
-<g fill="#9ad6ff" font-size="13" text-anchor="middle"><text x="500" y="112">a instruÃ§Ã£o estava clara?</text><text x="500" y="176">ele tinha acesso Ã  informaÃ§Ã£o?</text><text x="500" y="238">Ã© procedimento que se repete?</text></g>
-<g fill="#e9d5ff" font-size="13" font-weight="600" text-anchor="middle"><text font-size="14" x="500" y="44">o modelo tropeÃ§ou</text><text x="200" y="171">prompt melhor</text><text x="800" y="235">MCP</text></g>
-<g fill="#c4b5fd" font-size="10.5" text-anchor="middle"><text x="200" y="188">reescreva o pedido, nÃ£o a config</text><text x="800" y="252">dÃª acesso, nÃ£o instruÃ§Ã£o</text><text x="500" y="306">procedimento com fronteira, nome e escopo</text></g>
+<g fill="#9ad6ff" font-size="13" text-anchor="middle"><text x="500" y="112">a instruêÂ§êÂ£o estava clara?</text><text x="500" y="176">ele tinha acesso êÂ  informaêÂ§êÂ£o?</text><text x="500" y="238">êÂ© procedimento que se repete?</text></g>
+<g fill="#e9d5ff" font-size="13" font-weight="600" text-anchor="middle"><text font-size="14" x="500" y="44">o modelo tropeêÂ§ou</text><text x="200" y="171">prompt melhor</text><text x="800" y="235">MCP</text></g>
+<g fill="#c4b5fd" font-size="10.5" text-anchor="middle"><text x="200" y="188">reescreva o pedido, nêÂ£o a config</text><text x="800" y="252">dêÂª acesso, nêÂ£o instruêÂ§êÂ£o</text><text x="500" y="306">procedimento com fronteira, nome e escopo</text></g>
 <text fill="#f3e8ff" font-size="13.5" font-weight="600" text-anchor="middle" x="500" y="290">skill</text>
-<g fill="#9ad6ff" text-anchor="middle"><text font-size="13" font-weight="600" x="200" y="279">nÃ£o conserte ainda</text><text font-size="10.5" x="200" y="296">espere a falha se repetir</text><text font-size="11" x="272" y="225">nÃ£o</text></g>
-<g fill="#c4b5fd" font-size="11"><text text-anchor="middle" x="272" y="99">nÃ£o</text><text text-anchor="middle" x="726" y="163">nÃ£o</text><text x="520" y="144">sim</text><text x="520" y="208">sim</text><text x="520" y="268">sim</text></g>
+<g fill="#9ad6ff" text-anchor="middle"><text font-size="13" font-weight="600" x="200" y="279">nêÂ£o conserte ainda</text><text font-size="10.5" x="200" y="296">espere a falha se repetir</text><text font-size="11" x="272" y="225">nêÂ£o</text></g>
+<g fill="#c4b5fd" font-size="11"><text text-anchor="middle" x="272" y="99">nêÂ£o</text><text text-anchor="middle" x="726" y="163">nêÂ£o</text><text x="520" y="144">sim</text><text x="520" y="208">sim</text><text x="520" y="268">sim</text></g>
 </g>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">O que olhar:</strong> nenhum dos quatro caminhos termina em "escreva mais uma linha no <code class="text-purple-400">CLAUDE.md</code>". E repare no ramo ciano Ã  esquerda: falha que aconteceu <em>uma vez</em> nÃ£o Ã© remÃ©dio nenhum â€” a regra de reintroduÃ§Ã£o manda esperar a mesma falha se repetir antes de devolver qualquer instruÃ§Ã£o. Metade das linhas zumbis de uma config nasceu de um tropeÃ§o Ãºnico.
+<strong class="text-neutral-300">O que olhar:</strong> nenhum dos quatro caminhos termina em "escreva mais uma linha no <code class="text-purple-400">CLAUDE.md</code>". E repare no ramo ciano êÂ  esquerda: falha que aconteceu <em>uma vez</em> nêÂ£o êÂ© remêÂ©dio nenhum ê¢â¬â a regra de reintroduêÂ§êÂ£o manda esperar a mesma falha se repetir antes de devolver qualquer instruêÂ§êÂ£o. Metade das linhas zumbis de uma config nasceu de um tropeêÂ§o êÂºnico.
     </p>
 <div class="space-y-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h4 class="font-semibold text-purple-400 mb-2">TropeÃ§o â†’ prompt melhor</h4>
+<h4 class="font-semibold text-purple-400 mb-2">TropeêÂ§o ê¢â â prompt melhor</h4>
 <p class="text-neutral-300 text-sm">
-          VocÃª pediu "melhora esse texto" e recebeu uma reescrita completa que perdeu o seu tom. O modelo nÃ£o errou: "melhorar" nÃ£o significa nada especÃ­fico. O conserto Ã© no pedido â€” "corrija gramÃ¡tica e corte redundÃ¢ncia, preservando as escolhas de palavra" â€” nÃ£o na config. InstruÃ§Ã£o obscura consertada com regra global vira uma regra global obscura.
+          VocêÂª pediu "melhora esse texto" e recebeu uma reescrita completa que perdeu o seu tom. O modelo nêÂ£o errou: "melhorar" nêÂ£o significa nada especêÂ­fico. O conserto êÂ© no pedido ê¢â¬â "corrija gramêÂ¡tica e corte redundêÂ¢ncia, preservando as escolhas de palavra" ê¢â¬â nêÂ£o na config. InstruêÂ§êÂ£o obscura consertada com regra global vira uma regra global obscura.
         </p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h4 class="font-semibold text-purple-400 mb-2">TropeÃ§o â†’ skill</h4>
+<h4 class="font-semibold text-purple-400 mb-2">TropeêÂ§o ê¢â â skill</h4>
 <p class="text-neutral-300 text-sm">
-          Toda vez que vocÃª publica um projeto, precisa lembrar o modelo da mesma sequÃªncia: guia em <code class="text-purple-400">guia/</code>, nunca na raiz; nome do repo = nome da pasta; Pages via Actions. Ã‰ a terceira vez que vocÃª reexplica. Isso Ã© procedimento repetÃ­vel com contorno claro â€” vira skill, e vocÃª chama <code class="text-purple-400">/publicar</code> quando precisa.
+          Toda vez que vocêÂª publica um projeto, precisa lembrar o modelo da mesma sequêÂªncia: guia em <code class="text-purple-400">guia/</code>, nunca na raiz; nome do repo = nome da pasta; Pages via Actions. êâ° a terceira vez que vocêÂª reexplica. Isso êÂ© procedimento repetêÂ­vel com contorno claro ê¢â¬â vira skill, e vocêÂª chama <code class="text-purple-400">/publicar</code> quando precisa.
         </p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h4 class="font-semibold text-purple-400 mb-2">TropeÃ§o â†’ MCP</h4>
+<h4 class="font-semibold text-purple-400 mb-2">TropeêÂ§o ê¢â â MCP</h4>
 <p class="text-neutral-300 text-sm">
-          VocÃª pede uma anÃ¡lise dos pedidos do Ãºltimo trimestre e o modelo inventa nÃºmeros plausÃ­veis. Nenhuma regra resolve isso, porque o problema nÃ£o Ã© comportamento â€” Ã© que os dados estÃ£o num banco que ele nÃ£o alcanÃ§a. O remÃ©dio Ã© dar acesso (um servidor MCP para o banco), nÃ£o escrever "nÃ£o invente dados" no <code class="text-purple-400">CLAUDE.md</code>.
+          VocêÂª pede uma anêÂ¡lise dos pedidos do êÂºltimo trimestre e o modelo inventa nêÂºmeros plausêÂ­veis. Nenhuma regra resolve isso, porque o problema nêÂ£o êÂ© comportamento ê¢â¬â êÂ© que os dados estêÂ£o num banco que ele nêÂ£o alcanêÂ§a. O remêÂ©dio êÂ© dar acesso (um servidor MCP para o banco), nêÂ£o escrever "nêÂ£o invente dados" no <code class="text-purple-400">CLAUDE.md</code>.
         </p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ðŸ§¹</span> Skill Ã© fÃ¡cil de auditar â€” e de aposentar</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â¹</span> Skill êÂ© fêÂ¡cil de auditar ê¢â¬â e de aposentar</h3>
 <p class="text-neutral-300 text-sm mb-3">
-        Uma skill tem <strong class="text-neutral-100">fronteira, nome e escopo</strong>. Isso significa que ela Ã© uma unidade que vocÃª consegue segurar na mÃ£o: dÃ¡ para renomear a pasta, rodar uma semana sem ela e medir se alguma coisa piorou. Ã‰ ablaÃ§Ã£o em escala de uma unidade inteira.
+        Uma skill tem <strong class="text-neutral-100">fronteira, nome e escopo</strong>. Isso significa que ela êÂ© uma unidade que vocêÂª consegue segurar na mêÂ£o: dêÂ¡ para renomear a pasta, rodar uma semana sem ela e medir se alguma coisa piorou. êâ° ablaêÂ§êÂ£o em escala de uma unidade inteira.
       </p>
 <p class="text-neutral-300 text-sm">
-        Desativar "aquele parÃ¡grafo do meio do <code class="text-purple-400">CLAUDE.md</code>" Ã© bem mais difÃ­cil: ele nÃ£o tem nome, nÃ£o tem fronteira clara, vocÃª nÃ£o sabe quais tarefas dependiam dele, e nada acusa quando ele some. Por isso a mesma instruÃ§Ã£o, dentro de uma skill, Ã© <em>mais barata de manter</em> â€” nÃ£o sÃ³ mais barata de rodar.
+        Desativar "aquele parêÂ¡grafo do meio do <code class="text-purple-400">CLAUDE.md</code>" êÂ© bem mais difêÂ­cil: ele nêÂ£o tem nome, nêÂ£o tem fronteira clara, vocêÂª nêÂ£o sabe quais tarefas dependiam dele, e nada acusa quando ele some. Por isso a mesma instruêÂ§êÂ£o, dentro de uma skill, êÂ© <em>mais barata de manter</em> ê¢â¬â nêÂ£o sêÂ³ mais barata de rodar.
       </p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHÉ-check="modulo-3-2#q1">
-<p class="font-medium mb-4">Checagem rÃ¡pida (nÃ£o bloqueia nada): pela terceira semana seguida, vocÃª reexplica ao modelo a mesma sequÃªncia de 8 passos para publicar um projeto. Qual Ã© o remÃ©dio certo?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Escrever os 8 passos no <code>CLAUDE.md</code>, para ele nunca mais esquecer</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Criar uma skill com os 8 passos e chamÃ¡-la direto quando for publicar</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Instalar um MCP de deploy, porque falta acesso Ã  ferramenta de publicaÃ§Ã£o</button>
+<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHê-check="modulo-3-2#q1">
+<p class="font-medium mb-4">Checagem rêÂ¡pida (nêÂ£o bloqueia nada): pela terceira semana seguida, vocêÂª reexplica ao modelo a mesma sequêÂªncia de 8 passos para publicar um projeto. Qual êÂ© o remêÂ©dio certo?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Escrever os 8 passos no <code>CLAUDE.md</code>, para ele nunca mais esquecer</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Criar uma skill com os 8 passos e chamêÂ¡-la direto quando for publicar</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Instalar um MCP de deploy, porque falta acesso êÂ  ferramenta de publicaêÂ§êÂ£o</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ› ï¸ Aplique suas 3 primeiras mudanÃ§as</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
+<h2 class="text-2xl font-bold">ê°Å¸âºÂ ê¯Â¸Â Aplique suas 3 primeiras mudanêÂ§as</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">
-      O exercÃ­cio deste mÃ³dulo Ã© curto e concreto: aplicar as <strong class="text-purple-400">3 primeiras mudanÃ§as do Top 10</strong> do seu relatÃ³rio, numa <strong class="text-purple-400">sessÃ£o nova</strong>, com a config sob git â€” e pelo menos uma delas sendo um <code class="text-purple-400">MOVE</code> de bloco procedimental do <code class="text-purple-400">CLAUDE.md</code> para uma skill. Uma mudanÃ§a por commit. Registre o antes e o depois em duas mÃ©tricas: nÃºmero de linhas e nÃºmero de regras.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t6-p1">
+      O exercêÂ­cio deste mêÂ³dulo êÂ© curto e concreto: aplicar as <strong class="text-purple-400">3 primeiras mudanêÂ§as do Top 10</strong> do seu relatêÂ³rio, numa <strong class="text-purple-400">sessêÂ£o nova</strong>, com a config sob git ê¢â¬â e pelo menos uma delas sendo um <code class="text-purple-400">MOVE</code> de bloco procedimental do <code class="text-purple-400">CLAUDE.md</code> para uma skill. Uma mudanêÂ§a por commit. Registre o antes e o depois em duas mêÂ©tricas: nêÂºmero de linhas e nêÂºmero de regras.
     </p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ“</span> Copiar e rodar: medir antes e depois</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> ter nÃºmero, nÃ£o impressÃ£o. "Ficou mais enxuto" nÃ£o Ã© registro.</p>
+<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ</span> Copiar e rodar: medir antes e depois</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> ter nêÂºmero, nêÂ£o impressêÂ£o. "Ficou mais enxuto" nêÂ£o êÂ© registro.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
 <pre class="text-sm text-neutral-300"># ANTES de aplicar qualquer coisa
 wc -l ~/.claude/CLAUDE.md
@@ -591,15 +591,15 @@ git -C ~/.claude diff --stat "antes da ablacao"..HEAD
 ls ~/.claude/skills/                    # a skill nova esta la?</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Como verificar:</strong> <code class="text-purple-400">git diff --stat</code> te dÃ¡ a conta exata de linhas removidas e adicionadas â€” e num <code class="text-purple-400">MOVE</code> bem feito vocÃª vÃª linhas <em>saindo</em> do <code class="text-purple-400">CLAUDE.md</code> e <em>entrando</em> no <code class="text-purple-400">SKILL.md</code>, quase na mesma quantidade. Isso Ã© o sinal de que vocÃª moveu, e nÃ£o apagou por engano.</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">Como verificar:</strong> <code class="text-purple-400">git diff --stat</code> te dêÂ¡ a conta exata de linhas removidas e adicionadas ê¢â¬â e num <code class="text-purple-400">MOVE</code> bem feito vocêÂª vêÂª linhas <em>saindo</em> do <code class="text-purple-400">CLAUDE.md</code> e <em>entrando</em> no <code class="text-purple-400">SKILL.md</code>, quase na mesma quantidade. Isso êÂ© o sinal de que vocêÂª moveu, e nêÂ£o apagou por engano.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ“‹</span> Copiar e colar: o pedido de aplicaÃ§Ã£o</h3>
-<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> pedir <em>uma</em> mudanÃ§a especÃ­fica, com o trecho do relatÃ³rio colado â€” nunca "aplica o relatÃ³rio".</p>
+<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸ââ¹</span> Copiar e colar: o pedido de aplicaêÂ§êÂ£o</h3>
+<p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> pedir <em>uma</em> mudanêÂ§a especêÂ­fica, com o trecho do relatêÂ³rio colado ê¢â¬â nunca "aplica o relatêÂ³rio".</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 mb-4 overflow-x-auto">
 <pre class="text-sm text-neutral-300">Sessao de APLICACAO (a auditoria ja foi feita e esta salva em
-relatorio-ablacao.md â€” nao rode auditoria de novo, nao releia tudo).
+relatorio-ablacao.md ê¢â¬â nao rode auditoria de novo, nao releia tudo).
 
 Aplique EXATAMENTE UMA mudanca, esta:
 
@@ -616,54 +616,54 @@ Regras desta sessao:
 - Nao commite: eu commito depois de ler o diff.</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Por que "nÃ£o commite":</strong> o commit Ã© o seu ponto de decisÃ£o. Ler o diff antes de commitar Ã© o Ãºnico momento em que vocÃª compara o que <em>pediu</em> com o que <em>aconteceu</em> â€” e Ã© exatamente aÃ­ que aparece a reescrita silenciosa de um bloco que vocÃª mandou mover sem mudar.</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">Por que "nêÂ£o commite":</strong> o commit êÂ© o seu ponto de decisêÂ£o. Ler o diff antes de commitar êÂ© o êÂºnico momento em que vocêÂª compara o que <em>pediu</em> com o que <em>aconteceu</em> ê¢â¬â e êÂ© exatamente aêÂ­ que aparece a reescrita silenciosa de um bloco que vocêÂª mandou mover sem mudar.</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">âœ“ CritÃ©rio de saÃ­da deste mÃ³dulo</h4>
+<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ CritêÂ©rio de saêÂ­da deste mêÂ³dulo</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Commit (ou snapshot) <strong>"antes"</strong> e <strong>"depois"</strong> existem e sÃ£o localizÃ¡veis</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span><code>CLAUDE.md</code> menor â€” com o nÃºmero, nÃ£o com a impressÃ£o</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>A skill nova responde Ã  invocaÃ§Ã£o direta <code>/&lt;nome&gt;</code></span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>O comportamento da tarefa correspondente <strong>nÃ£o mudou</strong></span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Commit (ou snapshot) <strong>"antes"</strong> e <strong>"depois"</strong> existem e sêÂ£o localizêÂ¡veis</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span><code>CLAUDE.md</code> menor ê¢â¬â com o nêÂºmero, nêÂ£o com a impressêÂ£o</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>A skill nova responde êÂ  invocaêÂ§êÂ£o direta <code>/&lt;nome&gt;</code></span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>O comportamento da tarefa correspondente <strong>nêÂ£o mudou</strong></span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— NÃ£o conta como concluÃ­do se</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ NêÂ£o conta como concluêÂ­do se</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>As 3 mudanÃ§as foram para um commit sÃ³</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>O bloco movido foi "melhorado" no caminho â€” aÃ­ vocÃª mudou duas coisas de uma vez</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>A skill existe mas vocÃª nunca a invocou para conferir que responde</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>VocÃª mediu "parece mais leve" em vez de <code>wc -l</code></span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>As 3 mudanêÂ§as foram para um commit sêÂ³</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>O bloco movido foi "melhorado" no caminho ê¢â¬â aêÂ­ vocêÂª mudou duas coisas de uma vez</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>A skill existe mas vocêÂª nunca a invocou para conferir que responde</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>VocêÂª mediu "parece mais leve" em vez de <code>wc -l</code></span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ RESUMO ============ -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ“Œ</span> Resumo do MÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸âÅ</span> Resumo do MêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Auditar â‰  aplicar</strong><span class="text-neutral-400"> â€” aplique em outra sessÃ£o, com o relatÃ³rio intacto e a config sob git. Nenhuma linha sai antes do commit "antes".</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Quatro ondas</strong><span class="text-neutral-400"> â€” redundÃ¢ncia/conflito, legado, microgerenciamentoâ†’critÃ©rio, e por Ãºltimo o que ficou em <code>TEST</code>. ComeÃ§ar pelo risco quase zero evita o corte heroico que faz vocÃª desistir.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white"><code>MOVE</code> Ã© a ferramenta principal</strong><span class="text-neutral-400"> â€” regra no <code>CLAUDE.md</code> Ã© lida em toda execuÃ§Ã£o; a mesma regra numa skill sÃ³ custa contexto quando a tarefa Ã© aquela.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">InvocaÃ§Ã£o direta mata regra de roteamento</strong><span class="text-neutral-400"> â€” <code>/nome-da-skill</code> desempata sem custar uma linha global. Skill de projeto versiona no repo e nÃ£o vaza.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">TrÃªs remÃ©dios</strong><span class="text-neutral-400"> â€” prompt melhor, skill ou MCP. Nenhum deles Ã© "mais uma regra no <code>CLAUDE.md</code>"; e falha que aconteceu uma vez ainda nÃ£o Ã© remÃ©dio nenhum.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">O que sobra no <code>CLAUDE.md</code></strong><span class="text-neutral-400"> â€” sÃ³ o que Ã© verdade sempre: identidade, guardrails, fontes de verdade, seguranÃ§a. Todo o resto Ã© skill.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Auditar ê¢â°Â  aplicar</strong><span class="text-neutral-400"> ê¢â¬â aplique em outra sessêÂ£o, com o relatêÂ³rio intacto e a config sob git. Nenhuma linha sai antes do commit "antes".</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Quatro ondas</strong><span class="text-neutral-400"> ê¢â¬â redundêÂ¢ncia/conflito, legado, microgerenciamentoê¢â âcritêÂ©rio, e por êÂºltimo o que ficou em <code>TEST</code>. ComeêÂ§ar pelo risco quase zero evita o corte heroico que faz vocêÂª desistir.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white"><code>MOVE</code> êÂ© a ferramenta principal</strong><span class="text-neutral-400"> ê¢â¬â regra no <code>CLAUDE.md</code> êÂ© lida em toda execuêÂ§êÂ£o; a mesma regra numa skill sêÂ³ custa contexto quando a tarefa êÂ© aquela.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">InvocaêÂ§êÂ£o direta mata regra de roteamento</strong><span class="text-neutral-400"> ê¢â¬â <code>/nome-da-skill</code> desempata sem custar uma linha global. Skill de projeto versiona no repo e nêÂ£o vaza.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">TrêÂªs remêÂ©dios</strong><span class="text-neutral-400"> ê¢â¬â prompt melhor, skill ou MCP. Nenhum deles êÂ© "mais uma regra no <code>CLAUDE.md</code>"; e falha que aconteceu uma vez ainda nêÂ£o êÂ© remêÂ©dio nenhum.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">O que sobra no <code>CLAUDE.md</code></strong><span class="text-neutral-400"> ê¢â¬â sêÂ³ o que êÂ© verdade sempre: identidade, guardrails, fontes de verdade, seguranêÂ§a. Todo o resto êÂ© skill.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo MÃ³dulo:</h3>
-<p class="text-neutral-300">4.1 â€” O plano de ablaÃ§Ã£o A/B/C: provar por teste, em tarefas reais, que a versÃ£o mÃ­nima nÃ£o perdeu qualidade.</p>
+<h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
+<p class="text-neutral-300">4.1 ê¢â¬â O plano de ablaêÂ§êÂ£o A/B/C: provar por teste, em tarefas reais, que a versêÂ£o mêÂ­nima nêÂ£o perdeu qualidade.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/modulo-4-1.html">PrÃ³ximo MÃ³dulo â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/modulo-4-1.html">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
 </div>
 </div>
 </section>
@@ -672,13 +672,13 @@ Regras desta sessao:
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Auditoria de AblaÃ§Ã£o â€” ARCKHÉ Â· 2026</p>
+<p>Auditoria de AblaêÂ§êÂ£o ê¢â¬â ARCKHê êÂ· 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </p>
-<p class="text-xs">MÃ©todo e visÃ£o: Boris Cherny (Anthropic) â€” palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+<p class="text-xs">MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic) ê¢â¬â palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
 </div>
 </footer>
 <script>
@@ -703,20 +703,20 @@ Regras desta sessao:
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}'); p.theme = dark ? 'ARCKHê-dark' : 'claro'; localStorage.setItem('ARCKHê.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   window.addEventListener('DOMContentLoaded', function () {
-    if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-      ARCKHÉ.registerCheck('modulo-3-2#q1', {
+    if (window.ARCKHê && ARCKHê.registerCheck) {
+      ARCKHê.registerCheck('modulo-3-2#q1', {
         answer: 1,
         explain: {
-          0: 'Nao. Os 8 passos so importam quando voce esta publicando â€” algo que talvez aconteca em 5% das suas execucoes. No CLAUDE.md eles seriam lidos nos outros 95% tambem, queimando contexto a toa. Isso e exatamente o caso classico de MOVE.',
+          0: 'Nao. Os 8 passos so importam quando voce esta publicando ê¢â¬â algo que talvez aconteca em 5% das suas execucoes. No CLAUDE.md eles seriam lidos nos outros 95% tambem, queimando contexto a toa. Isso e exatamente o caso classico de MOVE.',
           1: 'Isso. Procedimento repetivel com contorno claro e a definicao de skill: custa contexto so quando a tarefa e aquela, tem fronteira e nome, da pra invocar direto (/publicar) e da pra aposentar depois medindo o efeito.',
-          2: 'Nao. MCP resolve falta de ACESSO â€” dados ou sistemas que o modelo nao alcanca. Aqui ele alcanca tudo: o que falta e o procedimento escrito num lugar que carregue sob demanda. Instalar MCP nao resolveria o esquecimento da sequencia.'
+          2: 'Nao. MCP resolve falta de ACESSO ê¢â¬â dados ou sistemas que o modelo nao alcanca. Aqui ele alcanca tudo: o que falta e o procedimento escrito num lugar que carregue sob demanda. Instalar MCP nao resolveria o esquecimento da sequencia.'
         }
       });
     }

@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>Ruta 1 â€” Por quÃ© borrar | AuditorÃ­a de ablaciÃ³n</title>
+<meta content="ablacao" name="ARCKHê-course"/>
+<title>Ruta 1 ê¢â¬â Por quêÂ© borrar | AuditorêÂ­a de ablaciêÂ³n</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -36,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -65,27 +65,27 @@
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <link href="../../../assets/curso.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">AuditorÃ­a por ablaciÃ³n</span>
+<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">AuditorêÂ­a por ablaciêÂ³n</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por quÃ© borrar</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por quêÂ© borrar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Probar y mantener</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Mi recorrido" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Recorrido</span><span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/oscuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -96,18 +96,18 @@
 </div>
 </nav>
 <main id="conteudo">
-<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="1">
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="1">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">TRILHA 1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§¬ Por quÃ© eliminar</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â¬ Por quêÂ© eliminar</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-      Tu configuraciÃ³n no quedÃ³ mal: ella <strong class="text-emerald-400">envejeciÃ³</strong>. Cada instrucciÃ³n que
-      escribiste es la soluciÃ³n a la debilidad de un modelo especÃ­fico; y cuando llega el siguiente modelo, que ya no tiene
-      esa debilidad, la instrucciÃ³n se convierte en peso muerto que pagas con contexto cada vez. Esta ruta responde
-      <em>por quÃ© borrar</em> y presenta el mÃ©todo que Anthropic usÃ³ para recortar mÃ¡s del 80% de su propio prompt.
+      Tu configuraciêÂ³n no quedêÂ³ mal: ella <strong class="text-emerald-400">envejeciêÂ³</strong>. Cada instrucciêÂ³n que
+      escribiste es la soluciêÂ³n a la debilidad de un modelo especêÂ­fico; y cuando llega el siguiente modelo, que ya no tiene
+      esa debilidad, la instrucciêÂ³n se convierte en peso muerto que pagas con contexto cada vez. Esta ruta responde
+      <em>por quêÂ© borrar</em> y presenta el mêÂ©todo que Anthropic usêÂ³ para recortar mêÂ¡s del 80% de su propio prompt.
     </p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mt-8 mb-6 overflow-hidden">
-<svg aria-label="Diagrama: a la izquierda, una pila gruesa de instrucciones acumuladas entra en una caja central llamada ablaciÃ³n; a la derecha salen dos cosas: una configuraciÃ³n mÃ­nima y breve, y un bloque mÃ¡s pequeÃ±o con lo que se preservÃ³: seguridad, permisos e interfaz. El resto se descarta." class="w-full h-auto" role="img" viewbox="0 0 1000 250">
+<svg aria-label="Diagrama: a la izquierda, una pila gruesa de instrucciones acumuladas entra en una caja central llamada ablaciêÂ³n; a la derecha salen dos cosas: una configuraciêÂ³n mêÂ­nima y breve, y un bloque mêÂ¡s pequeêÂ±o con lo que se preservêÂ³: seguridad, permisos e interfaz. El resto se descarta." class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
 <lineargradient id="t1-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
 <filter height="180%" id="t1-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -118,19 +118,19 @@
 <rect fill="url(#t1-grid)" height="250" width="1000" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif">
 <rect fill="#0e2018" height="150" opacity="0.9" rx="12" stroke="#34d399" stroke-width="1.6" width="210" x="30" y="42"></rect>
-<text fill="#a7f3d0" font-size="13" font-weight="600" text-anchor="middle" x="135" y="34">configuraciÃ³n acumulada</text>
+<text fill="#a7f3d0" font-size="13" font-weight="600" text-anchor="middle" x="135" y="34">configuraciêÂ³n acumulada</text>
 <g opacity="0.35" stroke="#34d399" stroke-linecap="round" stroke-width="6">
 <path d="M56,70 L214,70"></path><path d="M56,90 L214,90"></path><path d="M56,110 L196,110"></path>
 <path d="M56,130 L214,130"></path><path d="M56,150 L182,150"></path><path d="M56,170 L206,170"></path>
 </g>
-<text fill="#9ad6ff" font-size="12" text-anchor="middle" x="135" y="212">300 lÃ­neas, 3 aÃ±os de arreglos</text>
+<text fill="#9ad6ff" font-size="12" text-anchor="middle" x="135" y="212">300 lêÂ­neas, 3 aêÂ±os de arreglos</text>
 </g>
 <path d="M248,117 L358,117" fill="none" marker-end="url(#t1-arrow)" stroke="#34d399" stroke-width="2"></path>
 <g filter="url(#t1-glow)">
 <rect fill="#0e2018" height="112" rx="14" stroke="url(#t1-grad)" stroke-width="2.2" width="200" x="366" y="62"></rect>
 </g>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<text fill="#34d399" font-size="17" font-weight="600" x="466" y="110">ablaciÃ³n</text>
+<text fill="#34d399" font-size="17" font-weight="600" x="466" y="110">ablaciêÂ³n</text>
 <text fill="#a7f3d0" font-size="12" x="466" y="134">borrar para medir</text>
 <text fill="#9ad6ff" font-size="12" x="466" y="196">nada vuelve sin que la falla se repita</text>
 </g>
@@ -138,33 +138,33 @@
 <path d="M574,140 L688,164" fill="none" marker-end="url(#t1-arrow-sky)" stroke="#38bdf8" stroke-width="2"></path>
 <g font-family="Inter,sans-serif">
 <rect fill="#0e2018" height="70" rx="12" stroke="#34d399" stroke-width="1.8" width="270" x="696" y="40"></rect>
-<text fill="#34d399" font-size="14" font-weight="600" text-anchor="middle" x="831" y="66">configuraciÃ³n mÃ­nima</text>
+<text fill="#34d399" font-size="14" font-weight="600" text-anchor="middle" x="831" y="66">configuraciêÂ³n mêÂ­nima</text>
 <g opacity="0.45" stroke="#34d399" stroke-linecap="round" stroke-width="5">
 <path d="M726,86 L862,86"></path><path d="M726,98 L806,98"></path>
 </g>
 <rect fill="#0e2018" height="82" rx="12" stroke="#38bdf8" stroke-width="1.8" width="270" x="696" y="130"></rect>
-<text fill="#38bdf8" font-size="14" font-weight="600" text-anchor="middle" x="831" y="156">lo que se preservÃ³</text>
-<text fill="#9ad6ff" font-size="12" text-anchor="middle" x="831" y="178">seguridad Â· permisos</text>
-<text fill="#9ad6ff" font-size="12" text-anchor="middle" x="831" y="196">anÃ¡lisis estÃ¡tico Â· interfaz</text>
+<text fill="#38bdf8" font-size="14" font-weight="600" text-anchor="middle" x="831" y="156">lo que se preservêÂ³</text>
+<text fill="#9ad6ff" font-size="12" text-anchor="middle" x="831" y="178">seguridad êÂ· permisos</text>
+<text fill="#9ad6ff" font-size="12" text-anchor="middle" x="831" y="196">anêÂ¡lisis estêÂ¡tico êÂ· interfaz</text>
 </g>
 </svg>
 </div>
 <p class="text-xs text-neutral-400 mt-3 max-w-3xl">
-<strong class="text-neutral-300">QuÃ© observar:</strong> la ablaciÃ³n no es una limpieza que lo tira todo: es un embudo con
-      <em>dos</em> salidas. Se obtiene una configuraciÃ³n corta (lo que el modelo ya hace por sÃ­ solo hoy, lo eliminas) y un bloque conservado
-      (seguridad, permisos, anÃ¡lisis estÃ¡tico e interfaz: cosas que el modelo <em>no hay forma de inferirlo</em>). La flecha de vuelta no estÃ¡ ahÃ­ por casualidad: una instrucciÃ³n solo se devuelve despuÃ©s de que un fallo real se repita.
+<strong class="text-neutral-300">QuêÂ© observar:</strong> la ablaciêÂ³n no es una limpieza que lo tira todo: es un embudo con
+      <em>dos</em> salidas. Se obtiene una configuraciêÂ³n corta (lo que el modelo ya hace por sêÂ­ solo hoy, lo eliminas) y un bloque conservado
+      (seguridad, permisos, anêÂ¡lisis estêÂ¡tico e interfaz: cosas que el modelo <em>no hay forma de inferirlo</em>). La flecha de vuelta no estêÂ¡ ahêÂ­ por casualidad: una instrucciêÂ³n solo se devuelve despuêÂ©s de que un fallo real se repita.
     </p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mt-8">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">2</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">12</div><div class="text-xs text-neutral-400">Temas</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~1h25</div><div class="text-xs text-neutral-400">DuraciÃ³n</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BÃ¡sico</div><div class="text-xs text-neutral-400">Nivel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~1h25</div><div class="text-xs text-neutral-400">DuraciêÂ³n</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">Nivel</div></div>
 </div>
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
 <span class="text-sm text-neutral-300 font-semibold">Progreso de la ruta</span>
-<div aria-label="Progreso de la ruta 1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="trilha:1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span> <span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 0</span>
+<div aria-label="Progreso de la ruta 1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="trilha:1" role="progressbar">
+<span class="ARCKHê-meter-pct text-emerald-400 font-bold">0%</span> <span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 0</span>
 </div>
 </div>
 </div>
@@ -177,27 +177,27 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-1">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold text-sm">1.1</span><span class="text-xs text-neutral-500">~40 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ§¬ La configuraciÃ³n envejece</h3>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ê°Å¸Â§Â¬ La configuraciêÂ³n envejece</h3>
 <p class="text-xs text-neutral-400">80% del prompt a la basura</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-2">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold text-sm">1.2</span><span class="text-xs text-neutral-500">~45 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ§ª El mÃ©todo de ablaciÃ³n</h3>
-<p class="text-xs text-neutral-400">Borra y luego demuÃ©stralo</p>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ê°Å¸Â§Âª El mêÂ©todo de ablaciêÂ³n</h3>
+<p class="text-xs text-neutral-400">Borra y luego demuêÂ©stralo</p>
 </a>
 </div>
 </section>
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
 <!-- ===================== MODULO 1.1 ===================== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" id="modulo-1-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="1-1" data-ARCKHê-track="1" id="modulo-1-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold">1.1</span><span class="text-xs text-neutral-500">~40 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ§¬ La configuraciÃ³n envejece</h3>
-<p class="text-neutral-400 text-sm">Cada instrucciÃ³n que escribes corrige la debilidad de UN modelo especÃ­fico, y se convierte en peso muerto cuando el siguiente modelo ya no tiene esa debilidad.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Â¬ La configuraciêÂ³n envejece</h3>
+<p class="text-neutral-400 text-sm">Cada instrucciêÂ³n que escribes corrige la debilidad de UN modelo especêÂ­fico, y se convierte en peso muerto cuando el siguiente modelo ya no tiene esa debilidad.</p>
 <div class="mt-4 flex items-center justify-between max-w-sm">
-<span class="text-xs text-neutral-500">Progreso del mÃ³dulo</span>
-<div aria-label="Progreso del mÃ³dulo 1.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span> <span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span>
+<span class="text-xs text-neutral-500">Progreso del mêÂ³dulo</span>
+<div aria-label="Progreso del mêÂ³dulo 1.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="modulo:1-1" role="progressbar">
+<span class="ARCKHê-meter-pct text-emerald-400 font-bold">0%</span> <span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 6</span>
 </div>
 </div>
 </div>
@@ -205,41 +205,41 @@
 <div class="topic-item">
 <button aria-controls="t1-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ“‰</span>
-<div><span class="font-medium">Entiende quÃ© eliminÃ³ Anthropic</span><span class="text-neutral-500 text-sm ml-2">- mÃ¡s del 80% del prompt</span></div>
+<span class="text-lg">ê°Å¸ââ°</span>
+<div><span class="font-medium">Entiende quêÂ© eliminêÂ³ Anthropic</span><span class="text-neutral-500 text-sm ml-2">- mêÂ¡s del 80% del prompt</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-1-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Boris Cherny, del equipo de Claude Code, contÃ³ en una charla en Y Combinator â€”un dÃ­a despuÃ©s del lanzamiento de Opus 5â€” que el equipo eliminÃ³ <strong>mÃ¡s del 80% del prompt del sistema</strong> del producto. No fue una reescritura ni un ajuste fino: fue un recorte.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Si quien escribiÃ³ el harness descarta cuatro quintas partes de su propio prompt cuando cambia el modelo, no hay motivo para que tu configuraciÃ³n personal â€”escrita para modelos que ya quedaron obsoletosâ€” estÃ© en mejor estado que la suya.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Harness = todo lo que rodea al modelo (prompt del sistema, herramientas, prompts de herramientas). El harness nunca estÃ¡ listo: se reescribe con cada generaciÃ³n de modelos, y reducirlo tambiÃ©n forma parte del trabajo.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Boris Cherny, del equipo de Claude Code, contêÂ³ en una charla en Y Combinator ê¢â¬âun dêÂ­a despuêÂ©s del lanzamiento de Opus 5ê¢â¬â que el equipo eliminêÂ³ <strong>mêÂ¡s del 80% del prompt del sistema</strong> del producto. No fue una reescritura ni un ajuste fino: fue un recorte.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Si quien escribiêÂ³ el harness descarta cuatro quintas partes de su propio prompt cuando cambia el modelo, no hay motivo para que tu configuraciêÂ³n personal ê¢â¬âescrita para modelos que ya quedaron obsoletosê¢â¬â estêÂ© en mejor estado que la suya.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Harness = todo lo que rodea al modelo (prompt del sistema, herramientas, prompts de herramientas). El harness nunca estêÂ¡ listo: se reescribe con cada generaciêÂ³n de modelos, y reducirlo tambiêÂ©n forma parte del trabajo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ§¯</span>
-<div><span class="font-medium">Mira por quÃ© una instrucciÃ³n es una soluciÃ³n fechada</span><span class="text-neutral-500 text-sm ml-2">- extintor para un fuego apagado</span></div>
+<span class="text-lg">ê°Å¸Â§Â¯</span>
+<div><span class="font-medium">Mira por quêÂ© una instrucciêÂ³n es una soluciêÂ³n fechada</span><span class="text-neutral-500 text-sm ml-2">- extintor para un fuego apagado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-1-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La mayor parte del prompt antiguo existÃ­a para corregir comportamientos de un modelo especÃ­fico: â€œno inventes archivosâ€, â€œlee antes de editarâ€, â€œno hagas un resumen al finalâ€. El modelo de hoy ya hace eso por sÃ­ solo: la instrucciÃ³n se convirtiÃ³ en un extintor apuntando a un fuego que ya se apagÃ³.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">No escribiste esa lÃ­nea porque fuera una buena prÃ¡ctica eterna. La escribiste porque, un dÃ­a de 2024, el modelo se equivocÃ³. La lÃ­nea es un registro histÃ³rico de un error â€” y nadie vuelve a revisar el registro despuÃ©s.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Cada instrucciÃ³n tiene una fecha de origen y un modelo objetivo. Al auditar, pregÃºntate sobre cada lÃ­nea: Â«Â¿QuÃ© error evitaba y de cuÃ¡ndo es ese error?Â». Si no sabes responder, es una firme candidata a eliminar.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La mayor parte del prompt antiguo existêÂ­a para corregir comportamientos de un modelo especêÂ­fico: ê¢â¬Åno inventes archivosê¢â¬Â, ê¢â¬Ålee antes de editarê¢â¬Â, ê¢â¬Åno hagas un resumen al finalê¢â¬Â. El modelo de hoy ya hace eso por sêÂ­ solo: la instrucciêÂ³n se convirtiêÂ³ en un extintor apuntando a un fuego que ya se apagêÂ³.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">No escribiste esa lêÂ­nea porque fuera una buena prêÂ¡ctica eterna. La escribiste porque, un dêÂ­a de 2024, el modelo se equivocêÂ³. La lêÂ­nea es un registro histêÂ³rico de un error ê¢â¬â y nadie vuelve a revisar el registro despuêÂ©s.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Cada instrucciêÂ³n tiene una fecha de origen y un modelo objetivo. Al auditar, pregêÂºntate sobre cada lêÂ­nea: êÂ«êÂ¿QuêÂ© error evitaba y de cuêÂ¡ndo es ese error?êÂ». Si no sabes responder, es una firme candidata a eliminar.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ›¡ï¸</span>
-<div><span class="font-medium">Descubre quÃ© sobreviviÃ³ al recorte</span><span class="text-neutral-500 text-sm ml-2">- lo que el modelo no infiere</span></div>
+<span class="text-lg">ê°Å¸âºÂ¡ê¯Â¸Â</span>
+<div><span class="font-medium">Descubre quêÂ© sobreviviêÂ³ al recorte</span><span class="text-neutral-500 text-sm ml-2">- lo que el modelo no infiere</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-1-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El 20% que quedÃ³ no es aleatorio. QuedÃ³ <strong>seguridad</strong>, <strong>permisos</strong>, <strong>anÃ¡lisis estÃ¡tico</strong> e <strong>interfaz</strong> â€” reglas sobre el mundo fuera del modelo, que ningÃºn entrenamiento puede adivinar.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Esta es la lÃ­nea divisoria prÃ¡ctica de toda la auditorÃ­a. Las instrucciones sobre <em>cÃ³mo pensar</em> termina; instrucciÃ³n sobre <em>lo que es verdad en tu entorno</em> se queda. Sin este criterio, recortar es una apuesta.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El 20% que quedêÂ³ no es aleatorio. QuedêÂ³ <strong>seguridad</strong>, <strong>permisos</strong>, <strong>anêÂ¡lisis estêÂ¡tico</strong> e <strong>interfaz</strong> ê¢â¬â reglas sobre el mundo fuera del modelo, que ningêÂºn entrenamiento puede adivinar.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Esta es la lêÂ­nea divisoria prêÂ¡ctica de toda la auditorêÂ­a. Las instrucciones sobre <em>cêÂ³mo pensar</em> termina; instrucciêÂ³n sobre <em>lo que es verdad en tu entorno</em> se queda. Sin este criterio, recortar es una apuesta.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Nunca recortes por reflejo: identidad del proyecto, rutas y fuentes de verdad, branding, cumplimiento, contratos de interfaz y convenciones internas. El modelo es bueno razonando, pero no leyendo tu mente.</p></div>
 </div>
 </div>
@@ -247,42 +247,42 @@
 <div class="topic-item">
 <button aria-controls="t1-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ’¸</span>
-<div><span class="font-medium">Calcula el costo de una lÃ­nea zombi</span><span class="text-neutral-500 text-sm ml-2">- pagas en cada ejecuciÃ³n</span></div>
+<span class="text-lg">ê°Å¸âÂ¸</span>
+<div><span class="font-medium">Calcula el costo de una lêÂ­nea zombi</span><span class="text-neutral-500 text-sm ml-2">- pagas en cada ejecuciêÂ³n</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-1-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Una lÃ­nea inÃºtil no es neutra. Cuesta tres cosas al mismo tiempo: <strong>contexto consumido</strong> en cada ejecuciÃ³n, <strong>autonomÃ­a reducida</strong> (el modelo obedece un camino peor que el que elegirÃ­a) y una <strong>regla que nadie se atreve a borrar</strong> porque nadie sabe ya quÃ© protege.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El costo es compuesto: 40 lÃ­neas obsoletas no cuestan 40 lÃ­neas una sola vez, sino 40 lÃ­neas multiplicadas por el nÃºmero de ejecuciones del aÃ±o â€” y un poco de comportamiento inconsistente en cada una.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">La instrucciÃ³n es una deuda con intereses. De ahÃ­ la regla del curso: cada lÃ­nea es <em>culpable de complejidad hasta que demuestre su utilidad</em> â€” la carga de la prueba recae en la lÃ­nea, no en quien quiere borrarla.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Una lêÂ­nea inêÂºtil no es neutra. Cuesta tres cosas al mismo tiempo: <strong>contexto consumido</strong> en cada ejecuciêÂ³n, <strong>autonomêÂ­a reducida</strong> (el modelo obedece un camino peor que el que elegirêÂ­a) y una <strong>regla que nadie se atreve a borrar</strong> porque nadie sabe ya quêÂ© protege.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El costo es compuesto: 40 lêÂ­neas obsoletas no cuestan 40 lêÂ­neas una sola vez, sino 40 lêÂ­neas multiplicadas por el nêÂºmero de ejecuciones del aêÂ±o ê¢â¬â y un poco de comportamiento inconsistente en cada una.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">La instrucciêÂ³n es una deuda con intereses. De ahêÂ­ la regla del curso: cada lêÂ­nea es <em>culpable de complejidad hasta que demuestre su utilidad</em> ê¢â¬â la carga de la prueba recae en la lêÂ­nea, no en quien quiere borrarla.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ”¬</span>
-<div><span class="font-medium">Reconoce los 6 sÃ­ntomas de sedimentos</span><span class="text-neutral-500 text-sm ml-2">- el diagnÃ³stico rÃ¡pido</span></div>
+<span class="text-lg">ê°Å¸âÂ¬</span>
+<div><span class="font-medium">Reconoce los 6 sêÂ­ntomas de sedimentos</span><span class="text-neutral-500 text-sm ml-2">- el diagnêÂ³stico rêÂ¡pido</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-1-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Seis seÃ±ales de que la config acumulÃ³ sedimento: <strong>CLAUDE.md de 300 lÃ­neas</strong>; <strong>la misma regla repetida en 3 skills</strong>; <strong>habilidad que enseÃ±a al modelo a pensar</strong>; <strong>paso a paso de 12 etapas</strong>; <strong>reglas que se contradicen</strong>; e <strong>ninguna verificaciÃ³n</strong> diciendo cÃ³mo comprobar el resultado.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Cada sÃ­ntoma apunta a un diagnÃ³stico distinto: el tamaÃ±o sugiere legado, la repeticiÃ³n sugiere redundancia, un guion largo sugiere microgestiÃ³n y las contradicciones sugieren que nadie revisa. Es el filtro de 5 minutos antes de la auditorÃ­a formal.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">El sexto sÃ­ntoma es el mÃ¡s engaÃ±oso: una configuraciÃ³n llena de Ã³rdenes y sin <em>ninguno</em> el criterio de verificaciÃ³n le dice al modelo cÃ³mo actuar, pero nunca cÃ³mo saber si acertÃ³. Esta es la Ãºnica categorÃ­a que normalmente falta â€” y que deberÃ­as <em>aÃ±adir</em>.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Seis seêÂ±ales de que la config acumulêÂ³ sedimento: <strong>CLAUDE.md de 300 lêÂ­neas</strong>; <strong>la misma regla repetida en 3 skills</strong>; <strong>habilidad que enseêÂ±a al modelo a pensar</strong>; <strong>paso a paso de 12 etapas</strong>; <strong>reglas que se contradicen</strong>; e <strong>ninguna verificaciêÂ³n</strong> diciendo cêÂ³mo comprobar el resultado.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Cada sêÂ­ntoma apunta a un diagnêÂ³stico distinto: el tamaêÂ±o sugiere legado, la repeticiêÂ³n sugiere redundancia, un guion largo sugiere microgestiêÂ³n y las contradicciones sugieren que nadie revisa. Es el filtro de 5 minutos antes de la auditorêÂ­a formal.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">El sexto sêÂ­ntoma es el mêÂ¡s engaêÂ±oso: una configuraciêÂ³n llena de êÂ³rdenes y sin <em>ninguno</em> el criterio de verificaciêÂ³n le dice al modelo cêÂ³mo actuar, pero nunca cêÂ³mo saber si acertêÂ³. Esta es la êÂºnica categorêÂ­a que normalmente falta ê¢â¬â y que deberêÂ­as <em>aêÂ±adir</em>.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§¾</span>
-<div><span class="font-medium">Encuentra 3 instrucciones heredadas en tu configuraciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- ejercicio de inventario</span></div>
+<span class="text-lg">ê°Å¸Â§Â¾</span>
+<div><span class="font-medium">Encuentra 3 instrucciones heredadas en tu configuraciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- ejercicio de inventario</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-1-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Abre tu <code class="text-emerald-400">~/.claude/CLAUDE.md</code> (y/o el de un proyecto) y marca a mano tres instrucciones que existen para corregir un comportamiento antiguo. Para cada una, anota quÃ© intenta evitar y de quÃ© Ã©poca/modelo surgiÃ³.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Leer sobre el recorte del 80% no cambia nada; encontrar tus propias tres lÃ­neas inÃºtiles sÃ­. AquÃ­ es donde la config real del alumno entra en el curso: atraviesa las cuatro rutas.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Criterio de salida: puedes seÃ±alar las tres lÃ­neas y responder, para cada una, Â«quÃ© evitaÂ» y Â«cuÃ¡ndo surgiÃ³Â». AÃºn no borres nada: este mÃ³dulo es solo el inventario.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Abre tu <code class="text-emerald-400">~/.claude/CLAUDE.md</code> (y/o el de un proyecto) y marca a mano tres instrucciones que existen para corregir un comportamiento antiguo. Para cada una, anota quêÂ© intenta evitar y de quêÂ© êÂ©poca/modelo surgiêÂ³.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Leer sobre el recorte del 80% no cambia nada; encontrar tus propias tres lêÂ­neas inêÂºtiles sêÂ­. AquêÂ­ es donde la config real del alumno entra en el curso: atraviesa las cuatro rutas.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Criterio de salida: puedes seêÂ±alar las tres lêÂ­neas y responder, para cada una, êÂ«quêÂ© evitaêÂ» y êÂ«cuêÂ¡ndo surgiêÂ³êÂ». AêÂºn no borres nada: este mêÂ³dulo es solo el inventario.</p></div>
 </div>
 </div>
 </div>
@@ -293,15 +293,15 @@
 </div>
 </div>
 <!-- ===================== MODULO 1.2 ===================== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" id="modulo-1-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="1-2" data-ARCKHê-track="1" id="modulo-1-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold">1.2</span><span class="text-xs text-neutral-500">~45 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ§ª El mÃ©todo de ablaciÃ³n</h3>
-<p class="text-neutral-400 text-sm">La ablaciÃ³n es borrar para medir. Reconstruye basÃ¡ndote en evidencia, nunca en predicciones.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Âª El mêÂ©todo de ablaciêÂ³n</h3>
+<p class="text-neutral-400 text-sm">La ablaciêÂ³n es borrar para medir. Reconstruye basêÂ¡ndote en evidencia, nunca en predicciones.</p>
 <div class="mt-4 flex items-center justify-between max-w-sm">
-<span class="text-xs text-neutral-500">Progreso del mÃ³dulo</span>
-<div aria-label="Progreso del mÃ³dulo 1.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:1-2" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span> <span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span>
+<span class="text-xs text-neutral-500">Progreso del mêÂ³dulo</span>
+<div aria-label="Progreso del mêÂ³dulo 1.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter text-sm" data-ARCKHê-meter="modulo:1-2" role="progressbar">
+<span class="ARCKHê-meter-pct text-emerald-400 font-bold">0%</span> <span class="ARCKHê-meter-count text-neutral-400 ml-2">0 de 6</span>
 </div>
 </div>
 </div>
@@ -309,27 +309,27 @@
 <div class="topic-item">
 <button aria-controls="t1-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ”Ž</span>
-<div><span class="font-medium">Entiende quÃ© significa la ablaciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- eliminar para medir</span></div>
+<span class="text-lg">ê°Å¸âÅ½</span>
+<div><span class="font-medium">Entiende quêÂ© significa la ablaciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- eliminar para medir</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-2-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">AblaciÃ³n es un tÃ©rmino tomado de la investigaciÃ³n: tÃº <strong>elimina un componente</strong> del sistema y observa quÃ© cambia en el resultado. Si nada empeora, el componente no estaba contribuyendo: eliminarlo es la medida.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo contrario de lo que hacemos por instinto: agregar instrucciones hasta que funcione. Agregar no demuestra nada, porque el sistema tambiÃ©n funcionarÃ­a sin ellas. Solo quitarlas permite distinguir lo que actÃºa de lo que solo ocupa espacio.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">AblaciÃ³n â‰  limpieza. Limpiar es borrar lo que parece feo; la ablaciÃ³n es borrar y <em>medir</em>. Sin observaciones despuÃ©s del recorte, solo eliminaste un archivo.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">AblaciêÂ³n es un têÂ©rmino tomado de la investigaciêÂ³n: têÂº <strong>elimina un componente</strong> del sistema y observa quêÂ© cambia en el resultado. Si nada empeora, el componente no estaba contribuyendo: eliminarlo es la medida.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo contrario de lo que hacemos por instinto: agregar instrucciones hasta que funcione. Agregar no demuestra nada, porque el sistema tambiêÂ©n funcionarêÂ­a sin ellas. Solo quitarlas permite distinguir lo que actêÂºa de lo que solo ocupa espacio.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">AblaciêÂ³n ê¢â°Â  limpieza. Limpiar es borrar lo que parece feo; la ablaciêÂ³n es borrar y <em>medir</em>. Sin observaciones despuêÂ©s del recorte, solo eliminaste un archivo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ—“ï¸</span>
-<div><span class="font-medium">MÃ¡rcalo cuando lo borres</span><span class="text-neutral-500 text-sm ml-2">- ~6 meses o un modelo nuevo</span></div>
+<span class="text-lg">ê°Å¸ââê¯Â¸Â</span>
+<div><span class="font-medium">MêÂ¡rcalo cuando lo borres</span><span class="text-neutral-500 text-sm ml-2">- ~6 meses o un modelo nuevo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-2-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El consejo es directo: cada <strong>~6 meses</strong> y cada <strong>gran lanzamiento de modelo</strong>, elimina el <code class="text-emerald-400">CLAUDE.md</code>, las skills y los hooks, y mira quÃ© hace el modelo sin ellos.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El desencadenante debe depender del calendario, no del estado de Ã¡nimo. Nadie se despierta con ganas de auditar su propia configuraciÃ³n; sin una fecha marcada, el sedimento solo crece hasta convertirse en un problema visible.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El consejo es directo: cada <strong>~6 meses</strong> y cada <strong>gran lanzamiento de modelo</strong>, elimina el <code class="text-emerald-400">CLAUDE.md</code>, las skills y los hooks, y mira quêÂ© hace el modelo sin ellos.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El desencadenante debe depender del calendario, no del estado de êÂ¡nimo. Nadie se despierta con ganas de auditar su propia configuraciêÂ³n; sin una fecha marcada, el sedimento solo crece hasta convertirse en un problema visible.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Un modelo nuevo es la mejor oportunidad: es justo cuando la mayor cantidad de instrucciones antiguas acaba de quedar obsoleta de una sola vez. Borrar tiene que hacerse en git: reversible, no heroico.</p></div>
 </div>
 </div>
@@ -337,56 +337,56 @@
 <div class="topic-item">
 <button aria-controls="t1-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸªœ</span>
-<div><span class="font-medium">Sigue las 4 etapas de la reconstrucciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- borrar, usar, observar, devolver</span></div>
+<span class="text-lg">ê°Å¸ÂªÅ</span>
+<div><span class="font-medium">Sigue las 4 etapas de la reconstrucciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- borrar, usar, observar, devolver</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-2-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El ciclo tiene cuatro pasos, en este orden: <strong>1) borrar</strong> â†’ <strong>2) usar en trabajo real</strong> (no en una prueba de juguete) â†’ <strong>3) observa dÃ³nde tropieza</strong> â†’ <strong>4) devolver una instrucciÃ³n solo despuÃ©s de ver que el mismo fallo se repite</strong>.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La etapa 2 es la que todos se saltan. Si pruebas con una tarea artificial, el modelo acierta y llegas a una conclusiÃ³n equivocada; el sedimento solo aparece en las tareas tediosas y especÃ­ficas de tu dÃ­a a dÃ­a.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Eres pÃ©simo prediciendo quÃ© lÃ­nea necesita el modelo; por eso la evidencia va antes de la instrucciÃ³n, y no al revÃ©s. Registra en un diario (<code class="text-emerald-400">ablacao-diario.md</code>): aciertos, tropiezos, Â¿se repitiÃ³?</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El ciclo tiene cuatro pasos, en este orden: <strong>1) borrar</strong> ê¢â â <strong>2) usar en trabajo real</strong> (no en una prueba de juguete) ê¢â â <strong>3) observa dêÂ³nde tropieza</strong> ê¢â â <strong>4) devolver una instrucciêÂ³n solo despuêÂ©s de ver que el mismo fallo se repite</strong>.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La etapa 2 es la que todos se saltan. Si pruebas con una tarea artificial, el modelo acierta y llegas a una conclusiêÂ³n equivocada; el sedimento solo aparece en las tareas tediosas y especêÂ­ficas de tu dêÂ­a a dêÂ­a.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Eres pêÂ©simo prediciendo quêÂ© lêÂ­nea necesita el modelo; por eso la evidencia va antes de la instrucciêÂ³n, y no al revêÂ©s. Registra en un diario (<code class="text-emerald-400">ablacao-diario.md</code>): aciertos, tropiezos, êÂ¿se repitiêÂ³?</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ§°</span>
-<div><span class="font-medium">Establece tu lÃ­nea de base</span><span class="text-neutral-500 text-sm ml-2">- CLAUDE_CODE_SIMPLE=1</span></div>
+<span class="text-lg">ê°Å¸Â§Â°</span>
+<div><span class="font-medium">Establece tu lêÂ­nea de base</span><span class="text-neutral-500 text-sm ml-2">- CLAUDE_CODE_SIMPLE=1</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-2-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Dos herramientas establecen la lÃ­nea de base del Â«modelo sin modificarÂ»: la <strong>flag de prompt del sistema</strong> al iniciar y <code class="text-emerald-400">CLAUDE_CODE_SIMPLE=1</code>, que elimina todos los prompts, incluidos los de las herramientas.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Sin una lÃ­nea de base no tienes con quÃ© comparar. Y aquÃ­ hay un hallazgo contraintuitivo: <strong>sin prompts, el modelo se vuelve ligeramente mÃ¡s inteligente</strong> â€” los prompts existen en buena medida para que el producto se comporte como la persona espera, no para que el modelo piense mejor.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">LÃ­nea de base = misma tarea, config vacÃ­a. Si la versiÃ³n con config no supera la lÃ­nea de base en un trabajo real, la config estÃ¡ cobrando sin aportar nada.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Dos herramientas establecen la lêÂ­nea de base del êÂ«modelo sin modificarêÂ»: la <strong>flag de prompt del sistema</strong> al iniciar y <code class="text-emerald-400">CLAUDE_CODE_SIMPLE=1</code>, que elimina todos los prompts, incluidos los de las herramientas.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Sin una lêÂ­nea de base no tienes con quêÂ© comparar. Y aquêÂ­ hay un hallazgo contraintuitivo: <strong>sin prompts, el modelo se vuelve ligeramente mêÂ¡s inteligente</strong> ê¢â¬â los prompts existen en buena medida para que el producto se comporte como la persona espera, no para que el modelo piense mejor.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">LêÂ­nea de base = misma tarea, config vacêÂ­a. Si la versiêÂ³n con config no supera la lêÂ­nea de base en un trabajo real, la config estêÂ¡ cobrando sin aportar nada.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸŽ¯</span>
+<span class="text-lg">ê°Å¸Å½Â¯</span>
 <div><span class="font-medium">Retira tus evaluaciones en el momento adecuado</span><span class="text-neutral-500 text-sm ml-2">- de 1 a 3 generaciones</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-2-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Eval es la prueba con la que mides al agente. Y tambiÃ©n envejece: una eval Ãºtil sobrevive de <strong>1 a 3 generaciones de modelo</strong> antes de saturarse â€” todos pasan por eso, ya no distingue nada.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una baterÃ­a de evals saturadas da una sensaciÃ³n cÃ³moda de seguridad y no detecta ninguna regresiÃ³n. Es el mismo peso muerto que CLAUDE.md, pero en la capa de pruebas.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Crea evals donde tÃº <em>viste</em> que el modelo tropiece; retira las que llevan dos generaciones en 100%. Una buena eval todavÃ­a puede reprobar a alguien.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Eval es la prueba con la que mides al agente. Y tambiêÂ©n envejece: una eval êÂºtil sobrevive de <strong>1 a 3 generaciones de modelo</strong> antes de saturarse ê¢â¬â todos pasan por eso, ya no distingue nada.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una baterêÂ­a de evals saturadas da una sensaciêÂ³n cêÂ³moda de seguridad y no detecta ninguna regresiêÂ³n. Es el mismo peso muerto que CLAUDE.md, pero en la capa de pruebas.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Crea evals donde têÂº <em>viste</em> que el modelo tropiece; retira las que llevan dos generaciones en 100%. Una buena eval todavêÂ­a puede reprobar a alguien.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t1-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">â™»ï¸</span>
-<div><span class="font-medium">Aplica la regla de reintroducciÃ³n</span><span class="text-neutral-500 text-sm ml-2">- las 4 condiciones</span></div>
+<span class="text-lg">ê¢â¢Â»ê¯Â¸Â</span>
+<div><span class="font-medium">Aplica la regla de reintroducciêÂ³n</span><span class="text-neutral-500 text-sm ml-2">- las 4 condiciones</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-2-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Una instrucciÃ³n solo vuelve si se cumplen las cuatro condiciones: <strong>1)</strong> hubo un fallo real en un trabajo real; <strong>2)</strong> se repitiÃ³ la misma clase de falla; <strong>3)</strong> una instrucciÃ³n especÃ­fica lo resuelve; <strong>4)</strong> entra en la forma mÃ¡s breve posible.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Sin este filtro, la config vuelve a su tamaÃ±o original en dos semanas. La condiciÃ³n 2 es el filtro que mÃ¡s lÃ­neas ahorra: un fallo aislado suele ser una variaciÃ³n normal, no un patrÃ³n.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">La condiciÃ³n 4 es cualitativa: prefiere una frase de criterio (Â«el build tiene que pasar antes del commitÂ») a un procedimiento de 12 pasos. El criterio preserva la autonomÃ­a; el procedimiento la destruye.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Una instrucciêÂ³n solo vuelve si se cumplen las cuatro condiciones: <strong>1)</strong> hubo un fallo real en un trabajo real; <strong>2)</strong> se repitiêÂ³ la misma clase de falla; <strong>3)</strong> una instrucciêÂ³n especêÂ­fica lo resuelve; <strong>4)</strong> entra en la forma mêÂ¡s breve posible.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Sin este filtro, la config vuelve a su tamaêÂ±o original en dos semanas. La condiciêÂ³n 2 es el filtro que mêÂ¡s lêÂ­neas ahorra: un fallo aislado suele ser una variaciêÂ³n normal, no un patrêÂ³n.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">La condiciêÂ³n 4 es cualitativa: prefiere una frase de criterio (êÂ«el build tiene que pasar antes del commitêÂ») a un procedimiento de 12 pasos. El criterio preserva la autonomêÂ­a; el procedimiento la destruye.</p></div>
 </div>
 </div>
 </div>
@@ -398,8 +398,8 @@
 </div>
 <!-- Navegacao -->
 <div class="flex flex-col sm:flex-row gap-4 mt-12">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../../index.html">â† Volver al inicio</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha2/index.html">PrÃ³xima ruta: CÃ³mo diagnosticar â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../../index.html">ê¢â Â Volver al inicio</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha2/index.html">PrêÂ³xima ruta: CêÂ³mo diagnosticar ê¢â â</a>
 </div>
 </div>
 </main>
@@ -407,30 +407,30 @@
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-1-1" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.1</span><span class="font-semibold">La configuraciÃ³n envejece</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.1</span><span class="font-semibold">La configuraciêÂ³n envejece</span></div>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-1.html" title="MÃ³dulo 1.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-1.html" title="MêÂ³dulo 1.1"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-1-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.2</span><span class="font-semibold">El mÃ©todo de ablaciÃ³n</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.2</span><span class="font-semibold">El mêÂ©todo de ablaciêÂ³n</span></div>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-2.html" title="MÃ³dulo 1.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-2.html" title="MêÂ³dulo 1.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>AuditorÃ­a por ablaciÃ³n â€” ARCKHÉ Â· 2026</p>
+<p>AuditorêÂ­a por ablaciêÂ³n ê¢â¬â ARCKHê êÂ· 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </p>
-<p class="text-xs">MÃ©todo y visiÃ³n: Boris Cherny (Anthropic) â€” charla en Y Combinator sobre el recorte del 80% del prompt del sistema de Claude Code.</p>
+<p class="text-xs">MêÂ©todo y visiêÂ³n: Boris Cherny (Anthropic) ê¢â¬â charla en Y Combinator sobre el recorte del 80% del prompt del sistema de Claude Code.</p>
 </div>
 </footer>
 <script>
@@ -455,12 +455,12 @@
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}'); p.theme = dark ? 'ARCKHê-dark' : 'claro'; localStorage.setItem('ARCKHê.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
 </script>
 </body>
 </html>
