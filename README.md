@@ -1,8 +1,8 @@
 # ê¢Åâê¯Â¸Â Auditoria de AblaêÂ§êÂ£o ê¢â¬â curso ARCKHê
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -45,7 +45,7 @@ Quatro entregêÂ¡veis sobre a sua configuraêÂ§êÂ£o: (1) relatê�
 ## Estrutura de arquivos
 
 ```
-curso-ablacao/
+arckhe-curso-ablacao/
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html                  # landing do curso
 ê¢âÅê¢ââ¬ê¢ââ¬ assets/
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ learn.css               # camada de aprendizagem (temas, prose, controles)
@@ -78,6 +78,6 @@ MêÂ©todo e visêÂ£o: **Boris Cherny** (Anthropic), palestra na Y Combin
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
