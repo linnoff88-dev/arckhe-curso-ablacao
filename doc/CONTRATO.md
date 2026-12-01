@@ -179,7 +179,7 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
 7. Index de trilha: seêÂ§êÂ£o `Mapa da trilha` (nome exato) + `ConteêÂºdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
 8. Cada card de mêÂ³dulo no index tem `id="modulo-X-Y"`, botêÂ£o "Ver em Modal" e link "Ver Completo".
 9. MêÂ³dulo: 6 seêÂ§êÂµes `<section id="topico-N" data-ARCKHê-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, ê¢â°Â¥1 code box).
-10. ê¢â°Â¥1 SVG inline `role="img"` + `aria-label` por mêÂ³dulo (hero SVG no index da trilha), cor da trilha + ciano `#38bdf8`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` sêÂ³ na caixa-foco.
+10. ê¢â°Â¥1 SVG inline `role="img"` + `aria-label` por mêÂ³dulo (hero SVG no index da trilha), cor da trilha + ciano `#697B93`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` sêÂ³ na caixa-foco.
 11. BotêÂ£o "marcar como lido" ao fim de cada `<section>` (`data-ARCKHê-read-toggle`, `aria-pressed="false"`, `justify-start`).
 12. `data-ARCKHê-block` nos parêÂ¡grafos de prosa principais.
 13. Sem emoji-decoraêÂ§êÂ£o vazia: toda ilustraêÂ§êÂ£o com legenda que ensina.
