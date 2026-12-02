@@ -11,7 +11,7 @@
 | **PrêÂ©-requisitos** | Ter o Claude Code instalado e em uso; ter pelo menos um `CLAUDE.md` (global ou de projeto) e/ou skills prêÂ³prias; noêÂ§êÂ£o bêÂ¡sica de git e terminal. |
 | **Objetivo geral** | Ao final, o aluno sabe **diagnosticar** a prêÂ³pria configuraêÂ§êÂ£o de agente (classificar cada instruêÂ§êÂ£o, achar peso morto, redundêÂ¢ncia e microgerenciamento), **propor uma versêÂ£o mêÂ­nima** e **provar por teste de ablaêÂ§êÂ£o** que a versêÂ£o mêÂ­nima nêÂ£o perdeu qualidade ê¢â¬â repetindo isso a cada lanêÂ§amento de modelo. |
 | **Base** | Palestra de Boris Cherny (Y Combinator, "cortamos 80% do prompt do Claude Code") + skill `audit-ablacao` (somente diagnêÂ³stico) deste repositêÂ³rio. |
-| **Formato** | Curso HTML ARCKHê em **trilhas ê¢â â mêÂ³dulos**, cada mêÂ³dulo com: objetivo, conteêÂºdo, exercêÂ­cio prêÂ¡tico e **critêÂ©rio de saêÂ­da verificêÂ¡vel**. CompatêÂ­vel com `formato-curso-v2` e `formato-curso-v5` (no v5, os mêÂ³dulos 3 e 5 precisam de simplificaêÂ§êÂ£o de vocabulêÂ¡rio e mais analogias). |
+| **Formato** | Curso HTML ARCKHÉ em **trilhas ê¢â â mêÂ³dulos**, cada mêÂ³dulo com: objetivo, conteêÂºdo, exercêÂ­cio prêÂ¡tico e **critêÂ©rio de saêÂ­da verificêÂ¡vel**. CompatêÂ­vel com `formato-curso-v2` e `formato-curso-v5` (no v5, os mêÂ³dulos 3 e 5 precisam de simplificaêÂ§êÂ£o de vocabulêÂ¡rio e mais analogias). |
 | **Carga estimada** | ~6 h de conteêÂºdo + ~4 h de prêÂ¡tica na prêÂ³pria config (total ~10 h, distribuêÂ­vel em 1 semana). |
 | **Fio condutor** | Uma **config real do aluno** (a global `~/.claude/` ou a de um projeto) atravessa o curso inteiro: êÂ© auditada no mêÂ³dulo 5, cortada no 6, testada no 7 e colocada em ciclo no 8. |
 | **Regra do curso** | Assim como a skill, o curso **nêÂ£o manda apagar nada por impulso**: primeiro diagnêÂ³stico, depois proposta, depois teste ê¢â¬â a aplicaêÂ§êÂ£o êÂ© sempre decisêÂ£o consciente do aluno. |
@@ -214,7 +214,7 @@ Fora do escopo do curso: `README.md` êÂ§8 (receita de git/GitHub Pages/port
 
 ---
 
-## SugestêÂ£o de vêÂ­deos por mêÂ³dulo (se for gerar com `videos-cursos-ARCKHê`)
+## SugestêÂ£o de vêÂ­deos por mêÂ³dulo (se for gerar com `videos-cursos-ARCKHÉ`)
 
 Um vêÂ­deo curto (3ê¢â¬â6 min) por mêÂ³dulo + um de landing. Gancho de cada um:
 
