@@ -1,15 +1,35 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<meta content="ARCKHÉ course: audit your CLAUDE.md, skills, and hooks using the ablation method. Diagnose, cut safely, and prove with a test that the minimal config didnâ€™t make things worse." name="description"/>
-<title>Ablation Audit | Trim Claude Code without losing quality</title>
-<script>
-  (function () {
+<!DOCTYPE html> <html class="dark" lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <meta content="ablacao" name="ARCKHÉ-course"> <meta content="ARCKHÉ course: audit your CLAUDE.md, skills, and hooks using the ablation method. Diagnose, cut safely, and prove with a test that the minimal config didnâ€™t make things worse." name="description"> <title>Ablation Audit | Trim Claude Code without losing quality</title> <script> (function () {
     try {
       var html = document.documentElement;
       var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
@@ -36,10 +56,7 @@
       s.setProperty('--accent-h', a[0]+''); s.setProperty('--accent-s', a[1]+'%'); s.setProperty('--accent-l', a[2]+'%');
       s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
-  })();
-  </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {
+  })(); </script> <script data-arckhé-manifest="" type="application/json"> {
     "course": "ablacao",
     "tracks": [
       { "n": "1", "title": "Por que apagar", "modules": [
@@ -59,331 +76,7 @@
         { "id": "4-2", "title": "O ciclo continuo", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" }
       ]}
     ]
-  }
-  </script>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../assets/learn.css" rel="stylesheet"/>
-<link href="../assets/curso.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Skip to content</a>
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14 gap-2">
-<div class="flex items-center space-x-3 flex-shrink-0">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span>
-</a>
-<span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-<span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
-</div>
-<div class="flex items-center space-x-1">
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Why delete</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="curso/trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnose</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="curso/trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Audit</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="curso/trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Prove and maintain</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="My journey" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
-</button>
-<button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<main id="conteudo">
-<!-- ===================== HERO ===================== -->
-<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-14 border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">COMPLETE COURSE Â· 2026</span>
-<h1 class="text-4xl sm:text-5xl font-bold mb-4">âœ‚ï¸ Ablation Audit</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-6">
-      Anthropic deleted <strong class="text-amber-400">more than 80%</strong> of Claude Code's system prompt when Opus 5 came out.
-      This course teaches you to do the same with your <strong class="text-emerald-400">CLAUDE.md</strong>, your
-      <strong class="text-purple-400">skills</strong> and yours <strong class="text-blue-400">hooks</strong> â€” diagnosing line by
-      line, cutting safely, and <strong class="text-amber-400">proving it through testing</strong> that the minimum version didnâ€™t make things worse.
-    </p>
-<div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 max-w-3xl mb-8">
-<p class="text-xl text-neutral-100 leading-relaxed mb-2">
-        â€œEvery line in your configuration is <strong class="text-amber-400">guilty of complexity until proven useful</strong>.â€
-      </p>
-<p class="text-sm text-neutral-400">
-        But the goal isn't to cut as much as possible. It's to maximize
-        <strong class="text-neutral-300">quality + autonomy + verifiability ê· complexity</strong>.
-      </p>
-</div>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mb-8">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">4</div><div class="text-xs text-neutral-400">Tracks</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">8</div><div class="text-xs text-neutral-400">Modules</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">48</div><div class="text-xs text-neutral-400">Topics</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">~6h30</div><div class="text-xs text-neutral-400">Duration</div>
-</div>
-</div>
-<!-- Progresso do curso + continuar -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-5 max-w-3xl">
-<div class="flex items-center justify-between mb-3">
-<h2 class="text-sm font-semibold text-neutral-300">Your course progress</h2>
-<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="curso" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span>
-<span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 48</span>
-</div>
-</div>
-<div class="flex justify-start flex-wrap gap-3">
-<a class="px-4 py-2 text-sm bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">Start with module 1.1</a>
-<button class="px-4 py-2 text-sm bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors" data-ARCKHÉ-journey-open="" type="button">My journey / continue</button>
-</div>
-<p class="text-xs text-neutral-500 mt-3">Your progress, questions, and notes are saved in your own browser. Nothing is uploaded to any server.</p>
-</div>
-</div>
-</header>
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-<!-- ===================== A TESE (hero SVG) ===================== -->
-<section class="mb-16">
-<h2 class="text-2xl font-bold mb-4">Why the config that worked became dead weight</h2>
-<p class="text-neutral-300 mb-6 max-w-3xl leading-relaxed">
-      Every instruction you wrote is the <strong class="text-amber-400">fixing a specific modelâ€™s weakness</strong>.
-      When the next model no longer has that weakness, the instruction doesnâ€™t disappear on its own: it keeps being reread every
-      time it runs, taking up context and limiting the model. <strong>Ablation</strong> is the method for finding out which lines still
-      justify their costâ€”you remove them and measure instead of guessing.
-    </p>
-<div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-4 overflow-hidden">
-<svg aria-label="On the left, a tall stack of blocks labeled accumulated configuration, with layers for legacy, redundancy, and micromanagement. In the center, a cyan ablation step with the words remove and measure. On the right, a short stack labeled minimal configuration, containing context, guardrails, criteria, and verification, with a trash can beside it holding the discarded blocks." class="w-full h-auto" role="img" viewbox="0 0 1000 300">
-<defs>
-<lineargradient id="lp-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#AA85B1"></stop><stop offset="1" stop-color="#6C67BD"></stop></lineargradient>
-<filter height="180%" id="lp-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<pattern height="32" id="lp-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.12" r="1.3"></circle></pattern>
-<marker id="lp-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker>
-<marker id="lp-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
-</defs>
-<rect fill="url(#lp-grid)" height="300" width="1000" x="0" y="0"></rect>
-<!-- PILHA GORDA (esquerda) -->
-<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="150" y="34">ACCUMULATED CONFIG</text>
-<g font-family="Inter,sans-serif" font-size="12.5">
-<rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="52"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="72">two-model-generations-old legacy</text>
-<rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="88"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="108">a rule repeated in 3 skills</text>
-<rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="124"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="144">12-step process</text>
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="196" x="52" y="160"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="180">paths and sources of truth</text>
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="196" x="52" y="196"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="216">security and compliance</text>
-</g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="150" y="252">read in full on EVERY run</text>
-<!-- ABLAê‡êƒO (centro) -->
-<path d="M262,140 L360,140" fill="none" marker-end="url(#lp-ahc)" opacity="0.55" stroke="#697B93" stroke-width="1.8"></path>
-<g filter="url(#lp-glow)"><rect fill="#0e1b26" height="72" rx="14" stroke="#697B93" stroke-width="2" width="188" x="368" y="104"></rect></g>
-<text fill="#697B93" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="462" y="132">ablation</text>
-<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="462" y="154">remove Â· use for real Â· measure</text>
-<path d="M568,140 L666,140" fill="none" marker-end="url(#lp-ah)" opacity="0.55" stroke="#AA85B1" stroke-width="1.8"></path>
-<!-- PILHA MêNIMA (direita) -->
-<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="800" y="34">MINIMAL CONFIG</text>
-<g font-family="Inter,sans-serif" font-size="12.5">
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="252" x="674" y="88"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="108">context the model canâ€™t infer</text>
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="252" x="674" y="124"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="144">guardrails and exit criteria</text>
-</g>
-<g filter="url(#lp-glow)"><rect fill="#0e2018" height="34" rx="9" stroke="#34d399" stroke-width="2" width="252" x="674" y="160"></rect></g>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="800" y="182">verification (what almost everyone forgets)</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="228">the rest became a skill â€” loaded only when the task calls for it</text>
-<text fill="#f87171" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="252">what disappeared only comes back after failing twice</text>
-</svg>
-</div>
-<p class="text-sm text-neutral-400 mb-8 max-w-3xl">
-<strong class="text-neutral-300">What to look at:</strong> in the left stack, the gray blocks are fixes for models that are no longer
-      in useâ€”and yet theyâ€™re reread on every run. The amber blocks are the ones the model <em>canâ€™t infer it on its own</em>:
-      these survive the ablation intact. On the right, notice the green block: <strong class="text-emerald-400">verification</strong> is the
-      only item that normally <em>enters</em> into an audit instead of going outâ€”thatâ€™s the costliest gap of all.
-    </p>
-</section>
-<!-- ===================== O QUE VOCE VAI SABER FAZER ===================== -->
-<section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">What youâ€™ll know how to do at the end</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h3 class="font-bold text-emerald-400 mb-4">âœ“ Youâ€™ll leave here able to</h3>
-<ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Classify any instruction in your config into a category and a decision</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Rewrite â€œdo A, then Bâ€ as an objective + guardrails + criteria + verification</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Run the skill <code class="text-purple-400">audit-ablacao</code> and read the 10-section report</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Move the procedure from <code>CLAUDE.md</code> for skills loaded on demand</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Prove with A/B/C testing on real tasks that the minimal version didn't get worse</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Keep the config auditable â€” knowing why each remaining line survived</span></li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h3 class="font-bold text-red-400 mb-4">âœ— What this course does NOT do</h3>
-<ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Doesn't tell you to delete everything on impulseâ€”diagnose first, then test</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Donâ€™t treat â€œsmallerâ€ as synonymous with â€œbetterâ€: short prompts without context break things</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Doesn't teach Claude Code from scratchâ€”it assumes you already use it and have a config</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Don't cut security, compliance, integrations, or sources of truth</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Don't bring the instruction back as a precautionâ€”only after a real, repeated failure</span></li>
-</ul>
-</div>
-</div>
-</section>
-<!-- ===================== TRILHAS ===================== -->
-<section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">The 4 tracks</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-all" href="curso/trilha1/index.html">
-<div class="flex items-center justify-between mb-3">
-<span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full">PATH 1</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~1h25</span>
-</div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸ§¬ Why delete</h3>
-<p class="text-neutral-400 text-sm mb-4">The 80% cut at Anthropic, why configuration gets stale, and the four-step ablation method.</p>
-<div aria-label="Track progress 1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span>
-</div>
-</a>
-<a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-all" href="curso/trilha2/index.html">
-<div class="flex items-center justify-between mb-3">
-<span class="px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">PATH 2</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~1h40</span>
-</div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ðŸ” How to diagnose</h3>
-<p class="text-neutral-400 text-sm mb-4">The 10 categories, the 6 decisions, the 7 questionsâ€”and turning a cake recipe into a criterion with verification.</p>
-<div aria-label="Track progress 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:2" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-blue-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span>
-</div>
-</a>
-<a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-all" href="curso/trilha3/index.html">
-<div class="flex items-center justify-between mb-3">
-<span class="px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full">PATH 3</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~1h40</span>
-</div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸ©º Audit for real</h3>
-<p class="text-neutral-400 text-sm mb-4">Install and run the skill <code>audit-ablacao</code>, read the 10-section report and turn the Top 10 into safe cuts.</p>
-<div aria-label="Track progress 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:3" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span>
-</div>
-</a>
-<a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-all" href="curso/trilha4/index.html">
-<div class="flex items-center justify-between mb-3">
-<span class="px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full">PATH 4</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~1h35</span>
-</div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-amber-400 transition-colors">ðŸ“Š Prove and maintain</h3>
-<p class="text-neutral-400 text-sm mb-4">The A/B/C test on real tasks, the rule for reintroducing instructions, and the cycle that keeps the buildup from returning.</p>
-<div aria-label="Track progress 4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:4" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span>
-</div>
-</a>
-</div>
-</section>
-<!-- ===================== SINTOMAS ===================== -->
-<section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">Do you recognize any of these?</h2>
-<p class="text-neutral-300 mb-6 max-w-3xl">Anyone whoâ€™s used Claude Code for a while accumulates the same layer of sediment. If two of these symptoms sound familiar, the course pays for itself in time saved by Track 3.</p>
-<div class="overflow-x-auto">
-<table class="w-full text-sm border border-dark-600 rounded-xl overflow-hidden">
-<thead class="bg-dark-700/50 text-neutral-300">
-<tr><th class="text-left px-4 py-3 font-semibold">Symptom</th><th class="text-left px-4 py-3 font-semibold">What it usually is</th></tr>
-</thead>
-<tbody class="divide-y divide-dark-600 text-neutral-300">
-<tr><td class="px-4 py-3"><code>CLAUDE.md</code> of 300 lines with dated exceptions</td><td class="px-4 py-3 text-neutral-400">corrections for models that are no longer in use</td></tr>
-<tr><td class="px-4 py-3">the same rule in the <code>CLAUDE.md</code> and inside 3 skills</td><td class="px-4 py-3 text-neutral-400">redundancy that creates conflict when one of the copies changes</td></tr>
-<tr><td class="px-4 py-3">skill that teaches â€œhow to thinkâ€ in 400 lines</td><td class="px-4 py-3 text-neutral-400">generic reasoning the model already does on its own</td></tr>
-<tr><td class="px-4 py-3">rigid 12-step process</td><td class="px-4 py-3 text-neutral-400">micromanagement that blocks the better path</td></tr>
-<tr><td class="px-4 py-3">two rules that contradict each other</td><td class="px-4 py-3 text-neutral-400">the model picks one, and you don't know which</td></tr>
-<tr><td class="px-4 py-3">nothing said <em>how to check</em> that turned out right</td><td class="px-4 py-3 text-red-400">the costliest gap of all</td></tr>
-</tbody>
-</table>
-</div>
-</section>
-<!-- ===================== PRE-REQUISITOS ===================== -->
-<section class="mb-12">
-<h2 class="text-2xl font-bold mb-6">Who it's for (and what they need first)</h2>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h3 class="font-semibold text-amber-400 mb-3">Prerequisites</h3>
-<p class="text-neutral-300 text-sm">Claude Code installed and in use; at least one <code>CLAUDE.md</code> (global or project-level) and/or custom skills; basic familiarity with git and the terminal. This isnâ€™t an introductory Claude Code course.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h3 class="font-semibold text-amber-400 mb-3">For whom</h3>
-<p class="text-neutral-300 text-sm">Anyone who uses Claude Code day to day and has accumulated config: from advanced users to developers. If youâ€™ve never written a <code>CLAUDE.md</code>, start with a course on how to use it and come back here later.</p>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-<h3 class="font-semibold text-primary mb-3">ðŸ’¡ How to study</h3>
-<p class="text-neutral-300 text-sm">The common thread is the <strong>your</strong> config: itâ€™s audited in Track 3, trimmed, tested, and put into a cycle in Track 4. Mark each section as read, highlight passages, and mark â€œI have a questionâ€â€”everything returns in the panel <strong>My journey</strong>.</p>
-</div>
-</div>
-</section>
-<!-- ===================== PROJETO FINAL ===================== -->
-<section class="mb-12">
-<h2 class="text-2xl font-bold mb-6">What youâ€™ll deliver at the end</h2>
-<div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6">
-<p class="text-neutral-300 mb-4">Four deliverables, all about your own configuration:</p>
-<div class="space-y-3 mb-6">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">1</span><div><strong class="text-neutral-100">Skill report</strong><span class="text-neutral-400"> â€” the 10 sections, saved to a file.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">2</span><div><strong class="text-neutral-100"><code>CLAUDE.md</code> before/after</strong><span class="text-neutral-400"> â€” with the diff.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">3</span><div><strong class="text-neutral-100">A/B/C table</strong><span class="text-neutral-400"> â€” at least 2 real tasks in all three versions.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">4</span><div><strong class="text-neutral-100">Personal ablation policy</strong><span class="text-neutral-400"> â€” ten lines, kept where theyâ€™ll be read again.</span></div></div>
-</div>
-<p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">Approval:</strong> all 4 items are present; every applied removal has a cited passage, a risk, and a way to test it;
-        every restored instruction has a repeated failure recorded; and the final version has at least one objective check where there wasn't one before.
-      </p>
-<div class="flex justify-start flex-wrap gap-3">
-<a class="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">Start now</a>
-<a class="px-6 py-3 bg-dark-700 hover:bg-dark-600 text-neutral-300 rounded-lg font-semibold transition-colors" href="https://github.com/linnoff88-dev/arckhe-audit-ablacaocc" target="_blank">Skill repository</a>
-</div>
-</div>
-</section>
-</div>
-</main>
-<footer class="border-t border-dark-600 py-8 mt-16">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Ablation Audit â€” ARCKHÉ Â· 2026</p>
-<p>
-<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-<span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
-</p>
-<p class="text-xs">Method and vision: Boris Cherny (Anthropic) â€” talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p>
-</div>
-</footer>
-<script>
-  function toggleTopic(button) {
+  } </script> <script src="https://cdn.tailwindcss.com"></script> <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <link href="../assets/learn.css" rel="stylesheet"> <link href="../assets/curso.css" rel="stylesheet"> <link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Skip to content</a> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14 gap-2"> <div class="flex items-center space-x-3 flex-shrink-0"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html"> <span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span> </a> <span class="text-neutral-600 hidden sm:inline">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> <span class="text-neutral-600 hidden sm:inline">-</span>  </div> <div class="flex items-center space-x-1"> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Why delete</span></a> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="curso/trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnose</span></a> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="curso/trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Audit</span></a> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="curso/trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Prove and maintain</span></a> <button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-arckhé-journey-open="" title="My journey" type="button"> <span aria-hidden="true">â—·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span> </button> <button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg> </button> </div> </div> </div> </nav> <main id="conteudo"> <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-14 border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">COMPLETE COURSE Â· 2026</span> <h1 class="text-4xl sm:text-5xl font-bold mb-4">âœ‚ï¸ Ablation Audit</h1> <p class="text-lg text-neutral-400 max-w-3xl mb-6"> Anthropic deleted <strong class="text-amber-400">more than 80%</strong> of Claude Code's system prompt when Opus 5 came out. This course teaches you to do the same with your <strong class="text-emerald-400">CLAUDE.md</strong>, your <strong class="text-purple-400">skills</strong> and yours <strong class="text-blue-400">hooks</strong> â€” diagnosing line by line, cutting safely, and <strong class="text-amber-400">proving it through testing</strong> that the minimum version didnâ€™t make things worse. </p> <div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 max-w-3xl mb-8"> <p class="text-xl text-neutral-100 leading-relaxed mb-2"> â€œEvery line in your configuration is <strong class="text-amber-400">guilty of complexity until proven useful</strong>.â€ </p> <p class="text-sm text-neutral-400"> But the goal isn't to cut as much as possible. It's to maximize <strong class="text-neutral-300">quality + autonomy + verifiability ê· complexity</strong>. </p> </div> <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mb-8"> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-amber-400">4</div><div class="text-xs text-neutral-400">Tracks</div> </div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-amber-400">8</div><div class="text-xs text-neutral-400">Modules</div> </div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-amber-400">48</div><div class="text-xs text-neutral-400">Topics</div> </div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-amber-400">~6h30</div><div class="text-xs text-neutral-400">Duration</div> </div> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 max-w-3xl"> <div class="flex items-center justify-between mb-3"> <h2 class="text-sm font-semibold text-neutral-300">Your course progress</h2> <div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-arckhé-meter="curso" role="progressbar"> <span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span> <span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 48</span> </div> </div> <div class="flex justify-start flex-wrap gap-3"> <a class="px-4 py-2 text-sm bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">Start with module 1.1</a> <button class="px-4 py-2 text-sm bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors" data-arckhé-journey-open="" type="button">My journey / continue</button> </div> <p class="text-xs text-neutral-500 mt-3">Your progress, questions, and notes are saved in your own browser. Nothing is uploaded to any server.</p> </div> </div> </header> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <section class="mb-16"> <h2 class="text-2xl font-bold mb-4">Why the config that worked became dead weight</h2> <p class="text-neutral-300 mb-6 max-w-3xl leading-relaxed"> Every instruction you wrote is the <strong class="text-amber-400">fixing a specific modelâ€™s weakness</strong>. When the next model no longer has that weakness, the instruction doesnâ€™t disappear on its own: it keeps being reread every time it runs, taking up context and limiting the model. <strong>Ablation</strong> is the method for finding out which lines still justify their costâ€”you remove them and measure instead of guessing. </p> <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-4 overflow-hidden"> <svg aria-label="On the left, a tall stack of blocks labeled accumulated configuration, with layers for legacy, redundancy, and micromanagement. In the center, a cyan ablation step with the words remove and measure. On the right, a short stack labeled minimal configuration, containing context, guardrails, criteria, and verification, with a trash can beside it holding the discarded blocks." class="w-full h-auto" role="img" viewbox="0 0 1000 300"> <defs> <lineargradient id="lp-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#AA85B1"></stop><stop offset="1" stop-color="#6C67BD"></stop></lineargradient> <filter height="180%" id="lp-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter> <pattern height="32" id="lp-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.12" r="1.3"></circle></pattern> <marker id="lp-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker> <marker id="lp-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker> </defs> <rect fill="url(#lp-grid)" height="300" width="1000" x="0" y="0"></rect> <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="150" y="34">ACCUMULATED CONFIG</text> <g font-family="Inter,sans-serif" font-size="12.5"> <rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="52"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="72">two-model-generations-old legacy</text> <rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="88"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="108">a rule repeated in 3 skills</text> <rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="124"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="144">12-step process</text> <rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="196" x="52" y="160"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="180">paths and sources of truth</text> <rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="196" x="52" y="196"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="216">security and compliance</text> </g> <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="150" y="252">read in full on EVERY run</text> <path d="M262,140 L360,140" fill="none" marker-end="url(#lp-ahc)" opacity="0.55" stroke="#697B93" stroke-width="1.8"></path> <g filter="url(#lp-glow)"><rect fill="#0e1b26" height="72" rx="14" stroke="#697B93" stroke-width="2" width="188" x="368" y="104"></rect></g> <text fill="#697B93" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="462" y="132">ablation</text> <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="462" y="154">remove Â· use for real Â· measure</text> <path d="M568,140 L666,140" fill="none" marker-end="url(#lp-ah)" opacity="0.55" stroke="#AA85B1" stroke-width="1.8"></path> <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="800" y="34">MINIMAL CONFIG</text> <g font-family="Inter,sans-serif" font-size="12.5"> <rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="252" x="674" y="88"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="108">context the model canâ€™t infer</text> <rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="252" x="674" y="124"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="144">guardrails and exit criteria</text> </g> <g filter="url(#lp-glow)"><rect fill="#0e2018" height="34" rx="9" stroke="#34d399" stroke-width="2" width="252" x="674" y="160"></rect></g> <text fill="#34d399" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="800" y="182">verification (what almost everyone forgets)</text> <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="228">the rest became a skill â€” loaded only when the task calls for it</text> <text fill="#f87171" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="252">what disappeared only comes back after failing twice</text> </svg> </div> <p class="text-sm text-neutral-400 mb-8 max-w-3xl"> <strong class="text-neutral-300">What to look at:</strong> in the left stack, the gray blocks are fixes for models that are no longer in useâ€”and yet theyâ€™re reread on every run. The amber blocks are the ones the model <em>canâ€™t infer it on its own</em>: these survive the ablation intact. On the right, notice the green block: <strong class="text-emerald-400">verification</strong> is the only item that normally <em>enters</em> into an audit instead of going outâ€”thatâ€™s the costliest gap of all. </p> </section> <section class="mb-16"> <h2 class="text-2xl font-bold mb-6">What youâ€™ll know how to do at the end</h2> <div class="grid grid-cols-1 md:grid-cols-2 gap-6"> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h3 class="font-bold text-emerald-400 mb-4">âœ“ Youâ€™ll leave here able to</h3> <ul class="space-y-3 text-neutral-300 text-sm"> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Classify any instruction in your config into a category and a decision</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Rewrite â€œdo A, then Bâ€ as an objective + guardrails + criteria + verification</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Run the skill <code class="text-purple-400">audit-ablacao</code> and read the 10-section report</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Move the procedure from <code>CLAUDE.md</code> for skills loaded on demand</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Prove with A/B/C testing on real tasks that the minimal version didn't get worse</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Keep the config auditable â€” knowing why each remaining line survived</span></li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h3 class="font-bold text-red-400 mb-4">âœ— What this course does NOT do</h3> <ul class="space-y-3 text-neutral-300 text-sm"> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Doesn't tell you to delete everything on impulseâ€”diagnose first, then test</span></li> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Donâ€™t treat â€œsmallerâ€ as synonymous with â€œbetterâ€: short prompts without context break things</span></li> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Doesn't teach Claude Code from scratchâ€”it assumes you already use it and have a config</span></li> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Don't cut security, compliance, integrations, or sources of truth</span></li> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Don't bring the instruction back as a precautionâ€”only after a real, repeated failure</span></li> </ul> </div> </div> </section> <section class="mb-16"> <h2 class="text-2xl font-bold mb-6">The 4 tracks</h2> <div class="grid grid-cols-1 md:grid-cols-2 gap-6"> <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-all" href="curso/trilha1/index.html"> <div class="flex items-center justify-between mb-3"> <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full">PATH 1</span> <span class="text-xs text-neutral-500">2 modules Â· ~1h25</span> </div> <h3 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸ§¬ Why delete</h3> <p class="text-neutral-400 text-sm mb-4">The 80% cut at Anthropic, why configuration gets stale, and the four-step ablation method.</p> <div aria-label="Track progress 1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-arckhé-meter="trilha:1" role="progressbar"> <span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span> </div> </a> <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-all" href="curso/trilha2/index.html"> <div class="flex items-center justify-between mb-3"> <span class="px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">PATH 2</span> <span class="text-xs text-neutral-500">2 modules Â· ~1h40</span> </div> <h3 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ðŸ” How to diagnose</h3> <p class="text-neutral-400 text-sm mb-4">The 10 categories, the 6 decisions, the 7 questionsâ€”and turning a cake recipe into a criterion with verification.</p> <div aria-label="Track progress 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-arckhé-meter="trilha:2" role="progressbar"> <span class="ARCKHÉ-meter-pct text-blue-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span> </div> </a> <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-all" href="curso/trilha3/index.html"> <div class="flex items-center justify-between mb-3"> <span class="px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full">PATH 3</span> <span class="text-xs text-neutral-500">2 modules Â· ~1h40</span> </div> <h3 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸ©º Audit for real</h3> <p class="text-neutral-400 text-sm mb-4">Install and run the skill <code>audit-ablacao</code>, read the 10-section report and turn the Top 10 into safe cuts.</p> <div aria-label="Track progress 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-arckhé-meter="trilha:3" role="progressbar"> <span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span> </div> </a> <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-all" href="curso/trilha4/index.html"> <div class="flex items-center justify-between mb-3"> <span class="px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full">PATH 4</span> <span class="text-xs text-neutral-500">2 modules Â· ~1h35</span> </div> <h3 class="text-2xl font-bold mb-2 group-hover:text-amber-400 transition-colors">ðŸ“Š Prove and maintain</h3> <p class="text-neutral-400 text-sm mb-4">The A/B/C test on real tasks, the rule for reintroducing instructions, and the cycle that keeps the buildup from returning.</p> <div aria-label="Track progress 4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-arckhé-meter="trilha:4" role="progressbar"> <span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 of 12</span> </div> </a> </div> </section> <section class="mb-16"> <h2 class="text-2xl font-bold mb-6">Do you recognize any of these?</h2> <p class="text-neutral-300 mb-6 max-w-3xl">Anyone whoâ€™s used Claude Code for a while accumulates the same layer of sediment. If two of these symptoms sound familiar, the course pays for itself in time saved by Track 3.</p> <div class="overflow-x-auto"> <table class="w-full text-sm border border-dark-600 rounded-xl overflow-hidden"> <thead class="bg-dark-700/50 text-neutral-300"> <tr><th class="text-left px-4 py-3 font-semibold">Symptom</th><th class="text-left px-4 py-3 font-semibold">What it usually is</th></tr> </thead> <tbody class="divide-y divide-dark-600 text-neutral-300"> <tr><td class="px-4 py-3"><code>CLAUDE.md</code> of 300 lines with dated exceptions</td><td class="px-4 py-3 text-neutral-400">corrections for models that are no longer in use</td></tr> <tr><td class="px-4 py-3">the same rule in the <code>CLAUDE.md</code> and inside 3 skills</td><td class="px-4 py-3 text-neutral-400">redundancy that creates conflict when one of the copies changes</td></tr> <tr><td class="px-4 py-3">skill that teaches â€œhow to thinkâ€ in 400 lines</td><td class="px-4 py-3 text-neutral-400">generic reasoning the model already does on its own</td></tr> <tr><td class="px-4 py-3">rigid 12-step process</td><td class="px-4 py-3 text-neutral-400">micromanagement that blocks the better path</td></tr> <tr><td class="px-4 py-3">two rules that contradict each other</td><td class="px-4 py-3 text-neutral-400">the model picks one, and you don't know which</td></tr> <tr><td class="px-4 py-3">nothing said <em>how to check</em> that turned out right</td><td class="px-4 py-3 text-red-400">the costliest gap of all</td></tr> </tbody> </table> </div> </section> <section class="mb-12"> <h2 class="text-2xl font-bold mb-6">Who it's for (and what they need first)</h2> <div class="grid grid-cols-1 md:grid-cols-3 gap-6"> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <h3 class="font-semibold text-amber-400 mb-3">Prerequisites</h3> <p class="text-neutral-300 text-sm">Claude Code installed and in use; at least one <code>CLAUDE.md</code> (global or project-level) and/or custom skills; basic familiarity with git and the terminal. This isnâ€™t an introductory Claude Code course.</p> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <h3 class="font-semibold text-amber-400 mb-3">For whom</h3> <p class="text-neutral-300 text-sm">Anyone who uses Claude Code day to day and has accumulated config: from advanced users to developers. If youâ€™ve never written a <code>CLAUDE.md</code>, start with a course on how to use it and come back here later.</p> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6"> <h3 class="font-semibold text-primary mb-3">ðŸ’¡ How to study</h3> <p class="text-neutral-300 text-sm">The common thread is the <strong>your</strong> config: itâ€™s audited in Track 3, trimmed, tested, and put into a cycle in Track 4. Mark each section as read, highlight passages, and mark â€œI have a questionâ€â€”everything returns in the panel <strong>My journey</strong>.</p> </div> </div> </section> <section class="mb-12"> <h2 class="text-2xl font-bold mb-6">What youâ€™ll deliver at the end</h2> <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6"> <p class="text-neutral-300 mb-4">Four deliverables, all about your own configuration:</p> <div class="space-y-3 mb-6"> <div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">1</span><div><strong class="text-neutral-100">Skill report</strong><span class="text-neutral-400"> â€” the 10 sections, saved to a file.</span></div></div> <div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">2</span><div><strong class="text-neutral-100"><code>CLAUDE.md</code> before/after</strong><span class="text-neutral-400"> â€” with the diff.</span></div></div> <div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">3</span><div><strong class="text-neutral-100">A/B/C table</strong><span class="text-neutral-400"> â€” at least 2 real tasks in all three versions.</span></div></div> <div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">4</span><div><strong class="text-neutral-100">Personal ablation policy</strong><span class="text-neutral-400"> â€” ten lines, kept where theyâ€™ll be read again.</span></div></div> </div> <p class="text-sm text-neutral-400 mb-6"> <strong class="text-neutral-300">Approval:</strong> all 4 items are present; every applied removal has a cited passage, a risk, and a way to test it; every restored instruction has a repeated failure recorded; and the final version has at least one objective check where there wasn't one before. </p> <div class="flex justify-start flex-wrap gap-3"> <a class="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">Start now</a> <a class="px-6 py-3 bg-dark-700 hover:bg-dark-600 text-neutral-300 rounded-lg font-semibold transition-colors" href="https://github.com/linnoff88-dev/arckhe-audit-ablacaocc" target="_blank">Skill repository</a> </div> </div> </section> </div> </main> <footer class="border-t border-dark-600 py-8 mt-16"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2"> <p>Ablation Audit â€” ARCKHÉ Â· 2026</p> <p> <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a>  </p> <p class="text-xs">Method and vision: Boris Cherny (Anthropic) â€” talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p> </div> </footer> <script> function toggleTopic(button) {
     const topicItem = button.closest('.topic-item');
     const explanation = topicItem.querySelector('.topic-explanation');
     const moduleCard = button.closest('.bg-dark-800') || document;
@@ -405,11 +98,4 @@
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
     try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
-  });
-</script>
-<script src="../assets/learn.js"></script>
-<script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
-</script>
-</body>
-</html>
+  }); </script> <script src="../assets/learn.js"></script> <script> if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); } </script> </body> </html> 

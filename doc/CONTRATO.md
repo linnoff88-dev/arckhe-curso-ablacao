@@ -125,9 +125,9 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
 ```html
 <footer class="border-t border-dark-600 py-8 mt-16">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-    <p>Auditoria de Ablação — ARCKHÉ AI · 2026</p>
+    <p>Auditoria de Ablação — Arckhé · 2026</p>
     <p>
-      <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300">Arckhé.CLUB</a>
       <span class="text-neutral-600">-</span>
       <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a>
     </p>

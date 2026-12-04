@@ -1,14 +1,35 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>Track 3 â€” Audit for Real | Ablation Audit</title>
-<script>
-  (function () {
+<!DOCTYPE html> <html class="dark" lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <meta content="ablacao" name="ARCKHÉ-course"> <title>Track 3 â€” Audit for Real | Ablation Audit</title> <script> (function () {
     try {
       var html = document.documentElement;
       var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
@@ -35,10 +56,7 @@
       s.setProperty('--accent-h', a[0]+''); s.setProperty('--accent-s', a[1]+'%'); s.setProperty('--accent-l', a[2]+'%');
       s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
-  })();
-  </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {
+  })(); </script> <script data-arckhé-manifest="" type="application/json"> {
     "course": "ablacao",
     "tracks": [
       { "n": "1", "title": "Por que apagar", "modules": [
@@ -58,382 +76,7 @@
         { "id": "4-2", "title": "O ciclo continuo", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" }
       ]}
     ]
-  }
-  </script>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="../../../assets/curso.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha3/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Skip to content</a>
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14 gap-2">
-<div class="flex items-center space-x-3 flex-shrink-0">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span>
-</a>
-<span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-<span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
-</div>
-<div class="flex items-center space-x-1">
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Why delete</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnose</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Audit</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Prove and maintain</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="My journey" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
-</button>
-<button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<main id="conteudo">
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="3">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">PATH 3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ©º Audit for real</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">
-      So far, you've learned to classify each line on paper. Now comes the operational question:
-      how do you run the audit on your own config and turn the report into safe cuts?
-      The skill reads and diagnoses; you apply the changes in another session, with the config under git.
-    </p>
-<div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mt-8 mb-6 overflow-hidden">
-<svg aria-label="Audit flow: on the left, three configuration files â€” CLAUDE.md, skills, and hooks â€” feed into the diagnostic skill; in the center, the skill produces a ten-section report, highlighted with a glow; on the right, a human hand applies the changes, connected by a dashed arrow leaving the skillâ€™s scope, indicating that applying the changes is not done by the skill." class="w-full h-auto" role="img" viewbox="0 0 1000 320">
-<defs>
-<lineargradient id="t3-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop></lineargradient>
-<filter height="180%" id="t3-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<pattern height="32" id="t3-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
-<marker id="t3-arrow" markerheight="7" markerwidth="7" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#c084fc"></path></marker>
-<marker id="t3-arrow-cy" markerheight="7" markerwidth="7" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"></path></marker>
-</defs>
-<rect fill="url(#t3-grid)" height="320" width="1000" x="0" y="0"></rect>
-<rect fill="none" height="238" opacity="0.35" rx="14" stroke="#a855f7" stroke-width="1.2" width="238" x="36" y="40"></rect>
-<rect fill="none" height="238" opacity="0.5" rx="14" stroke="#697B93" stroke-dasharray="7 7" stroke-width="1.2" width="364" x="600" y="40"></rect>
-<g font-family="Inter,sans-serif" font-weight="600">
-<text fill="#9ca3af" font-size="11" font-weight="400" text-anchor="middle" x="155" y="30">is included in the reading</text>
-<text fill="#697B93" font-size="11" font-weight="400" text-anchor="middle" x="782" y="30">outside the skill's scope</text>
-<rect fill="#1a1230" height="42" rx="9" stroke="#c084fc" stroke-width="2" width="180" x="66" y="66"></rect>
-<text fill="#e9d5ff" font-size="13" text-anchor="middle" x="156" y="92">CLAUDE.md</text>
-<rect fill="#1a1230" height="42" rx="9" stroke="#c084fc" stroke-width="2" width="180" x="66" y="134"></rect>
-<text fill="#e9d5ff" font-size="13" text-anchor="middle" x="156" y="160">skills</text>
-<rect fill="#1a1230" height="42" rx="9" stroke="#c084fc" stroke-width="2" width="180" x="66" y="202"></rect>
-<text fill="#e9d5ff" font-size="13" text-anchor="middle" x="156" y="228">hooks + settings.json</text>
-<path d="M250,87 C300,87 300,150 336,157" fill="none" marker-end="url(#t3-arrow)" opacity="0.75" stroke="#c084fc" stroke-width="1.8"></path>
-<path d="M250,155 L336,157" fill="none" marker-end="url(#t3-arrow)" opacity="0.75" stroke="#c084fc" stroke-width="1.8"></path>
-<path d="M250,223 C300,223 300,164 336,158" fill="none" marker-end="url(#t3-arrow)" opacity="0.75" stroke="#c084fc" stroke-width="1.8"></path>
-<g filter="url(#t3-glow)"><rect fill="#1a1230" height="108" rx="12" stroke="url(#t3-grad)" stroke-width="2.4" width="216" x="348" y="104"></rect></g>
-<text fill="#c084fc" font-size="14" text-anchor="middle" x="456" y="140">report</text>
-<text fill="#c084fc" font-size="14" text-anchor="middle" x="456" y="164">of 10 sections</text>
-<text fill="#9ca3af" font-size="10.5" font-weight="400" text-anchor="middle" x="456" y="192">read-onlyâ€”nothing is written</text>
-<text fill="#9ca3af" font-size="10.5" font-weight="400" text-anchor="middle" x="456" y="240">ends in the Top 10 by impact ê· risk</text>
-<path d="M566,158 L640,158" fill="none" marker-end="url(#t3-arrow-cy)" stroke="#697B93" stroke-dasharray="8 8" stroke-width="1.8"></path>
-<text fill="#697B93" font-size="10" font-weight="400" text-anchor="middle" x="603" y="146">you decide</text>
-<rect fill="#1a1230" height="46" rx="9" stroke="#697B93" stroke-width="1.6" width="286" x="654" y="76"></rect>
-<text fill="#bae6fd" font-size="12.5" text-anchor="middle" x="797" y="104">ðŸ™‹ Choose the Top 10</text>
-<rect fill="#1a1230" height="46" rx="9" stroke="#697B93" stroke-width="1.6" width="286" x="654" y="136"></rect>
-<text fill="#bae6fd" font-size="12.5" text-anchor="middle" x="797" y="164">âœ‹ apply in another session</text>
-<rect fill="#1a1230" height="46" rx="9" stroke="#697B93" stroke-width="1.6" width="286" x="654" y="196"></rect>
-<text fill="#bae6fd" font-size="12.5" text-anchor="middle" x="797" y="224">ðŸ“¤ Move the procedure to a skill</text>
-</g>
-</svg>
-</div>
-<p class="text-xs text-neutral-400 mt-3 max-w-3xl mb-8">
-<strong class="text-neutral-300">What to look at:</strong> the solid line (purple) is what the skill does on its ownâ€”read the config and produce a
-      report. The dashed line (cyan) crosses a boundary: everything to the right is a human decision, made in
-      another session. An audit that starts making changes right away is an audit you canâ€™t trust.
-    </p>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">2</div><div class="text-xs text-neutral-400">Modules</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">12</div><div class="text-xs text-neutral-400">Topics</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~1h40</div><div class="text-xs text-neutral-400">Duration</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Intermediate</div><div class="text-xs text-neutral-400">Level</div></div>
-</div>
-<div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
-<div class="flex items-center justify-between">
-<span class="text-sm text-neutral-300 font-semibold">Track progress</span>
-<div aria-label="Track progress 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:3" role="progressbar"><span class="ARCKHÉ-meter-pct">0%</span> <span class="ARCKHÉ-meter-count">0 of 0</span></div>
-</div>
-</div>
-</div>
-</header>
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-<section class="mb-12">
-<h2 class="text-2xl font-bold mb-6">Track map</h2>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-<a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-1">
-<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.1</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ©º Running the audit-ablacao skill</h3>
-<p class="text-xs text-neutral-400">A diagnosis that doesnâ€™t touch anything</p>
-</a>
-<a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-2">
-<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.2</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ”§ From report to cuts</h3>
-<p class="text-xs text-neutral-400">Procedure moves out of CLAUDE.md</p>
-</a>
-</div>
-</section>
-<h2 class="text-2xl font-bold mb-6">Detailed content</h2>
-<!-- MODULO 3.1 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="modulo-3-1">
-<div class="p-6 border-b border-dark-600">
-<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ©º Running the audit-ablacao skill</h3>
-<p class="text-neutral-400 text-sm">Install and run the skill on your own configuration, and read the 10-section report knowing what each section requires of you.</p>
-</div>
-<div class="mx-6 mt-4"><div aria-label="Module 3.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs" data-ARCKHÉ-meter="modulo:3-1" role="progressbar"><span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 6</span></div></div>
-<div class="divide-y divide-dark-600 mt-4">
-<div class="topic-item">
-<button aria-controls="t3-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸš«</span><div><span class="font-medium">Learn what the skill does and what it never does</span><span class="text-neutral-500 text-sm ml-2">- reads and classifies, doesnâ€™t change anything</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-1-1">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The skill reads your <code>CLAUDE.md</code> (project-level and global), your skills, your hooks, and the <code>settings.json</code>, classifies each instruction and proposes a minimal version. It never edits, moves, deletes, overwrites config, or commits.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Because the boundary is what makes the audit reliable. You wouldnâ€™t let a tool that starts making changes run globally â€” and then youâ€™d never audit anything. Knowing itâ€™s read-only means you can run it without worry, even before git is in the config.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Diagnosis â‰  treatment. Applying changes is a separate request, by design. And donâ€™t confuse it with <code>memory-audit</code>: one handles the sessionâ€™s stored memory, while the other handles the agentâ€™s configuration.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ“¦</span><div><span class="font-medium">Install the skill</span><span class="text-neutral-500 text-sm ml-2">- global or per project</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-1-2">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">There are two possible destinations: <code>~/.claude/skills/audit-ablacao/SKILL.md</code>â€” which applies to all projects, or <code>.claude/skills/audit-ablacao/SKILL.md</code> within the repository, where it applies only there. In both cases, itâ€™s a <code>cp</code> of the <code>SKILL.md</code> and a session restart for Claude Code to load it.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Choosing the destination is already a config architecture decision. A skill inside the project is versioned with the code, goes into the PR, can be reviewed, and doesnâ€™t spill over into other projects. A global skill is available in any session, but takes up a slot in the list of skills every project sees.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The repository root already contains the <code>SKILL.md</code> installable â€” this is why the guide stays in <code>guia/</code> and not in the root. If the skill doesn't appear, you almost always need to restart the session.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸŽšï¸</span><div><span class="font-medium">Choose the right scope</span><span class="text-neutral-500 text-sm ml-2">- global, one project, or a set of skills</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-1-3">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Three scopes with distinct triggers. Global (<code>~/.claude/</code>): about every ~6 months or with a major model release. A project: when the <code>CLAUDE.md</code> of it exceeds ~150 lines. A set of skills: when 3 or more compete for the same trigger.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Too broad a scope produces a report you can't act on; too narrow a scope hides redundancy, which is almost always between global and project-level instructions. Auditing everything at once is the most common way to end up cutting nothing.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Triggers are measurable signals, not impressions: number of lines, number of conflicting skills, model release. An objective signal is what keeps the audit from becoming a task that never happens.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ“„</span><div><span class="font-medium">Read the 10-section report</span><span class="text-neutral-500 text-sm ml-2">- from the summary to the Top 10</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-1-4">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Executive summary, metrics, problems by file, candidates for removal, redundancies and conflicts, skills, <code>CLAUDE.md</code> proposed minimum, proposed skills, ablation test plan (versions A/B/C), and Top 10 changes by impact ê· risk.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Each section asks something different of you. Metrics and issues by file are for reading; removal candidates and conflicts require your judgment; the <code>CLAUDE.md</code> the minimum is a proposal, not a verdict; the Top 10 is the only section that becomes an immediate work plan.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Impact ê· risk orders the Top 10 because the goal isn't to reduce as much as possible, but to maximize quality + autonomy + verifiability ê· complexity. High-impact, high-risk cuts come later, with testing.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ§©</span><div><span class="font-medium">Audit skills one by one</span><span class="text-neutral-500 text-sm ml-2">- seven possible verdicts</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-1-5">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Each skill gets one of seven verdicts: <code>KEEP</code>, <code>SIMPLIFY</code>, <code>MERGE</code>, <code>SPLIT</code>, <code>LOAD-ON-DEMAND</code>, <code>CONVERT-TO-CONTEXT</code> or <code>DELETE-CANDIDATE</code>. Itâ€™s a separate axis from the line-by-line verdict in <code>CLAUDE.md</code>.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">A skill has a boundary, name, and scopeâ€”itâ€™s easy to audit and retire, unlike â€œthat paragraph in the middle of the <code>CLAUDE.md</code>". That's why a skill is the right unit to fix: you can disable one and measure the effect.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm"><code>MERGE</code> resolves skills that compete for the same trigger; <code>SPLIT</code> resolves a skill that does too many things; <code>CONVERT-TO-CONTEXT</code> is for what was information disguised as a procedure; <code>LOAD-ON-DEMAND</code> removes the context cost from runs that donâ€™t use it.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">âœ…</span><div><span class="font-medium">Run it and check 3 removals</span><span class="text-neutral-500 text-sm ml-2">- practical module exercise</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-1-6">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Run <code>/audit-ablacao</code> within the selected scope, take the first three candidates for removal, open the cited file, check the passage in context, and make your own call: agree, disagree, or send it to <code>TEST</code>.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">This is the habit that separates an audit from blind faith. Checking the passage in the original file catches the report's two most common errors: a quote taken out of context and a line that seems redundant but contains a detail found only there.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">When in doubt, <code>TEST</code> â€” never <code>REMOVE</code>. And the audit deliberately preserves what the model canâ€™t infer: project identity, paths and sources of truth, branding, security, compliance, integrations, and interface contracts.</p></div>
-</div>
-</div>
-</div>
-</div>
-<div class="p-4 bg-dark-700/30 flex justify-start space-x-3">
-<button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-1')">View in Modal</button>
-<a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-1.html">View Full</a>
-</div>
-</div>
-<!-- MODULO 3.2 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="modulo-3-2">
-<div class="p-6 border-b border-dark-600">
-<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~50 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ”§ From report to cuts: the skill is the right unit</h3>
-<p class="text-neutral-400 text-sm">Turn the Top 10 into safely applied changes by moving procedures from CLAUDE.md into on-demand skills.</p>
-</div>
-<div class="mx-6 mt-4"><div aria-label="Module 3.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs" data-ARCKHÉ-meter="modulo:3-2" role="progressbar"><span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 6</span></div></div>
-<div class="divide-y divide-dark-600 mt-4">
-<div class="topic-item">
-<button aria-controls="t3-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§·</span><div><span class="font-medium">Separate auditing from applying</span><span class="text-neutral-500 text-sm ml-2">- another session, config under git</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-2-1">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The report is produced in one session; the cuts happen in another. Before applying anything, the config needs to be under version controlâ€”a clean commit first, then a commit for the cut, so reverting is a command, not an archaeological dig.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Applying changes in the same session you audited contaminates your judgment: the model already has the full report in context and tends to defend its own conclusions. A new session reads the config as it is, not as the report said it was.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Reversibility is a prerequisite for courage. With git in the config, an aggressive cut costs a <code>git revert</code>; without git, itâ€™s hard to remember what was written â€” and nobody does.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸªœ</span><div><span class="font-medium">Attack in the right order</span><span class="text-neutral-500 text-sm ml-2">- redundancy first, TEST last</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-2-2">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Start with redundancies and conflicts â€” the same rule in three places, two rules that contradict each other. Then tackle micromanagement and outdated legacy instructions. Last, address what was marked as <code>TEST</code>â€” which only goes after itâ€™s been measured.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Redundancy and conflict are the highest-impact, lowest-risk cuts: deleting the copy doesnâ€™t change behavior because the rule still exists in one place. Starting with them gives you a real reduction without risking anythingâ€”and clears the way to assess the rest.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Conflict is worse than redundancy: with two contradictory rules, the model picks one, and you donâ€™t know which. Resolving a conflict is your decision about which rule applies, not an automatic cut.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“¤</span><div><span class="font-medium">Move the procedure into a skill</span><span class="text-neutral-500 text-sm ml-2">- MOVE and LOAD-ON-DEMAND in practice</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-2-3">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">A rule that lives in the <code>CLAUDE.md</code> is read on every run, including the 90% that have nothing to do with it. The same rule inside a skill only costs context when the task calls for it. That's exactly the <code>MOVE</code> e o <code>LOAD-ON-DEMAND</code> of the report.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">It's the cheapest way to slim down the config without losing anythingâ€”no instructions are discarded; they just move somewhere else. If you're afraid to delete things, moving them is the first cut you can make.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The partitioning criterion: the <code>CLAUDE.md</code> keeps only what's true <em>always</em> â€” identity, guardrails, sources of truth, security. Everything else (procedure, format, recipe, integration) becomes a skill.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">âŒ¨ï¸</span><div><span class="font-medium">Call the skill directly</span><span class="text-neutral-500 text-sm ml-2">- no more trigger lottery</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-2-4">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Invoke via <code>/nome-da-skill</code> instead of hoping the description matches your phrasing. When several skills compete for the same topic, explicit invocation breaks the tie.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">This eliminates an entire category of bloated lines: the routing rule in the <code>CLAUDE.md</code> (â€œwhen the user asks for X, use skill Yâ€). If you call it directly, the routing rule doesnâ€™t need to exist â€” and it was read on every run.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Description-based triggers are probabilistic; explicit invocation is deterministic. Replacing one with the other reduces context and increases predictability at the same time â€” a rare win on both fronts.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ’Š</span><div><span class="font-medium">Choose the right remedy</span><span class="text-neutral-500 text-sm ml-2">- prompt, skill, or MCP</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-2-5">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">When the model stumbles, there are three remedies. Better prompt: the instruction was unclear. Skill: a repeatable procedure is missing. MCP: context it can't access on its own is missing.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Choosing the wrong one bloats the <code>CLAUDE.md</code>. The most common reflex is to dump one more global rule onto a problem caused by a missing tool or procedureâ€”and that rule stays there forever, reread every time it runs.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The diagnosis comes from the observed failure, not a guess: if the model didnâ€™t know something, itâ€™s context/MCP; if it knew but did things out of order, itâ€™s procedure/skill; if it misunderstood the request, itâ€™s the prompt.</p></div>
-</div>
-</div>
-</div>
-<div class="topic-item">
-<button aria-controls="t3-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ› ï¸</span><div><span class="font-medium">Apply your first 3 changes</span><span class="text-neutral-500 text-sm ml-2">- before/after in lines and rules</span></div>
-</button>
-<div class="topic-explanation px-6 pb-4" id="t3-2-6">
-<div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The trackâ€™s closing exercise: remove three items from the Top 10, apply them in a separate session, and record the before and after using two numbers â€” lines of the <code>CLAUDE.md</code> and the number of rulesâ€”plus one more sentence about the observed behavior.</p></div>
-<div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Without a record, you donâ€™t know whether the config got smaller or you just reorganized it. And the success criterion isnâ€™t reduction: itâ€™s unchanged behavior with fewer lines. If something broke, you can identify the wrong cut because there were only three.</p></div>
-<div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Three at a time is intentionally a small batchâ€”thatâ€™s what keeps the cause identifiable. Then comes using it in real work for a few days, which is where Track 4 takes up the subject with the A/B/C plan.</p></div>
-</div>
-</div>
-</div>
-</div>
-<div class="p-4 bg-dark-700/30 flex justify-start space-x-3">
-<button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-2')">View in Modal</button>
-<a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-2.html">View Full</a>
-</div>
-</div>
-<div class="flex flex-col sm:flex-row gap-4 mt-12">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha2/index.html">â† Previous track: How to diagnose</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../trilha4/index.html">Next track: Prove and maintain â†’</a>
-</div>
-</div>
-</main>
-<div class="modal hidden fixed inset-0 z-50 flex items-center p-2 sm:p-4 bg-black/80" id="modal-3-1" onclick="if(event.target === this) closeModal()">
-<div class="bg-dark-800 rounded-xl w-full max-w-6xl mx-auto h-[95vh] flex flex-col border border-dark-600">
-<div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.1</span><span class="font-semibold">Running the audit-ablacao skill</span></div>
-<button aria-label="Close" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">ê—</button>
-</div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-1.html" title="Module 3.1"></iframe>
-</div>
-</div>
-<div class="modal hidden fixed inset-0 z-50 flex items-center p-2 sm:p-4 bg-black/80" id="modal-3-2" onclick="if(event.target === this) closeModal()">
-<div class="bg-dark-800 rounded-xl w-full max-w-6xl mx-auto h-[95vh] flex flex-col border border-dark-600">
-<div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold">From the report to the cuts</span></div>
-<button aria-label="Close" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">ê—</button>
-</div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-2.html" title="Module 3.2"></iframe>
-</div>
-</div>
-<footer class="border-t border-dark-600 py-8 mt-16">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Ablation Audit â€” ARCKHÉ Â· 2026</p>
-<p>
-<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-<span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
-</p>
-<p class="text-xs">Method and vision: Boris Cherny (Anthropic) â€” talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p>
-</div>
-</footer>
-<script>
-  function toggleTopic(button) {
+  } </script> <script src="https://cdn.tailwindcss.com"></script> <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <link href="../../../assets/learn.css" rel="stylesheet"> <link href="../../../assets/curso.css" rel="stylesheet"> <link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">EN</a><a href="../../../es/curso/trilha3/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Skip to content</a> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14 gap-2"> <div class="flex items-center space-x-3 flex-shrink-0"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"> <span class="text-2xl">âœ‚ï¸</span><span class="font-bold text-lg hidden lg:inline">Ablation Audit</span> </a> <span class="text-neutral-600 hidden sm:inline">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> <span class="text-neutral-600 hidden sm:inline">-</span>  </div> <div class="flex items-center space-x-1"> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Why delete</span></a> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnose</span></a> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Audit</span></a> <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Prove and maintain</span></a> <button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-arckhé-journey-open="" title="My journey" type="button"> <span aria-hidden="true">â—·</span><span class="hidden xl:inline">Journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span> </button> <button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg> </button> </div> </div> </div> </nav> <main id="conteudo"> <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-arckhé-track="3"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">PATH 3</span> <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ©º Audit for real</h1> <p class="text-lg text-neutral-400 max-w-3xl"> So far, you've learned to classify each line on paper. Now comes the operational question: how do you run the audit on your own config and turn the report into safe cuts? The skill reads and diagnoses; you apply the changes in another session, with the config under git. </p> <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mt-8 mb-6 overflow-hidden"> <svg aria-label="Audit flow: on the left, three configuration files â€” CLAUDE.md, skills, and hooks â€” feed into the diagnostic skill; in the center, the skill produces a ten-section report, highlighted with a glow; on the right, a human hand applies the changes, connected by a dashed arrow leaving the skillâ€™s scope, indicating that applying the changes is not done by the skill." class="w-full h-auto" role="img" viewbox="0 0 1000 320"> <defs> <lineargradient id="t3-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop></lineargradient> <filter height="180%" id="t3-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter> <pattern height="32" id="t3-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern> <marker id="t3-arrow" markerheight="7" markerwidth="7" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#c084fc"></path></marker> <marker id="t3-arrow-cy" markerheight="7" markerwidth="7" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"></path></marker> </defs> <rect fill="url(#t3-grid)" height="320" width="1000" x="0" y="0"></rect> <rect fill="none" height="238" opacity="0.35" rx="14" stroke="#a855f7" stroke-width="1.2" width="238" x="36" y="40"></rect> <rect fill="none" height="238" opacity="0.5" rx="14" stroke="#697B93" stroke-dasharray="7 7" stroke-width="1.2" width="364" x="600" y="40"></rect> <g font-family="Inter,sans-serif" font-weight="600"> <text fill="#9ca3af" font-size="11" font-weight="400" text-anchor="middle" x="155" y="30">is included in the reading</text> <text fill="#697B93" font-size="11" font-weight="400" text-anchor="middle" x="782" y="30">outside the skill's scope</text> <rect fill="#1a1230" height="42" rx="9" stroke="#c084fc" stroke-width="2" width="180" x="66" y="66"></rect> <text fill="#e9d5ff" font-size="13" text-anchor="middle" x="156" y="92">CLAUDE.md</text> <rect fill="#1a1230" height="42" rx="9" stroke="#c084fc" stroke-width="2" width="180" x="66" y="134"></rect> <text fill="#e9d5ff" font-size="13" text-anchor="middle" x="156" y="160">skills</text> <rect fill="#1a1230" height="42" rx="9" stroke="#c084fc" stroke-width="2" width="180" x="66" y="202"></rect> <text fill="#e9d5ff" font-size="13" text-anchor="middle" x="156" y="228">hooks + settings.json</text> <path d="M250,87 C300,87 300,150 336,157" fill="none" marker-end="url(#t3-arrow)" opacity="0.75" stroke="#c084fc" stroke-width="1.8"></path> <path d="M250,155 L336,157" fill="none" marker-end="url(#t3-arrow)" opacity="0.75" stroke="#c084fc" stroke-width="1.8"></path> <path d="M250,223 C300,223 300,164 336,158" fill="none" marker-end="url(#t3-arrow)" opacity="0.75" stroke="#c084fc" stroke-width="1.8"></path> <g filter="url(#t3-glow)"><rect fill="#1a1230" height="108" rx="12" stroke="url(#t3-grad)" stroke-width="2.4" width="216" x="348" y="104"></rect></g> <text fill="#c084fc" font-size="14" text-anchor="middle" x="456" y="140">report</text> <text fill="#c084fc" font-size="14" text-anchor="middle" x="456" y="164">of 10 sections</text> <text fill="#9ca3af" font-size="10.5" font-weight="400" text-anchor="middle" x="456" y="192">read-onlyâ€”nothing is written</text> <text fill="#9ca3af" font-size="10.5" font-weight="400" text-anchor="middle" x="456" y="240">ends in the Top 10 by impact ê· risk</text> <path d="M566,158 L640,158" fill="none" marker-end="url(#t3-arrow-cy)" stroke="#697B93" stroke-dasharray="8 8" stroke-width="1.8"></path> <text fill="#697B93" font-size="10" font-weight="400" text-anchor="middle" x="603" y="146">you decide</text> <rect fill="#1a1230" height="46" rx="9" stroke="#697B93" stroke-width="1.6" width="286" x="654" y="76"></rect> <text fill="#bae6fd" font-size="12.5" text-anchor="middle" x="797" y="104">ðŸ™‹ Choose the Top 10</text> <rect fill="#1a1230" height="46" rx="9" stroke="#697B93" stroke-width="1.6" width="286" x="654" y="136"></rect> <text fill="#bae6fd" font-size="12.5" text-anchor="middle" x="797" y="164">âœ‹ apply in another session</text> <rect fill="#1a1230" height="46" rx="9" stroke="#697B93" stroke-width="1.6" width="286" x="654" y="196"></rect> <text fill="#bae6fd" font-size="12.5" text-anchor="middle" x="797" y="224">ðŸ“¤ Move the procedure to a skill</text> </g> </svg> </div> <p class="text-xs text-neutral-400 mt-3 max-w-3xl mb-8"> <strong class="text-neutral-300">What to look at:</strong> the solid line (purple) is what the skill does on its ownâ€”read the config and produce a report. The dashed line (cyan) crosses a boundary: everything to the right is a human decision, made in another session. An audit that starts making changes right away is an audit you canâ€™t trust. </p> <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl"> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">2</div><div class="text-xs text-neutral-400">Modules</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">12</div><div class="text-xs text-neutral-400">Topics</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~1h40</div><div class="text-xs text-neutral-400">Duration</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Intermediate</div><div class="text-xs text-neutral-400">Level</div></div> </div> <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4"> <div class="flex items-center justify-between"> <span class="text-sm text-neutral-300 font-semibold">Track progress</span> <div aria-label="Track progress 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-arckhé-meter="trilha:3" role="progressbar"><span class="ARCKHÉ-meter-pct">0%</span> <span class="ARCKHÉ-meter-count">0 of 0</span></div> </div> </div> </div> </header> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <section class="mb-12"> <h2 class="text-2xl font-bold mb-6">Track map</h2> <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"> <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-1"> <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.1</span><span class="text-xs text-neutral-500">~50 min</span></div> <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ©º Running the audit-ablacao skill</h3> <p class="text-xs text-neutral-400">A diagnosis that doesnâ€™t touch anything</p> </a> <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-2"> <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.2</span><span class="text-xs text-neutral-500">~50 min</span></div> <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ”§ From report to cuts</h3> <p class="text-xs text-neutral-400">Procedure moves out of CLAUDE.md</p> </a> </div> </section> <h2 class="text-2xl font-bold mb-6">Detailed content</h2> <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhé-module="3-1" data-arckhé-track="3" id="modulo-3-1"> <div class="p-6 border-b border-dark-600"> <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~50 min</span></div> <h3 class="text-2xl font-bold mb-2">ðŸ©º Running the audit-ablacao skill</h3> <p class="text-neutral-400 text-sm">Install and run the skill on your own configuration, and read the 10-section report knowing what each section requires of you.</p> </div> <div class="mx-6 mt-4"><div aria-label="Module 3.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs" data-arckhé-meter="modulo:3-1" role="progressbar"><span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 6</span></div></div> <div class="divide-y divide-dark-600 mt-4"> <div class="topic-item"> <button aria-controls="t3-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span> <span class="text-lg">ðŸš«</span><div><span class="font-medium">Learn what the skill does and what it never does</span><span class="text-neutral-500 text-sm ml-2">- reads and classifies, doesnâ€™t change anything</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-1-1"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The skill reads your <code>CLAUDE.md</code> (project-level and global), your skills, your hooks, and the <code>settings.json</code>, classifies each instruction and proposes a minimal version. It never edits, moves, deletes, overwrites config, or commits.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Because the boundary is what makes the audit reliable. You wouldnâ€™t let a tool that starts making changes run globally â€” and then youâ€™d never audit anything. Knowing itâ€™s read-only means you can run it without worry, even before git is in the config.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Diagnosis â‰  treatment. Applying changes is a separate request, by design. And donâ€™t confuse it with <code>memory-audit</code>: one handles the sessionâ€™s stored memory, while the other handles the agentâ€™s configuration.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span> <span class="text-lg">ðŸ“¦</span><div><span class="font-medium">Install the skill</span><span class="text-neutral-500 text-sm ml-2">- global or per project</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-1-2"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">There are two possible destinations: <code>~/.claude/skills/audit-ablacao/SKILL.md</code>â€” which applies to all projects, or <code>.claude/skills/audit-ablacao/SKILL.md</code> within the repository, where it applies only there. In both cases, itâ€™s a <code>cp</code> of the <code>SKILL.md</code> and a session restart for Claude Code to load it.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Choosing the destination is already a config architecture decision. A skill inside the project is versioned with the code, goes into the PR, can be reviewed, and doesnâ€™t spill over into other projects. A global skill is available in any session, but takes up a slot in the list of skills every project sees.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The repository root already contains the <code>SKILL.md</code> installable â€” this is why the guide stays in <code>guia/</code> and not in the root. If the skill doesn't appear, you almost always need to restart the session.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span> <span class="text-lg">ðŸŽšï¸</span><div><span class="font-medium">Choose the right scope</span><span class="text-neutral-500 text-sm ml-2">- global, one project, or a set of skills</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-1-3"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Three scopes with distinct triggers. Global (<code>~/.claude/</code>): about every ~6 months or with a major model release. A project: when the <code>CLAUDE.md</code> of it exceeds ~150 lines. A set of skills: when 3 or more compete for the same trigger.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Too broad a scope produces a report you can't act on; too narrow a scope hides redundancy, which is almost always between global and project-level instructions. Auditing everything at once is the most common way to end up cutting nothing.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Triggers are measurable signals, not impressions: number of lines, number of conflicting skills, model release. An objective signal is what keeps the audit from becoming a task that never happens.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span> <span class="text-lg">ðŸ“„</span><div><span class="font-medium">Read the 10-section report</span><span class="text-neutral-500 text-sm ml-2">- from the summary to the Top 10</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-1-4"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Executive summary, metrics, problems by file, candidates for removal, redundancies and conflicts, skills, <code>CLAUDE.md</code> proposed minimum, proposed skills, ablation test plan (versions A/B/C), and Top 10 changes by impact ê· risk.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Each section asks something different of you. Metrics and issues by file are for reading; removal candidates and conflicts require your judgment; the <code>CLAUDE.md</code> the minimum is a proposal, not a verdict; the Top 10 is the only section that becomes an immediate work plan.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Impact ê· risk orders the Top 10 because the goal isn't to reduce as much as possible, but to maximize quality + autonomy + verifiability ê· complexity. High-impact, high-risk cuts come later, with testing.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span> <span class="text-lg">ðŸ§©</span><div><span class="font-medium">Audit skills one by one</span><span class="text-neutral-500 text-sm ml-2">- seven possible verdicts</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-1-5"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Each skill gets one of seven verdicts: <code>KEEP</code>, <code>SIMPLIFY</code>, <code>MERGE</code>, <code>SPLIT</code>, <code>LOAD-ON-DEMAND</code>, <code>CONVERT-TO-CONTEXT</code> or <code>DELETE-CANDIDATE</code>. Itâ€™s a separate axis from the line-by-line verdict in <code>CLAUDE.md</code>.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">A skill has a boundary, name, and scopeâ€”itâ€™s easy to audit and retire, unlike â€œthat paragraph in the middle of the <code>CLAUDE.md</code>". That's why a skill is the right unit to fix: you can disable one and measure the effect.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm"><code>MERGE</code> resolves skills that compete for the same trigger; <code>SPLIT</code> resolves a skill that does too many things; <code>CONVERT-TO-CONTEXT</code> is for what was information disguised as a procedure; <code>LOAD-ON-DEMAND</code> removes the context cost from runs that donâ€™t use it.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span> <span class="text-lg">âœ…</span><div><span class="font-medium">Run it and check 3 removals</span><span class="text-neutral-500 text-sm ml-2">- practical module exercise</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-1-6"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Run <code>/audit-ablacao</code> within the selected scope, take the first three candidates for removal, open the cited file, check the passage in context, and make your own call: agree, disagree, or send it to <code>TEST</code>.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">This is the habit that separates an audit from blind faith. Checking the passage in the original file catches the report's two most common errors: a quote taken out of context and a line that seems redundant but contains a detail found only there.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">When in doubt, <code>TEST</code> â€” never <code>REMOVE</code>. And the audit deliberately preserves what the model canâ€™t infer: project identity, paths and sources of truth, branding, security, compliance, integrations, and interface contracts.</p></div> </div> </div> </div> </div> <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"> <button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-1')">View in Modal</button> <a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-1.html">View Full</a> </div> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhé-module="3-2" data-arckhé-track="3" id="modulo-3-2"> <div class="p-6 border-b border-dark-600"> <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~50 min</span></div> <h3 class="text-2xl font-bold mb-2">ðŸ”§ From report to cuts: the skill is the right unit</h3> <p class="text-neutral-400 text-sm">Turn the Top 10 into safely applied changes by moving procedures from CLAUDE.md into on-demand skills.</p> </div> <div class="mx-6 mt-4"><div aria-label="Module 3.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs" data-arckhé-meter="modulo:3-2" role="progressbar"><span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 of 6</span></div></div> <div class="divide-y divide-dark-600 mt-4"> <div class="topic-item"> <button aria-controls="t3-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span> <span class="text-lg">ðŸ§·</span><div><span class="font-medium">Separate auditing from applying</span><span class="text-neutral-500 text-sm ml-2">- another session, config under git</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-2-1"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The report is produced in one session; the cuts happen in another. Before applying anything, the config needs to be under version controlâ€”a clean commit first, then a commit for the cut, so reverting is a command, not an archaeological dig.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Applying changes in the same session you audited contaminates your judgment: the model already has the full report in context and tends to defend its own conclusions. A new session reads the config as it is, not as the report said it was.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Reversibility is a prerequisite for courage. With git in the config, an aggressive cut costs a <code>git revert</code>; without git, itâ€™s hard to remember what was written â€” and nobody does.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span> <span class="text-lg">ðŸªœ</span><div><span class="font-medium">Attack in the right order</span><span class="text-neutral-500 text-sm ml-2">- redundancy first, TEST last</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-2-2"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Start with redundancies and conflicts â€” the same rule in three places, two rules that contradict each other. Then tackle micromanagement and outdated legacy instructions. Last, address what was marked as <code>TEST</code>â€” which only goes after itâ€™s been measured.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Redundancy and conflict are the highest-impact, lowest-risk cuts: deleting the copy doesnâ€™t change behavior because the rule still exists in one place. Starting with them gives you a real reduction without risking anythingâ€”and clears the way to assess the rest.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Conflict is worse than redundancy: with two contradictory rules, the model picks one, and you donâ€™t know which. Resolving a conflict is your decision about which rule applies, not an automatic cut.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span> <span class="text-lg">ðŸ“¤</span><div><span class="font-medium">Move the procedure into a skill</span><span class="text-neutral-500 text-sm ml-2">- MOVE and LOAD-ON-DEMAND in practice</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-2-3"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">A rule that lives in the <code>CLAUDE.md</code> is read on every run, including the 90% that have nothing to do with it. The same rule inside a skill only costs context when the task calls for it. That's exactly the <code>MOVE</code> e o <code>LOAD-ON-DEMAND</code> of the report.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">It's the cheapest way to slim down the config without losing anythingâ€”no instructions are discarded; they just move somewhere else. If you're afraid to delete things, moving them is the first cut you can make.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The partitioning criterion: the <code>CLAUDE.md</code> keeps only what's true <em>always</em> â€” identity, guardrails, sources of truth, security. Everything else (procedure, format, recipe, integration) becomes a skill.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span> <span class="text-lg">âŒ¨ï¸</span><div><span class="font-medium">Call the skill directly</span><span class="text-neutral-500 text-sm ml-2">- no more trigger lottery</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-2-4"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Invoke via <code>/nome-da-skill</code> instead of hoping the description matches your phrasing. When several skills compete for the same topic, explicit invocation breaks the tie.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">This eliminates an entire category of bloated lines: the routing rule in the <code>CLAUDE.md</code> (â€œwhen the user asks for X, use skill Yâ€). If you call it directly, the routing rule doesnâ€™t need to exist â€” and it was read on every run.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Description-based triggers are probabilistic; explicit invocation is deterministic. Replacing one with the other reduces context and increases predictability at the same time â€” a rare win on both fronts.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span> <span class="text-lg">ðŸ’Š</span><div><span class="font-medium">Choose the right remedy</span><span class="text-neutral-500 text-sm ml-2">- prompt, skill, or MCP</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-2-5"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">When the model stumbles, there are three remedies. Better prompt: the instruction was unclear. Skill: a repeatable procedure is missing. MCP: context it can't access on its own is missing.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Choosing the wrong one bloats the <code>CLAUDE.md</code>. The most common reflex is to dump one more global rule onto a problem caused by a missing tool or procedureâ€”and that rule stays there forever, reread every time it runs.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">The diagnosis comes from the observed failure, not a guess: if the model didnâ€™t know something, itâ€™s context/MCP; if it knew but did things out of order, itâ€™s procedure/skill; if it misunderstood the request, itâ€™s the prompt.</p></div> </div> </div> </div> <div class="topic-item"> <button aria-controls="t3-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"> <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span> <span class="text-lg">ðŸ› ï¸</span><div><span class="font-medium">Apply your first 3 changes</span><span class="text-neutral-500 text-sm ml-2">- before/after in lines and rules</span></div> </button> <div class="topic-explanation px-6 pb-4" id="t3-2-6"> <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"> <div><span class="text-purple-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The trackâ€™s closing exercise: remove three items from the Top 10, apply them in a separate session, and record the before and after using two numbers â€” lines of the <code>CLAUDE.md</code> and the number of rulesâ€”plus one more sentence about the observed behavior.</p></div> <div><span class="text-purple-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Without a record, you donâ€™t know whether the config got smaller or you just reorganized it. And the success criterion isnâ€™t reduction: itâ€™s unchanged behavior with fewer lines. If something broke, you can identify the wrong cut because there were only three.</p></div> <div><span class="text-purple-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">Three at a time is intentionally a small batchâ€”thatâ€™s what keeps the cause identifiable. Then comes using it in real work for a few days, which is where Track 4 takes up the subject with the A/B/C plan.</p></div> </div> </div> </div> </div> <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"> <button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-2')">View in Modal</button> <a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-2.html">View Full</a> </div> </div> <div class="flex flex-col sm:flex-row gap-4 mt-12"> <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha2/index.html">â† Previous track: How to diagnose</a> <a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../trilha4/index.html">Next track: Prove and maintain â†’</a> </div> </div> </main> <div class="modal hidden fixed inset-0 z-50 flex items-center p-2 sm:p-4 bg-black/80" id="modal-3-1" onclick="if(event.target === this) closeModal()"> <div class="bg-dark-800 rounded-xl w-full max-w-6xl mx-auto h-[95vh] flex flex-col border border-dark-600"> <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0"> <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.1</span><span class="font-semibold">Running the audit-ablacao skill</span></div> <button aria-label="Close" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">ê—</button> </div> <iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-1.html" title="Module 3.1"></iframe> </div> </div> <div class="modal hidden fixed inset-0 z-50 flex items-center p-2 sm:p-4 bg-black/80" id="modal-3-2" onclick="if(event.target === this) closeModal()"> <div class="bg-dark-800 rounded-xl w-full max-w-6xl mx-auto h-[95vh] flex flex-col border border-dark-600"> <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0"> <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold">From the report to the cuts</span></div> <button aria-label="Close" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">ê—</button> </div> <iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-2.html" title="Module 3.2"></iframe> </div> </div> <footer class="border-t border-dark-600 py-8 mt-16"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2"> <p>Ablation Audit â€” ARCKHÉ Â· 2026</p> <p> <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a>  </p> <p class="text-xs">Method and vision: Boris Cherny (Anthropic) â€” talk at Y Combinator about cutting 80% of Claude Code's system prompt.</p> </div> </footer> <script> function toggleTopic(button) {
     const topicItem = button.closest('.topic-item');
     const explanation = topicItem.querySelector('.topic-explanation');
     const moduleCard = button.closest('.bg-dark-800') || document;
@@ -455,11 +98,4 @@
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
     try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
-  });
-</script>
-<script src="../../../assets/learn.js"></script>
-<script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
-</script>
-</body>
-</html>
+  }); </script> <script src="../../../assets/learn.js"></script> <script> if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); } </script> </body> </html> 
