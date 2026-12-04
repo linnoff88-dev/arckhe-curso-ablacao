@@ -2,32 +2,31 @@
 
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<meta content="Curso ARCKHÉ: audite seu CLAUDE.md, suas skills e seus hooks pelo mêÂ©todo de ablaêÂ§êÂ£o. Diagnostique, corte com seguranêÂ§a e prove por teste que a config mêÂ­nima nêÂ£o piorou." name="description"/>
-<title>Auditoria de AblaêÂ§êÂ£o | Enxugue seu Claude Code sem perder qualidade</title>
+<meta content="ablacao" name="inema-course"/>
+<meta content="Curso ARCKHÉ AI: audite seu CLAUDE.md, suas skills e seus hooks pelo método de ablação. Diagnostique, corte com segurança e prove por teste que a config mínima não piorou." name="description"/>
+<title>Auditoria de Ablação | Enxugue seu Claude Code sem perder qualidade</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -38,7 +37,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-inema-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -62,61 +61,32 @@
   }
   </script>
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
+<script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="assets/learn.css" rel="stylesheet"/>
 <link href="assets/curso.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<link href="https://inematds.github.io/curso-ablacao/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-ablacao/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-ablacao/es/" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Pular para o conteudo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaêÂ§êÂ£o</span>
+<span class="text-2xl">✂️</span><span class="font-bold text-lg hidden lg:inline">Auditoria de Ablação</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="curso/trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="curso/trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="curso/trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">◷</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="inema-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -130,21 +100,21 @@
 <!-- ===================== HERO ===================== -->
 <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-14 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">CURSO COMPLETO êÂ· 2026</span>
-<h1 class="text-4xl sm:text-5xl font-bold mb-4">ê¢Åâê¯Â¸Â Auditoria de AblaêÂ§êÂ£o</h1>
+<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">CURSO COMPLETO · 2026</span>
+<h1 class="text-4xl sm:text-5xl font-bold mb-4">✂️ Auditoria de Ablação</h1>
 <p class="text-lg text-neutral-400 max-w-3xl mb-6">
       A Anthropic apagou <strong class="text-amber-400">mais de 80%</strong> do prompt de sistema do Claude Code quando o Opus 5 saiu.
-      Este curso ensina vocêÂª a fazer o mesmo com o seu <strong class="text-emerald-400">CLAUDE.md</strong>, as suas
-      <strong class="text-purple-400">skills</strong> e os seus <strong class="text-blue-400">hooks</strong> ê¢â¬â diagnosticando linha por
-      linha, cortando com seguranêÂ§a e <strong class="text-amber-400">provando por teste</strong> que a versêÂ£o mêÂ­nima nêÂ£o piorou.
+      Este curso ensina você a fazer o mesmo com o seu <strong class="text-emerald-400">CLAUDE.md</strong>, as suas
+      <strong class="text-purple-400">skills</strong> e os seus <strong class="text-blue-400">hooks</strong> — diagnosticando linha por
+      linha, cortando com segurança e <strong class="text-amber-400">provando por teste</strong> que a versão mínima não piorou.
     </p>
 <div class="bg-dark-800 rounded-xl border border-amber-500/30 p-6 max-w-3xl mb-8">
 <p class="text-xl text-neutral-100 leading-relaxed mb-2">
-        ê¢â¬ÅToda linha da sua configuraêÂ§êÂ£o êÂ© <strong class="text-amber-400">culpada de complexidade atêÂ© provar utilidade</strong>.ê¢â¬Â
+        “Toda linha da sua configuração é <strong class="text-amber-400">culpada de complexidade até provar utilidade</strong>.”
       </p>
 <p class="text-sm text-neutral-400">
-        Mas o objetivo nêÂ£o êÂ© cortar o mêÂ¡ximo. êâ° maximizar
-        <strong class="text-neutral-300">qualidade + autonomia + verificabilidade êÂ· complexidade</strong>.
+        Mas o objetivo não é cortar o máximo. É maximizar
+        <strong class="text-neutral-300">qualidade + autonomia + verificabilidade ÷ complexidade</strong>.
       </p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mb-8">
@@ -152,29 +122,29 @@
 <div class="text-xl font-bold text-amber-400">4</div><div class="text-xs text-neutral-400">Trilhas</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">8</div><div class="text-xs text-neutral-400">MêÂ³dulos</div>
+<div class="text-xl font-bold text-amber-400">8</div><div class="text-xs text-neutral-400">Módulos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">48</div><div class="text-xs text-neutral-400">TêÂ³picos</div>
+<div class="text-xl font-bold text-amber-400">48</div><div class="text-xs text-neutral-400">Tópicos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-amber-400">~6h30</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div>
+<div class="text-xl font-bold text-amber-400">~6h30</div><div class="text-xs text-neutral-400">Duração</div>
 </div>
 </div>
 <!-- Progresso do curso + continuar -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 max-w-3xl">
 <div class="flex items-center justify-between mb-3">
 <h2 class="text-sm font-semibold text-neutral-300">Seu progresso no curso</h2>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="curso" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span>
-<span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 48</span>
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="inema-meter text-sm" data-inema-meter="curso" role="progressbar">
+<span class="inema-meter-pct text-amber-400 font-bold">0%</span>
+<span class="inema-meter-count text-neutral-400 ml-2">0 de 48</span>
 </div>
 </div>
 <div class="flex justify-start flex-wrap gap-3">
-<a class="px-4 py-2 text-sm bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">ComeêÂ§ar pelo mêÂ³dulo 1.1</a>
-<button class="px-4 py-2 text-sm bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors" data-ARCKHÉ-journey-open="" type="button">Minha jornada / continuar</button>
+<a class="px-4 py-2 text-sm bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">Começar pelo módulo 1.1</a>
+<button class="px-4 py-2 text-sm bg-dark-700 hover:bg-dark-600 rounded-lg transition-colors" data-inema-journey-open="" type="button">Minha jornada / continuar</button>
 </div>
-<p class="text-xs text-neutral-500 mt-3">Seu progresso, dêÂºvidas e anotaêÂ§êÂµes ficam salvos no seu prêÂ³prio navegador. Nada sobe para servidor nenhum.</p>
+<p class="text-xs text-neutral-500 mt-3">Seu progresso, dúvidas e anotações ficam salvos no seu próprio navegador. Nada sobe para servidor nenhum.</p>
 </div>
 </div>
 </header>
@@ -183,79 +153,79 @@
 <section class="mb-16">
 <h2 class="text-2xl font-bold mb-4">Por que a config que funcionava virou peso morto</h2>
 <p class="text-neutral-300 mb-6 max-w-3xl leading-relaxed">
-      Cada instruêÂ§êÂ£o que vocêÂª escreveu êÂ© o <strong class="text-amber-400">conserto da fraqueza de um modelo especêÂ­fico</strong>.
-      Quando o modelo seguinte deixa de ter aquela fraqueza, a instruêÂ§êÂ£o nêÂ£o some sozinha: ela continua sendo relida a cada
-      execuêÂ§êÂ£o, ocupando contexto e limitando o modelo. <strong>AblaêÂ§êÂ£o</strong> êÂ© o mêÂ©todo para descobrir quais linhas ainda
-      pagam o prêÂ³prio custo ê¢â¬â vocêÂª remove e mede, em vez de adivinhar.
+      Cada instrução que você escreveu é o <strong class="text-amber-400">conserto da fraqueza de um modelo específico</strong>.
+      Quando o modelo seguinte deixa de ter aquela fraqueza, a instrução não some sozinha: ela continua sendo relida a cada
+      execução, ocupando contexto e limitando o modelo. <strong>Ablação</strong> é o método para descobrir quais linhas ainda
+      pagam o próprio custo — você remove e mede, em vez de adivinhar.
     </p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-4 overflow-hidden">
-<svg aria-label="êâ¬ esquerda, uma pilha alta de blocos rotulada configuraêÂ§êÂ£o acumulada, com camadas de legado, redundêÂ¢ncia e microgerenciamento. Ao centro, uma etapa de ablaêÂ§êÂ£o em ciano com as palavras remover e medir. êâ¬ direita, uma pilha baixa rotulada configuraêÂ§êÂ£o mêÂ­nima, contendo contexto, guardrails, critêÂ©rios e verificaêÂ§êÂ£o, e uma lixeira ao lado com os blocos descartados." class="w-full h-auto" role="img" viewbox="0 0 1000 300">
+<svg aria-label="À esquerda, uma pilha alta de blocos rotulada configuração acumulada, com camadas de legado, redundância e microgerenciamento. Ao centro, uma etapa de ablação em ciano com as palavras remover e medir. À direita, uma pilha baixa rotulada configuração mínima, contendo contexto, guardrails, critérios e verificação, e uma lixeira ao lado com os blocos descartados." class="w-full h-auto" role="img" viewbox="0 0 1000 300">
 <defs>
-<lineargradient id="lp-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#AA85B1"></stop><stop offset="1" stop-color="#6C67BD"></stop></lineargradient>
+<lineargradient id="lp-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
 <filter height="180%" id="lp-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<pattern height="32" id="lp-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.12" r="1.3"></circle></pattern>
-<marker id="lp-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker>
-<marker id="lp-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
+<pattern height="32" id="lp-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.12" r="1.3"></circle></pattern>
+<marker id="lp-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path></marker>
+<marker id="lp-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#lp-grid)" height="300" width="1000" x="0" y="0"></rect>
 <!-- PILHA GORDA (esquerda) -->
 <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="150" y="34">CONFIG ACUMULADA</text>
 <g font-family="Inter,sans-serif" font-size="12.5">
-<rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="52"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="72">legado de 2 modelos atrêÂ¡s</text>
+<rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="52"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="72">legado de 2 modelos atrás</text>
 <rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="88"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="108">regra repetida em 3 skills</text>
 <rect fill="#26201a" height="30" opacity="0.8" rx="8" stroke="#9ca3af" stroke-width="2" width="196" x="52" y="124"></rect><text fill="#e5e7eb" text-anchor="middle" x="150" y="144">passo a passo de 12 etapas</text>
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="196" x="52" y="160"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="180">caminhos e fontes de verdade</text>
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="196" x="52" y="196"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="216">seguranêÂ§a e compliance</text>
+<rect fill="#1f1604" height="30" rx="8" stroke="#fbbf24" stroke-width="2" width="196" x="52" y="160"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="180">caminhos e fontes de verdade</text>
+<rect fill="#1f1604" height="30" rx="8" stroke="#fbbf24" stroke-width="2" width="196" x="52" y="196"></rect><text fill="#fcd9a0" text-anchor="middle" x="150" y="216">segurança e compliance</text>
 </g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="150" y="252">lida por inteiro em TODA execuêÂ§êÂ£o</text>
-<!-- ABLAêâ¡êÆO (centro) -->
-<path d="M262,140 L360,140" fill="none" marker-end="url(#lp-ahc)" opacity="0.55" stroke="#697B93" stroke-width="1.8"></path>
-<g filter="url(#lp-glow)"><rect fill="#0e1b26" height="72" rx="14" stroke="#697B93" stroke-width="2" width="188" x="368" y="104"></rect></g>
-<text fill="#697B93" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="462" y="132">ablaêÂ§êÂ£o</text>
-<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="462" y="154">remover êÂ· usar de verdade êÂ· medir</text>
-<path d="M568,140 L666,140" fill="none" marker-end="url(#lp-ah)" opacity="0.55" stroke="#AA85B1" stroke-width="1.8"></path>
-<!-- PILHA MêÂNIMA (direita) -->
-<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="800" y="34">CONFIG MêÂNIMA</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="150" y="252">lida por inteiro em TODA execução</text>
+<!-- ABLAÇÃO (centro) -->
+<path d="M262,140 L360,140" fill="none" marker-end="url(#lp-ahc)" opacity="0.55" stroke="#38bdf8" stroke-width="1.8"></path>
+<g filter="url(#lp-glow)"><rect fill="#0e1b26" height="72" rx="14" stroke="#38bdf8" stroke-width="2" width="188" x="368" y="104"></rect></g>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="462" y="132">ablação</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="462" y="154">remover · usar de verdade · medir</text>
+<path d="M568,140 L666,140" fill="none" marker-end="url(#lp-ah)" opacity="0.55" stroke="#fbbf24" stroke-width="1.8"></path>
+<!-- PILHA MÍNIMA (direita) -->
+<text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="800" y="34">CONFIG MÍNIMA</text>
 <g font-family="Inter,sans-serif" font-size="12.5">
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="252" x="674" y="88"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="108">contexto que o modelo nêÂ£o infere</text>
-<rect fill="#1f1604" height="30" rx="8" stroke="#AA85B1" stroke-width="2" width="252" x="674" y="124"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="144">guardrails e critêÂ©rios de saêÂ­da</text>
+<rect fill="#1f1604" height="30" rx="8" stroke="#fbbf24" stroke-width="2" width="252" x="674" y="88"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="108">contexto que o modelo não infere</text>
+<rect fill="#1f1604" height="30" rx="8" stroke="#fbbf24" stroke-width="2" width="252" x="674" y="124"></rect><text fill="#fcd9a0" text-anchor="middle" x="800" y="144">guardrails e critérios de saída</text>
 </g>
 <g filter="url(#lp-glow)"><rect fill="#0e2018" height="34" rx="9" stroke="#34d399" stroke-width="2" width="252" x="674" y="160"></rect></g>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="800" y="182">verificaêÂ§êÂ£o (o que quase todos esquecem)</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="228">o resto virou skill ê¢â¬â carregada sêÂ³ quando a tarefa êÂ© aquela</text>
-<text fill="#f87171" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="252">o que sumiu sêÂ³ volta depois de falhar duas vezes</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="800" y="182">verificação (o que quase todos esquecem)</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="228">o resto virou skill — carregada só quando a tarefa é aquela</text>
+<text fill="#f87171" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="252">o que sumiu só volta depois de falhar duas vezes</text>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-8 max-w-3xl">
-<strong class="text-neutral-300">O que olhar:</strong> na pilha da esquerda, os blocos cinzas sêÂ£o consertos de modelos que jêÂ¡ saêÂ­ram
-      de cena ê¢â¬â e mesmo assim sêÂ£o relidos em toda execuêÂ§êÂ£o. Os blocos êÂ¢mbar sêÂ£o os que o modelo <em>nêÂ£o consegue inferir sozinho</em>:
-      esses atravessam a ablaêÂ§êÂ£o inteiros. êâ¬ direita, repare no bloco verde: <strong class="text-emerald-400">verificaêÂ§êÂ£o</strong> êÂ© o
-      êÂºnico item que normalmente <em>entra</em> numa auditoria em vez de sair ê¢â¬â êÂ© a lacuna mais cara de todas.
+<strong class="text-neutral-300">O que olhar:</strong> na pilha da esquerda, os blocos cinzas são consertos de modelos que já saíram
+      de cena — e mesmo assim são relidos em toda execução. Os blocos âmbar são os que o modelo <em>não consegue inferir sozinho</em>:
+      esses atravessam a ablação inteiros. À direita, repare no bloco verde: <strong class="text-emerald-400">verificação</strong> é o
+      único item que normalmente <em>entra</em> numa auditoria em vez de sair — é a lacuna mais cara de todas.
     </p>
 </section>
 <!-- ===================== O QUE VOCE VAI SABER FAZER ===================== -->
 <section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">O que vocêÂª vai saber fazer no fim</h2>
+<h2 class="text-2xl font-bold mb-6">O que você vai saber fazer no fim</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h3 class="font-bold text-emerald-400 mb-4">ê¢Åâ VocêÂª vai sair daqui capaz de</h3>
+<h3 class="font-bold text-emerald-400 mb-4">✓ Você vai sair daqui capaz de</h3>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Classificar qualquer instruêÂ§êÂ£o da sua config em uma categoria e uma decisêÂ£o</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Reescrever "faêÂ§a A, depois B" como objetivo + guardrails + critêÂ©rios + verificaêÂ§êÂ£o</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Rodar a skill <code class="text-purple-400">audit-ablacao</code> e ler o relatêÂ³rio de 10 seêÂ§êÂµes</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Mover procedimento do <code>CLAUDE.md</code> para skills carregadas sob demanda</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Provar por teste A/B/C, em tarefas reais, que a versêÂ£o mêÂ­nima nêÂ£o piorou</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Manter a config auditêÂ¡vel ê¢â¬â sabendo por que cada linha restante sobreviveu</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Classificar qualquer instrução da sua config em uma categoria e uma decisão</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Reescrever "faça A, depois B" como objetivo + guardrails + critérios + verificação</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Rodar a skill <code class="text-purple-400">audit-ablacao</code> e ler o relatório de 10 seções</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Mover procedimento do <code>CLAUDE.md</code> para skills carregadas sob demanda</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Provar por teste A/B/C, em tarefas reais, que a versão mínima não piorou</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Manter a config auditável — sabendo por que cada linha restante sobreviveu</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h3 class="font-bold text-red-400 mb-4">ê¢Åâ O que este curso NêÆO faz</h3>
+<h3 class="font-bold text-red-400 mb-4">✗ O que este curso NÃO faz</h3>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>NêÂ£o manda apagar tudo por impulso ê¢â¬â primeiro diagnêÂ³stico, depois teste</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>NêÂ£o trata "menor" como sinêÂ´nimo de "melhor": curto sem contexto quebra</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>NêÂ£o ensina Claude Code do zero ê¢â¬â assume que vocêÂª jêÂ¡ usa e jêÂ¡ tem config</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>NêÂ£o corta seguranêÂ§a, compliance, integraêÂ§êÂµes ou fontes de verdade</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>NêÂ£o devolve instruêÂ§êÂ£o por precauêÂ§êÂ£o ê¢â¬â sêÂ³ depois de falha real e repetida</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não manda apagar tudo por impulso — primeiro diagnóstico, depois teste</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não trata "menor" como sinônimo de "melhor": curto sem contexto quebra</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não ensina Claude Code do zero — assume que você já usa e já tem config</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não corta segurança, compliance, integrações ou fontes de verdade</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não devolve instrução por precaução — só depois de falha real e repetida</span></li>
 </ul>
 </div>
 </div>
@@ -267,64 +237,64 @@
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-all" href="curso/trilha1/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full">TRILHA 1</span>
-<span class="text-xs text-neutral-500">2 mêÂ³dulos êÂ· ~1h25</span>
+<span class="text-xs text-neutral-500">2 módulos · ~1h25</span>
 </div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ê°Å¸Â§Â¬ Por que apagar</h3>
-<p class="text-neutral-400 text-sm mb-4">O corte de 80% na Anthropic, por que configuraêÂ§êÂ£o envelhece e o mêÂ©todo de ablaêÂ§êÂ£o em quatro etapas.</p>
-<div aria-label="Progresso da trilha 1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 de 12</span>
+<h3 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">🧬 Por que apagar</h3>
+<p class="text-neutral-400 text-sm mb-4">O corte de 80% na Anthropic, por que configuração envelhece e o método de ablação em quatro etapas.</p>
+<div aria-label="Progresso da trilha 1" aria-valuemax="100" aria-valuemin="0" class="inema-meter text-xs text-neutral-500" data-inema-meter="trilha:1" role="progressbar">
+<span class="inema-meter-pct text-emerald-400 font-bold">0%</span><span class="inema-meter-count ml-2">0 de 12</span>
 </div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-all" href="curso/trilha2/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">TRILHA 2</span>
-<span class="text-xs text-neutral-500">2 mêÂ³dulos êÂ· ~1h40</span>
+<span class="text-xs text-neutral-500">2 módulos · ~1h40</span>
 </div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ Como diagnosticar</h3>
-<p class="text-neutral-400 text-sm mb-4">As 10 categorias, as 6 decisêÂµes, as 7 perguntas ê¢â¬â e a conversêÂ£o de receita de bolo em critêÂ©rio com verificaêÂ§êÂ£o.</p>
-<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:2" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-blue-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 de 12</span>
+<h3 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">🔍 Como diagnosticar</h3>
+<p class="text-neutral-400 text-sm mb-4">As 10 categorias, as 6 decisões, as 7 perguntas — e a conversão de receita de bolo em critério com verificação.</p>
+<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="inema-meter text-xs text-neutral-500" data-inema-meter="trilha:2" role="progressbar">
+<span class="inema-meter-pct text-blue-400 font-bold">0%</span><span class="inema-meter-count ml-2">0 de 12</span>
 </div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-all" href="curso/trilha3/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full">TRILHA 3</span>
-<span class="text-xs text-neutral-500">2 mêÂ³dulos êÂ· ~1h40</span>
+<span class="text-xs text-neutral-500">2 módulos · ~1h40</span>
 </div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ê°Å¸Â©Âº Auditar de verdade</h3>
-<p class="text-neutral-400 text-sm mb-4">Instalar e rodar a skill <code>audit-ablacao</code>, ler o relatêÂ³rio de 10 seêÂ§êÂµes e transformar o Top 10 em cortes seguros.</p>
-<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:3" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 de 12</span>
+<h3 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">🩺 Auditar de verdade</h3>
+<p class="text-neutral-400 text-sm mb-4">Instalar e rodar a skill <code>audit-ablacao</code>, ler o relatório de 10 seções e transformar o Top 10 em cortes seguros.</p>
+<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" class="inema-meter text-xs text-neutral-500" data-inema-meter="trilha:3" role="progressbar">
+<span class="inema-meter-pct text-purple-400 font-bold">0%</span><span class="inema-meter-count ml-2">0 de 12</span>
 </div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-all" href="curso/trilha4/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full">TRILHA 4</span>
-<span class="text-xs text-neutral-500">2 mêÂ³dulos êÂ· ~1h35</span>
+<span class="text-xs text-neutral-500">2 módulos · ~1h35</span>
 </div>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-amber-400 transition-colors">ê°Å¸âÅ  Provar e manter</h3>
-<p class="text-neutral-400 text-sm mb-4">O teste A/B/C em tarefas reais, a regra de reintroduêÂ§êÂ£o e o ciclo que impede o sedimento de voltar.</p>
-<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-xs text-neutral-500" data-ARCKHÉ-meter="trilha:4" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-amber-400 font-bold">0%</span><span class="ARCKHÉ-meter-count ml-2">0 de 12</span>
+<h3 class="text-2xl font-bold mb-2 group-hover:text-amber-400 transition-colors">📊 Provar e manter</h3>
+<p class="text-neutral-400 text-sm mb-4">O teste A/B/C em tarefas reais, a regra de reintrodução e o ciclo que impede o sedimento de voltar.</p>
+<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" class="inema-meter text-xs text-neutral-500" data-inema-meter="trilha:4" role="progressbar">
+<span class="inema-meter-pct text-amber-400 font-bold">0%</span><span class="inema-meter-count ml-2">0 de 12</span>
 </div>
 </a>
 </div>
 </section>
 <!-- ===================== SINTOMAS ===================== -->
 <section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">VocêÂª reconhece algum destes?</h2>
-<p class="text-neutral-300 mb-6 max-w-3xl">Quem usa Claude Code hêÂ¡ um tempo acumula a mesma camada de sedimento. Se dois destes sintomas soam familiares, o curso paga o tempo dele jêÂ¡ na Trilha 3.</p>
+<h2 class="text-2xl font-bold mb-6">Você reconhece algum destes?</h2>
+<p class="text-neutral-300 mb-6 max-w-3xl">Quem usa Claude Code há um tempo acumula a mesma camada de sedimento. Se dois destes sintomas soam familiares, o curso paga o tempo dele já na Trilha 3.</p>
 <div class="overflow-x-auto">
 <table class="w-full text-sm border border-dark-600 rounded-xl overflow-hidden">
 <thead class="bg-dark-700/50 text-neutral-300">
 <tr><th class="text-left px-4 py-3 font-semibold">Sintoma</th><th class="text-left px-4 py-3 font-semibold">O que costuma ser</th></tr>
 </thead>
 <tbody class="divide-y divide-dark-600 text-neutral-300">
-<tr><td class="px-4 py-3"><code>CLAUDE.md</code> de 300 linhas com exceêÂ§êÂµes datadas</td><td class="px-4 py-3 text-neutral-400">correêÂ§êÂµes de modelos que jêÂ¡ saêÂ­ram de cena</td></tr>
-<tr><td class="px-4 py-3">a mesma regra no <code>CLAUDE.md</code> e dentro de 3 skills</td><td class="px-4 py-3 text-neutral-400">redundêÂ¢ncia que gera conflito quando uma das cêÂ³pias muda</td></tr>
-<tr><td class="px-4 py-3">skill que ensina "como pensar" em 400 linhas</td><td class="px-4 py-3 text-neutral-400">raciocêÂ­nio genêÂ©rico que o modelo jêÂ¡ faz sozinho</td></tr>
-<tr><td class="px-4 py-3">passo a passo rêÂ­gido de 12 etapas</td><td class="px-4 py-3 text-neutral-400">microgerenciamento que trava a rota melhor</td></tr>
-<tr><td class="px-4 py-3">duas regras que se contradizem</td><td class="px-4 py-3 text-neutral-400">o modelo escolhe uma, e vocêÂª nêÂ£o sabe qual</td></tr>
+<tr><td class="px-4 py-3"><code>CLAUDE.md</code> de 300 linhas com exceções datadas</td><td class="px-4 py-3 text-neutral-400">correções de modelos que já saíram de cena</td></tr>
+<tr><td class="px-4 py-3">a mesma regra no <code>CLAUDE.md</code> e dentro de 3 skills</td><td class="px-4 py-3 text-neutral-400">redundância que gera conflito quando uma das cópias muda</td></tr>
+<tr><td class="px-4 py-3">skill que ensina "como pensar" em 400 linhas</td><td class="px-4 py-3 text-neutral-400">raciocínio genérico que o modelo já faz sozinho</td></tr>
+<tr><td class="px-4 py-3">passo a passo rígido de 12 etapas</td><td class="px-4 py-3 text-neutral-400">microgerenciamento que trava a rota melhor</td></tr>
+<tr><td class="px-4 py-3">duas regras que se contradizem</td><td class="px-4 py-3 text-neutral-400">o modelo escolhe uma, e você não sabe qual</td></tr>
 <tr><td class="px-4 py-3">nada dizendo <em>como conferir</em> que ficou certo</td><td class="px-4 py-3 text-red-400">o buraco mais caro de todos</td></tr>
 </tbody>
 </table>
@@ -332,40 +302,40 @@
 </section>
 <!-- ===================== PRE-REQUISITOS ===================== -->
 <section class="mb-12">
-<h2 class="text-2xl font-bold mb-6">Para quem êÂ© (e o que precisa antes)</h2>
+<h2 class="text-2xl font-bold mb-6">Para quem é (e o que precisa antes)</h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h3 class="font-semibold text-amber-400 mb-3">PrêÂ©-requisitos</h3>
-<p class="text-neutral-300 text-sm">Claude Code instalado e em uso; pelo menos um <code>CLAUDE.md</code> (global ou de projeto) e/ou skills prêÂ³prias; noêÂ§êÂ£o bêÂ¡sica de git e terminal. NêÂ£o êÂ© curso de introduêÂ§êÂ£o ao Claude Code.</p>
+<h3 class="font-semibold text-amber-400 mb-3">Pré-requisitos</h3>
+<p class="text-neutral-300 text-sm">Claude Code instalado e em uso; pelo menos um <code>CLAUDE.md</code> (global ou de projeto) e/ou skills próprias; noção básica de git e terminal. Não é curso de introdução ao Claude Code.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h3 class="font-semibold text-amber-400 mb-3">Para quem</h3>
-<p class="text-neutral-300 text-sm">Quem jêÂ¡ usa Claude Code no dia a dia e acumulou config: do usuêÂ¡rio avanêÂ§ado ao dev. Se vocêÂª nunca escreveu um <code>CLAUDE.md</code>, comece por um curso de uso e volte aqui depois.</p>
+<p class="text-neutral-300 text-sm">Quem já usa Claude Code no dia a dia e acumulou config: do usuário avançado ao dev. Se você nunca escreveu um <code>CLAUDE.md</code>, comece por um curso de uso e volte aqui depois.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-<h3 class="font-semibold text-primary mb-3">ê°Å¸âÂ¡ Como estudar</h3>
-<p class="text-neutral-300 text-sm">O fio condutor êÂ© a <strong>sua</strong> config: ela êÂ© auditada na Trilha 3, cortada, testada e colocada em ciclo na Trilha 4. Marque cada seêÂ§êÂ£o como lida, grife trechos e marque "tenho dêÂºvida" ê¢â¬â tudo volta no painel <strong>Minha jornada</strong>.</p>
+<h3 class="font-semibold text-primary mb-3">💡 Como estudar</h3>
+<p class="text-neutral-300 text-sm">O fio condutor é a <strong>sua</strong> config: ela é auditada na Trilha 3, cortada, testada e colocada em ciclo na Trilha 4. Marque cada seção como lida, grife trechos e marque "tenho dúvida" — tudo volta no painel <strong>Minha jornada</strong>.</p>
 </div>
 </div>
 </section>
 <!-- ===================== PROJETO FINAL ===================== -->
 <section class="mb-12">
-<h2 class="text-2xl font-bold mb-6">O que vocêÂª entrega no fim</h2>
+<h2 class="text-2xl font-bold mb-6">O que você entrega no fim</h2>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6">
-<p class="text-neutral-300 mb-4">Quatro entregêÂ¡veis, todos sobre a sua prêÂ³pria configuraêÂ§êÂ£o:</p>
+<p class="text-neutral-300 mb-4">Quatro entregáveis, todos sobre a sua própria configuração:</p>
 <div class="space-y-3 mb-6">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">1</span><div><strong class="text-neutral-100">RelatêÂ³rio da skill</strong><span class="text-neutral-400"> ê¢â¬â as 10 seêÂ§êÂµes, salvo em arquivo.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">2</span><div><strong class="text-neutral-100"><code>CLAUDE.md</code> antes/depois</strong><span class="text-neutral-400"> ê¢â¬â com o diff.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">3</span><div><strong class="text-neutral-100">Tabela A/B/C</strong><span class="text-neutral-400"> ê¢â¬â pelo menos 2 tarefas reais nas trêÂªs versêÂµes.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">4</span><div><strong class="text-neutral-100">PolêÂ­tica de ablaêÂ§êÂ£o pessoal</strong><span class="text-neutral-400"> ê¢â¬â dez linhas, guardadas onde serêÂ£o relidas.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">1</span><div><strong class="text-neutral-100">Relatório da skill</strong><span class="text-neutral-400"> — as 10 seções, salvo em arquivo.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">2</span><div><strong class="text-neutral-100"><code>CLAUDE.md</code> antes/depois</strong><span class="text-neutral-400"> — com o diff.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">3</span><div><strong class="text-neutral-100">Tabela A/B/C</strong><span class="text-neutral-400"> — pelo menos 2 tarefas reais nas três versões.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-0.5">4</span><div><strong class="text-neutral-100">Política de ablação pessoal</strong><span class="text-neutral-400"> — dez linhas, guardadas onde serão relidas.</span></div></div>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">AprovaêÂ§êÂ£o:</strong> os 4 itens existem; toda remoêÂ§êÂ£o aplicada tem trecho citado, risco e como testar;
-        toda instruêÂ§êÂ£o devolvida tem falha repetida registrada; e a versêÂ£o final tem pelo menos uma verificaêÂ§êÂ£o objetiva onde antes nêÂ£o havia nenhuma.
+<strong class="text-neutral-300">Aprovação:</strong> os 4 itens existem; toda remoção aplicada tem trecho citado, risco e como testar;
+        toda instrução devolvida tem falha repetida registrada; e a versão final tem pelo menos uma verificação objetiva onde antes não havia nenhuma.
       </p>
 <div class="flex justify-start flex-wrap gap-3">
-<a class="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">ComeêÂ§ar agora</a>
-<a class="px-6 py-3 bg-dark-700 hover:bg-dark-600 text-neutral-300 rounded-lg font-semibold transition-colors" href="https://github.com/linnoff88-dev/audit-ablacaocc" target="_blank">RepositêÂ³rio da skill</a>
+<a class="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white rounded-lg font-semibold transition-colors" href="curso/trilha1/modulo-1-1.html">Começar agora</a>
+<a class="px-6 py-3 bg-dark-700 hover:bg-dark-600 text-neutral-300 rounded-lg font-semibold transition-colors" href="https://github.com/inematds/audit-ablacaocc" target="_blank">Repositório da skill</a>
 </div>
 </div>
 </section>
@@ -373,18 +343,18 @@
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Auditoria de AblaêÂ§êÂ£o ê¢â¬â ARCKHÉ êÂ· 2026</p>
+<p>Auditoria de Ablação — ARCKHÉ AI · 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">PRO</a>
 </p>
-<p class="text-xs">MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic) ê¢â¬â palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+<p class="text-xs">Método e visão: Boris Cherny (Anthropic) — palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
 </div>
 
-<!-- ARCKHÉ-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no ARCKHÉ AI</a> êÂ· <a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligêÂªncia artificial</a></p>
-<!-- /ARCKHÉ-backlink:v1 -->
+<!-- inema-backlink:v1 -->
+<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.linnoff88-dev.github.io/arckhe-curso-ablacao/cursos/234-auditoria-de-ablacao-enxugue-seu-claude-code-sem-perder-qualidade/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no ARCKHÉ AI.CLUB</a> · <a href="https://www.linnoff88-dev.github.io/arckhe-curso-ablacao/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligência artificial</a></p>
+<!-- /inema-backlink:v1 -->
 </footer>
 <script>
   function toggleTopic(button) {
@@ -408,12 +378,12 @@
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = dark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
 </script>
 </body>
 </html>

@@ -34,7 +34,7 @@ Quatro entregáveis sobre a sua configuração: (1) relatório da skill com as 1
 
 ## Skill que o curso ensina a usar
 
-[`linnoff88-dev/audit-ablacaocc`](https://github.com/linnoff88-dev/audit-ablacaocc) — skill de diagnóstico (somente leitura) que audita `CLAUDE.md`, skills e hooks, classifica cada instrução e propõe uma versão mínima, sem tocar em nenhum arquivo.
+[`linnoff88-dev/audit-ablacaocc`](https://github.com/linnoff88-dev/arckhe-audit-ablacaocc) — skill de diagnóstico (somente leitura) que audita `CLAUDE.md`, skills e hooks, classifica cada instrução e propõe uma versão mínima, sem tocar em nenhum arquivo.
 
 ## Estrutura de arquivos
 
@@ -64,7 +64,7 @@ Método e visão: **Boris Cherny** (Anthropic), palestra na Y Combinator sobre o
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-ablacao/cursos/234-auditoria-de-ablacao-enxugue-seu-claude-code-sem-perder-qualidade/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-ablacao/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-ablacao/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-ablacao/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-ablacao/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-ablacao/)
 <!-- /arckhe-backlink:v1 -->

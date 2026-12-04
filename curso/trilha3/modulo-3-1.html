@@ -2,31 +2,30 @@
 
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="ablacao" name="ARCKHÉ-course"/>
-<title>Modulo 3.1 ê¢â¬â Rodando a skill audit-ablacao | Auditoria de AblaêÂ§êÂ£o</title>
+<meta content="ablacao" name="inema-course"/>
+<title>Modulo 3.1 — Rodando a skill audit-ablacao | Auditoria de Ablação</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -37,7 +36,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-inema-manifest="" type="application/json">
   {
     "course": "ablacao",
     "tracks": [
@@ -61,61 +60,32 @@
   }
   </script>
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
+<script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/curso.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<link href="https://inematds.github.io/curso-ablacao/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-ablacao/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-ablacao/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700" href="#conteudo">Pular para o conteudo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-2">
 <div class="flex items-center space-x-3 flex-shrink-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaêÂ§êÂ£o</span>
+<span class="text-2xl">✂️</span><span class="font-bold text-lg hidden lg:inline">Auditoria de Ablação</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600 hidden sm:inline">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">◷</span><span class="hidden xl:inline">Jornada</span><span aria-hidden="true" class="inema-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -132,13 +102,13 @@
 <span class="text-purple-400">Modulo 3.1</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3">
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-module="3-1" data-inema-track="3">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULO 3.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â©Âº Rodando a skill audit-ablacao</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🩺 Rodando a skill audit-ablacao</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
       Ate aqui voce aprendeu a olhar pra config e classificar o que ve. Agora voce instala a ferramenta que faz isso
-      <strong class="text-purple-400">na sua propria maquina</strong> ê¢â¬â e, mais importante, aprende a ler o relatorio de 10 secoes
+      <strong class="text-purple-400">na sua propria maquina</strong> — e, mais importante, aprende a ler o relatorio de 10 secoes
       sabendo o que cada secao cobra de voce. A skill e somente diagnostico: ela nunca edita, move, apaga ou commita nada.
     </p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
@@ -150,8 +120,8 @@
 <div class="mt-6 max-w-2xl bg-dark-800 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between">
 <span class="text-sm text-neutral-300 font-semibold">Progresso deste modulo</span>
-<div aria-label="Progresso do modulo 3.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter text-sm" data-ARCKHÉ-meter="modulo:3-1" role="progressbar">
-<span class="ARCKHÉ-meter-pct text-purple-400 font-bold">0%</span><span class="ARCKHÉ-meter-count text-neutral-400 ml-2">0 de 6</span>
+<div aria-label="Progresso do modulo 3.1" aria-valuemax="100" aria-valuemin="0" class="inema-meter text-sm" data-inema-meter="modulo:3-1" role="progressbar">
+<span class="inema-meter-pct text-purple-400 font-bold">0%</span><span class="inema-meter-count text-neutral-400 ml-2">0 de 6</span>
 </div>
 </div>
 </div>
@@ -159,29 +129,29 @@
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-<nav aria-label="Indice da pagina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3">Secao <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
+<nav aria-label="Indice da pagina" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
+<p class="text-sm text-neutral-400 mb-3">Secao <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-1">1. Saiba o que ela faz e o que nunca faz</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-2">2. Instale a skill</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-3">3. Escolha o escopo certo</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-4">4. Leia o relatorio de 10 secoes</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-5">5. Audite skill por skill</a></li>
-<li><a class="ARCKHÉ-toc-link text-neutral-400 hover:text-purple-400" href="#topico-6">6. Rode e confira 3 remocoes</a></li>
+<li><a class="inema-toc-link text-neutral-400 hover:text-purple-400" href="#topico-1">1. Saiba o que ela faz e o que nunca faz</a></li>
+<li><a class="inema-toc-link text-neutral-400 hover:text-purple-400" href="#topico-2">2. Instale a skill</a></li>
+<li><a class="inema-toc-link text-neutral-400 hover:text-purple-400" href="#topico-3">3. Escolha o escopo certo</a></li>
+<li><a class="inema-toc-link text-neutral-400 hover:text-purple-400" href="#topico-4">4. Leia o relatorio de 10 secoes</a></li>
+<li><a class="inema-toc-link text-neutral-400 hover:text-purple-400" href="#topico-5">5. Audite skill por skill</a></li>
+<li><a class="inema-toc-link text-neutral-400 hover:text-purple-400" href="#topico-6">6. Rode e confira 3 remocoes</a></li>
 </ul>
 </nav>
-<main class="ARCKHÉ-prose" id="conteudo">
+<main class="inema-prose" id="conteudo">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
+<section class="mb-16" data-inema-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ Saiba o que a skill faz e o que ela nunca faz</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<h2 class="text-2xl font-bold">🔍 Saiba o que a skill faz e o que ela nunca faz</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar duvida neste topico" type="button">
 <span aria-hidden="true">?</span><span>Tenho duvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">
-<strong class="text-purple-400">audit-ablacao</strong> e uma <strong class="text-neutral-100">skill</strong> ê¢â¬â um arquivo de
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t1-p1">
+<strong class="text-purple-400">audit-ablacao</strong> e uma <strong class="text-neutral-100">skill</strong> — um arquivo de
       procedimento que voce guarda numa pasta e que o Claude Code carrega quando voce chama pelo nome ou quando a descricao dela
       casa com o seu pedido. O que essa skill faz: le o seu <code class="text-purple-400">CLAUDE.md</code> (o do projeto e o global,
       em <code class="text-purple-400">~/.claude/CLAUDE.md</code>), as suas outras skills, os <strong class="text-neutral-100">hooks</strong>
@@ -189,41 +159,41 @@
       <strong class="text-neutral-100">settings.json</strong> (o arquivo de configuracao do proprio Claude Code: permissoes,
       variaveis de ambiente, hooks). Depois classifica cada instrucao, decide o que fazer com ela e entrega um relatorio de 10 secoes.
     </p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t1-p2">
       O que ela <strong class="text-purple-400">nunca</strong> faz: editar, mover, apagar, sobrescrever config ou commitar. Isso e de
-      proposito, nao e limitacao. Auditoria que ja sai mexendo e auditoria em que voce nao confia ê¢â¬â voce perde a chance de discordar
+      proposito, nao e limitacao. Auditoria que ja sai mexendo e auditoria em que voce nao confia — voce perde a chance de discordar
       antes do estrago, e perde a linha de base pra medir se o corte foi bom. Aqui, aplicar e um pedido separado, seu, noutra sessao.
     </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Quatro palavras antes de seguir</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🆕</span> Quatro palavras antes de seguir</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li><strong class="text-neutral-100">Skill:</strong> arquivo <code>SKILL.md</code> com um procedimento nomeado, carregado sob demanda pelo agente.</li>
 <li><strong class="text-neutral-100">Hook:</strong> comando que o Claude Code executa sozinho num evento (antes/depois de uma ferramenta, ao encerrar a sessao).</li>
-<li><strong class="text-neutral-100">settings.json:</strong> config do harness ê¢â¬â permissoes, variaveis de ambiente e registro de hooks.</li>
+<li><strong class="text-neutral-100">settings.json:</strong> config do harness — permissoes, variaveis de ambiente e registro de hooks.</li>
 <li><strong class="text-neutral-100">Gatilho (trigger):</strong> as frases da descricao da skill que fazem o agente decidir carrega-la sem voce chamar pelo nome.</li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ O que a skill faz</h4>
+<h4 class="font-bold text-purple-400 mb-4">✓ O que a skill faz</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Le <code>CLAUDE.md</code> do projeto e o global</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Le as skills, os hooks e o <code>settings.json</code></span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Classifica cada instrucao (contexto, guardrail, criterio, verificacao, microgerenciamento, redundancia, legadoê¢â¬Â¦)</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Decide KEEP êÂ· SIMPLIFY êÂ· MOVE êÂ· MERGE êÂ· TEST êÂ· REMOVE</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Audita skill por skill, uma a uma</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Entrega o relatorio de 10 secoes</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Le <code>CLAUDE.md</code> do projeto e o global</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Le as skills, os hooks e o <code>settings.json</code></span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Classifica cada instrucao (contexto, guardrail, criterio, verificacao, microgerenciamento, redundancia, legado…)</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Decide KEEP · SIMPLIFY · MOVE · MERGE · TEST · REMOVE</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Audita skill por skill, uma a uma</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Entrega o relatorio de 10 secoes</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que ela nunca faz</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ O que ela nunca faz</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Editar qualquer arquivo de config</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Mover ou renomear skills</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Apagar linhas do seu <code>CLAUDE.md</code></span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Sobrescrever <code>settings.json</code> ou hooks</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Rodar <code>git</code>, commitar ou empurrar nada</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Opinar sobre arquivo que ela nao conseguiu ler</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Editar qualquer arquivo de config</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Mover ou renomear skills</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Apagar linhas do seu <code>CLAUDE.md</code></span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Sobrescrever <code>settings.json</code> ou hooks</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Rodar <code>git</code>, commitar ou empurrar nada</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Opinar sobre arquivo que ela nao conseguiu ler</span></li>
 </ul>
 </div>
 </div>
@@ -233,10 +203,10 @@
 <lineargradient id="m31a-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop></lineargradient>
 <filter height="180%" id="m31a-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <pattern height="32" id="m31a-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
-<marker id="m31a-arrow" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4.5"><path d="M0,0 L9,4.5 L0,9 z" fill="#697B93"></path></marker>
+<marker id="m31a-arrow" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4.5"><path d="M0,0 L9,4.5 L0,9 z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#m31a-grid)" height="360" width="1000" x="0" y="0"></rect>
-<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="28">a skill le, classifica e relata ê¢â¬â e para ali</text>
+<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="28">a skill le, classifica e relata — e para ali</text>
 <g fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11.5">
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.5" width="150" x="30" y="60"></rect><text text-anchor="middle" x="105" y="82">CLAUDE.md</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.5" width="150" x="30" y="108"></rect><text text-anchor="middle" x="105" y="130">skills</text>
@@ -244,16 +214,16 @@
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.5" width="150" x="30" y="204"></rect><text text-anchor="middle" x="105" y="226">settings.json</text>
 </g>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="105" y="266">configuracao (inalterada)</text>
-<path d="M185,148 L245,148" marker-end="url(#m31a-arrow)" stroke="#697B93" stroke-width="1.8"></path>
+<path d="M185,148 L245,148" marker-end="url(#m31a-arrow)" stroke="#38bdf8" stroke-width="1.8"></path>
 <rect fill="#150f26" height="60" rx="10" stroke="#c084fc" stroke-width="2" width="150" x="250" y="118"></rect>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="325" y="146">ler</text>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="325" y="166">somente leitura</text>
-<path d="M405,148 L455,148" marker-end="url(#m31a-arrow)" stroke="#697B93" stroke-width="1.8"></path>
+<path d="M405,148 L455,148" marker-end="url(#m31a-arrow)" stroke="#38bdf8" stroke-width="1.8"></path>
 <rect fill="#150f26" height="80" rx="10" stroke="#c084fc" stroke-width="2" width="180" x="460" y="108"></rect>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="550" y="136">classificar</text>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="550" y="157">10 categorias</text>
 <text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="550" y="175">6 decisoes</text>
-<path d="M645,148 L695,148" marker-end="url(#m31a-arrow)" stroke="#697B93" stroke-width="1.8"></path>
+<path d="M645,148 L695,148" marker-end="url(#m31a-arrow)" stroke="#38bdf8" stroke-width="1.8"></path>
 <g filter="url(#m31a-glow)"><rect fill="#1a1230" height="100" rx="12" stroke="url(#m31a-grad)" stroke-width="2.5" width="200" x="700" y="98"></rect></g>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="800" y="136">relatorio</text>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="160">10 secoes</text>
@@ -265,7 +235,7 @@
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
-<strong class="text-neutral-300">O que olhar:</strong> as setas cheias vao ate o relatorio ê¢â¬â esse e o caminho que a skill percorre.
+<strong class="text-neutral-300">O que olhar:</strong> as setas cheias vao ate o relatorio — esse e o caminho que a skill percorre.
       A ultima seta e tracejada e esta cortada por um X: aplicar nao faz parte do trabalho dela. Repare tambem que a coluna da esquerda
       diz "configuracao (inalterada)": os arquivos entram e saem exatamente iguais.
     </p>
@@ -277,36 +247,36 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="mb-16" data-inema-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Instale a skill</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<h2 class="text-2xl font-bold">📦 Instale a skill</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar duvida neste topico" type="button">
 <span aria-hidden="true">?</span><span>Tenho duvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t2-p1">
       Instalar uma skill e copiar um arquivo pra uma pasta. Nada alem disso. Dois caminhos: global (vale em todos os seus projetos,
       fica em <code class="text-purple-400">~/.claude/skills/</code>) ou por projeto (vale so ali, fica em
       <code class="text-purple-400">.claude/skills/</code> dentro do repositorio). Escolha um dos dois blocos abaixo e rode no terminal.
     </p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2">Caminho A ê¢â¬â instalacao global</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-2">Caminho A — instalacao global</h3>
 <p class="text-sm text-neutral-400 mb-4">Disponivel em qualquer projeto que voce abrir com o Claude Code.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 overflow-x-auto">
-<pre class="text-sm text-neutral-300">git clone https://github.com/linnoff88-dev/audit-ablacaocc.git
+<pre class="text-sm text-neutral-300">git clone https://github.com/inematds/audit-ablacaocc.git
 mkdir -p ~/.claude/skills/audit-ablacao
 cp audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md</pre>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2">Caminho B ê¢â¬â instalacao por projeto</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-2">Caminho B — instalacao por projeto</h3>
 <p class="text-sm text-neutral-400 mb-4">Rode dentro da pasta do projeto. Troque <code>&lt;caminho&gt;</code> pelo lugar onde voce clonou o repositorio.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 overflow-x-auto">
 <pre class="text-sm text-neutral-300">mkdir -p .claude/skills/audit-ablacao
@@ -326,14 +296,14 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
 # esperado: uma linha "name: audit-ablacao"</pre>
 </div>
 <p class="text-sm text-neutral-300"><strong class="text-purple-400">Passo 3:</strong> reinicie a sessao do Claude Code. Skills sao
-      lidas na inicializacao ê¢â¬â enquanto voce nao reiniciar, a skill existe no disco mas nao existe pro agente. Depois de reiniciar,
+      lidas na inicializacao — enquanto voce nao reiniciar, a skill existe no disco mas nao existe pro agente. Depois de reiniciar,
       <code>audit-ablacao</code> deve aparecer na lista de skills disponiveis.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Global ou por projeto? A diferenca pratica</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Global ou por projeto? A diferenca pratica</h3>
 <p class="text-neutral-300 mb-3">
         A skill do projeto <strong>versiona junto com o codigo</strong>: ela anda com o repositorio, entra no pull request, e um colega
-        revisa o procedimento como revisa qualquer outro arquivo. E ela nao vaza pros seus outros projetos ê¢â¬â nao vira mais uma linha
+        revisa o procedimento como revisa qualquer outro arquivo. E ela nao vaza pros seus outros projetos — nao vira mais uma linha
         competindo por atencao onde nao faz sentido.
       </p>
 <p class="text-neutral-300">
@@ -342,23 +312,23 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
 </p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="mb-16" data-inema-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Escolha o escopo certo</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<h2 class="text-2xl font-bold">🎯 Escolha o escopo certo</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar duvida neste topico" type="button">
 <span aria-hidden="true">?</span><span>Tenho duvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t3-p1">
 <strong class="text-neutral-100">Escopo</strong> e o conjunto de arquivos que voce manda a skill auditar. Se voce nao disser,
-      ela pergunta ê¢â¬â e a resposta muda a qualidade do relatorio mais do que qualquer outra escolha deste modulo. Tres escopos que
+      ela pergunta — e a resposta muda a qualidade do relatorio mais do que qualquer outra escolha deste modulo. Tres escopos que
       valem a pena, cada um com o seu momento:
     </p>
 <div class="bg-dark-900/60 rounded-xl border border-dark-600 overflow-hidden mb-6">
@@ -375,48 +345,48 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
 </table>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t3-p2">
       Por que nao auditar tudo de uma vez? Porque o custo aparece no relatorio, nao no seu tempo. Escopo largo significa muita
       instrucao lida com pouca atencao por instrucao: as tabelas ficam rasas, a coluna "Como testar" vira generica, e o
-      <em>Top 10</em> mistura coisas de contextos que nao se comparam. Escopo estreito da o oposto ê¢â¬â cada recomendacao com trecho
+      <em>Top 10</em> mistura coisas de contextos que nao se comparam. Escopo estreito da o oposto — cada recomendacao com trecho
       citado, risco nomeado e um teste que voce consegue rodar hoje.
     </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Escopo bem escolhido</h4>
+<h4 class="font-bold text-purple-400 mb-4">✓ Escopo bem escolhido</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>"Audita so o <code>CLAUDE.md</code> global" ê¢â¬â um arquivo, analise linha a linha</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>"Audita as 4 skills de video deste projeto" ê¢â¬â recorte com fronteira clara</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Um escopo por sessao, um relatorio por escopo</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Audita so o <code>CLAUDE.md</code> global" — um arquivo, analise linha a linha</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Audita as 4 skills de video deste projeto" — recorte com fronteira clara</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Um escopo por sessao, um relatorio por escopo</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Escopo que estraga o relatorio</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Escopo que estraga o relatorio</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Audita tudo" ê¢â¬â global + 12 projetos + 40 skills na mesma passada</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Escopo vago ("minha config") que obriga a skill a adivinhar o que ler</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Misturar dois projetos: as redundancias apontadas nao existem de verdade</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Audita tudo" — global + 12 projetos + 40 skills na mesma passada</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Escopo vago ("minha config") que obriga a skill a adivinhar o que ler</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Misturar dois projetos: as redundancias apontadas nao existem de verdade</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="mb-16" data-inema-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸ââ Leia o relatorio de 10 secoes</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<h2 class="text-2xl font-bold">📑 Leia o relatorio de 10 secoes</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar duvida neste topico" type="button">
 <span aria-hidden="true">?</span><span>Tenho duvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t4-p1">
       O relatorio tem ordem fixa, e a ordem e um argumento: comeca no diagnostico, passa pela evidencia, chega na proposta e termina
-      no plano de prova. Ler na ordem e ler o raciocinio. Cada secao <strong class="text-purple-400">cobra alguma coisa de voce</strong> ê¢â¬â
+      no plano de prova. Ler na ordem e ler o raciocinio. Cada secao <strong class="text-purple-400">cobra alguma coisa de voce</strong> —
       abaixo, o que e.
     </p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
@@ -427,66 +397,66 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
 <pattern height="32" id="m31b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
 </defs>
 <rect fill="url(#m31b-grid)" height="460" width="1000" x="0" y="0"></rect>
-<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="26">diagnostico ê¢â â evidencia ê¢â â proposta ê¢â â prova</text>
-<path d="M75,400 L245,364 L415,292 L585,220 L755,148 L880,96" fill="none" opacity="0.5" stroke="#697B93" stroke-dasharray="9 9" stroke-width="1.6"></path>
+<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="500" y="26">diagnostico → evidencia → proposta → prova</text>
+<path d="M75,400 L245,364 L415,292 L585,220 L755,148 L880,96" fill="none" opacity="0.5" stroke="#38bdf8" stroke-dasharray="9 9" stroke-width="1.6"></path>
 <g fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11">
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="120" x="30" y="400"></rect><text text-anchor="middle" x="90" y="421">1 resumo</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="120" x="160" y="400"></rect><text text-anchor="middle" x="220" y="421">2 metricas</text>
-<text fill="#697B93" font-size="11.5" text-anchor="middle" x="155" y="452">diagnostico</text>
+<text fill="#38bdf8" font-size="11.5" text-anchor="middle" x="155" y="452">diagnostico</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="120" x="300" y="330"></rect><text text-anchor="middle" x="360" y="351">3 por arquivo</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="130" x="430" y="330"></rect><text text-anchor="middle" x="495" y="351">4 remocoes</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="140" x="570" y="330"></rect><text text-anchor="middle" x="640" y="351">5 conflitos</text>
-<text fill="#697B93" font-size="11.5" text-anchor="middle" x="505" y="382">evidencia</text>
+<text fill="#38bdf8" font-size="11.5" text-anchor="middle" x="505" y="382">evidencia</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="120" x="300" y="240"></rect><text text-anchor="middle" x="360" y="261">6 skills</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="150" x="430" y="240"></rect><text text-anchor="middle" x="505" y="261">7 CLAUDE.md minimo</text>
 <rect fill="#1a1230" height="34" rx="8" stroke="#c084fc" stroke-width="1.6" width="150" x="590" y="240"></rect><text text-anchor="middle" x="665" y="261">8 skills propostas</text>
-<text fill="#697B93" font-size="11.5" text-anchor="middle" x="520" y="292">proposta (nao aplicada)</text>
+<text fill="#38bdf8" font-size="11.5" text-anchor="middle" x="520" y="292">proposta (nao aplicada)</text>
 <rect fill="#1a1230" height="36" rx="8" stroke="#c084fc" stroke-width="1.6" width="180" x="560" y="150"></rect><text text-anchor="middle" x="650" y="172">9 plano de ablacao A/B/C</text>
 </g>
 <g filter="url(#m31b-glow)"><rect fill="#1a1230" height="46" rx="10" stroke="url(#m31b-grad)" stroke-width="2.5" width="210" x="760" y="80"></rect></g>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" x="865" y="109">10 top 10 (impacto êÂ· risco)</text>
-<text fill="#697B93" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="820" y="205">prova</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" x="865" y="109">10 top 10 (impacto ÷ risco)</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="820" y="205">prova</text>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6">
 <strong class="text-neutral-300">O que olhar:</strong> os degraus sobem em quatro faixas. As duas primeiras faixas (secoes 1 a 5)
       olham pro que existe; as duas ultimas (6 a 10) propoem e provam. O brilho fica no degrau 10 porque e dele que sai a sua lista de
-      trabalho ê¢â¬â mas ele so tem valor se os degraus de baixo estiverem cheios de trecho citado.
+      trabalho — mas ele so tem valor se os degraus de baixo estiverem cheios de trecho citado.
     </p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Resumo executivo ê¢â¬â os 5 maiores problemas</h4>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Resumo executivo — os 5 maiores problemas</h4>
 <p class="text-sm text-neutral-400">Cobra de voce: decidir se esses 5 sao mesmo os seus problemas. Se nenhum soar familiar, o escopo estava errado.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Metricas ê¢â¬â instrucoes analisadas, contagem por decisao, % de reducao estimada</h4>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Metricas — instrucoes analisadas, contagem por decisao, % de reducao estimada</h4>
 <p class="text-sm text-neutral-400">Cobra: conferir se o numero de instrucoes analisadas bate com o tamanho real do que voce mandou ler. Numero baixo demais = leitura parcial.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Problemas por arquivo ê¢â¬â Arquivo | Problema | Severidade | Recomendacao | Justificativa</h4>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Problemas por arquivo — Arquivo | Problema | Severidade | Recomendacao | Justificativa</h4>
 <p class="text-sm text-neutral-400">Cobra: checar se a justificativa e um argumento, nao um adjetivo. "Verboso" nao e justificativa; "duplica a regra X do arquivo Y" e.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-purple-500/30"><h4 class="font-semibold text-white mb-1">Candidatas a remocao ê¢â¬â Trecho | Arquivo | Motivo | Risco | Como testar</h4>
-<p class="text-sm text-neutral-400">A secao mais importante. Cobra: abrir o arquivo e conferir o trecho. <strong class="text-purple-400">Sem a coluna "Como testar", o relatorio esta incompleto</strong> ê¢â¬â remocao sem teste e aposta.</p></div></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-purple-500/30"><h4 class="font-semibold text-white mb-1">Candidatas a remocao — Trecho | Arquivo | Motivo | Risco | Como testar</h4>
+<p class="text-sm text-neutral-400">A secao mais importante. Cobra: abrir o arquivo e conferir o trecho. <strong class="text-purple-400">Sem a coluna "Como testar", o relatorio esta incompleto</strong> — remocao sem teste e aposta.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">5</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Redundancias e conflitos</h4>
-<p class="text-sm text-neutral-400">Cobra: decidir qual copia fica. Conflito nao resolvido continua fazendo o modelo escolher sozinho ê¢â¬â e voce sem saber qual.</p></div></div>
+<p class="text-sm text-neutral-400">Cobra: decidir qual copia fica. Conflito nao resolvido continua fazendo o modelo escolher sozinho — e voce sem saber qual.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">6</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Skills ê¢â¬â Skill | Funcao atual | Diagnostico | Recomendacao | Reducao estimada</h4>
-<p class="text-sm text-neutral-400">Cobra: reconhecer a funcao descrita. Se a "funcao atual" nao e o que voce usa a skill pra fazer, a descricao dela esta mentindo ê¢â¬â e o gatilho tambem.</p></div></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Skills — Skill | Funcao atual | Diagnostico | Recomendacao | Reducao estimada</h4>
+<p class="text-sm text-neutral-400">Cobra: reconhecer a funcao descrita. Se a "funcao atual" nao e o que voce usa a skill pra fazer, a descricao dela esta mentindo — e o gatilho tambem.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">7</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1"><code>CLAUDE.md</code> proposto ê¢â¬â versao minima completa</h4>
-<p class="text-sm text-neutral-400">Cobra: ler como rascunho, nao como ordem. Vem em bloco de codigo, e proposta ê¢â¬â nada foi aplicado no seu arquivo.</p></div></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1"><code>CLAUDE.md</code> proposto — versao minima completa</h4>
+<p class="text-sm text-neutral-400">Cobra: ler como rascunho, nao como ordem. Vem em bloco de codigo, e proposta — nada foi aplicado no seu arquivo.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">8</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Skills propostas ê¢â¬â versoes reduzidas das que ficam</h4>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Skills propostas — versoes reduzidas das que ficam</h4>
 <p class="text-sm text-neutral-400">Cobra: verificar se o procedimento continua executavel depois do corte. Skill enxuta que perdeu um passo essencial nao e ganho.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">9</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Plano de ablacao ê¢â¬â A (atual) / B (simplificada) / C (minima)</h4>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Plano de ablacao — A (atual) / B (simplificada) / C (minima)</h4>
 <p class="text-sm text-neutral-400">Cobra: reconhecer as 5 a 10 tarefas propostas como tarefas <em>reais</em> do seu projeto. Tarefa hipotetica nao prova nada. E o assunto do Modulo 4.1.</p></div></div>
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">10</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Top 10 mudancas ê¢â¬â por impacto esperado êÂ· risco</h4>
-<p class="text-sm text-neutral-400">Cobra: e a sua fila de trabalho. Se um item aparece aqui sem estar em nenhuma secao anterior, ele nasceu do nada ê¢â¬â desconfie.</p></div></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Top 10 mudancas — por impacto esperado ÷ risco</h4>
+<p class="text-sm text-neutral-400">Cobra: e a sua fila de trabalho. Se um item aparece aqui sem estar em nenhuma secao anterior, ele nasceu do nada — desconfie.</p></div></div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> A skill nao aplica nada ê¢â¬â nao peca pra ela editar</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> A skill nao aplica nada — nao peca pra ela editar</h3>
 <p class="text-neutral-300">
         Terminou de ler o relatorio e bateu vontade de dizer "agora aplica o Top 10 pra mim"? Nao peca. Aplicar dentro da mesma
         sessao da auditoria mistura diagnostico com execucao: voce perde a versao A (a config original intacta) que o plano de ablacao
@@ -494,24 +464,24 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
       </p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="mb-16" data-inema-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â© Audite skill por skill</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<h2 class="text-2xl font-bold">🧩 Audite skill por skill</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar duvida neste topico" type="button">
 <span aria-hidden="true">?</span><span>Tenho duvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">
-      Instrucao solta tem 6 decisoes possiveis (KEEP êÂ· SIMPLIFY êÂ· MOVE êÂ· MERGE êÂ· TEST êÂ· REMOVE). Skill tem 7, porque uma skill e uma
-      unidade com fronteira: da pra dividir, fundir, ou mudar o <em>momento</em> em que ela e carregada. Essa ultima possibilidade ê¢â¬â
-      <strong class="text-purple-400">load-on-demand</strong>, carregar so quando a tarefa pede em vez de ficar sempre no contexto ê¢â¬â e
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t5-p1">
+      Instrucao solta tem 6 decisoes possiveis (KEEP · SIMPLIFY · MOVE · MERGE · TEST · REMOVE). Skill tem 7, porque uma skill e uma
+      unidade com fronteira: da pra dividir, fundir, ou mudar o <em>momento</em> em que ela e carregada. Essa ultima possibilidade —
+      <strong class="text-purple-400">load-on-demand</strong>, carregar so quando a tarefa pede em vez de ficar sempre no contexto — e
       a que mais devolve espaco sem perder nada.
     </p>
 <div class="bg-dark-900/60 rounded-xl border border-dark-600 overflow-hidden mb-6">
@@ -525,15 +495,15 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
 <tr><td class="px-4 py-3 font-semibold text-purple-400">SIMPLIFY</td><td class="px-4 py-3">Fica, mas menor</td><td class="px-4 py-3">Bons criterios enterrados em passo a passo e exemplos demais</td></tr>
 <tr><td class="px-4 py-3 font-semibold text-purple-400">MERGE</td><td class="px-4 py-3">Funde com outra</td><td class="px-4 py-3">Duas skills competindo pelo mesmo gatilho e dizendo quase a mesma coisa</td></tr>
 <tr><td class="px-4 py-3 font-semibold text-purple-400">SPLIT</td><td class="px-4 py-3">Vira duas</td><td class="px-4 py-3">Um arquivo com dois procedimentos que nunca sao usados juntos</td></tr>
-<tr><td class="px-4 py-3 font-semibold text-purple-400">LOAD-ON-DEMAND</td><td class="px-4 py-3">So carrega quando pedida</td><td class="px-4 py-3">Util, porem rara ê¢â¬â nao precisa custar contexto nas outras 90% das tarefas</td></tr>
+<tr><td class="px-4 py-3 font-semibold text-purple-400">LOAD-ON-DEMAND</td><td class="px-4 py-3">So carrega quando pedida</td><td class="px-4 py-3">Util, porem rara — nao precisa custar contexto nas outras 90% das tarefas</td></tr>
 <tr><td class="px-4 py-3 font-semibold text-purple-400">CONVERT-TO-CONTEXT</td><td class="px-4 py-3">Vira duas linhas no <code>CLAUDE.md</code></td><td class="px-4 py-3">Nao ha procedimento ali, so um fato que precisa estar sempre disponivel</td></tr>
 <tr><td class="px-4 py-3 font-semibold text-purple-400">DELETE-CANDIDATE</td><td class="px-4 py-3">Candidata a sumir</td><td class="px-4 py-3">Ensina raciocinio generico que o modelo ja faz sozinho</td></tr>
 </tbody>
 </table>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p2">
-      As decisoes acima nao saem do nada. Elas caem de sete perguntas que a skill faz pra cada arquivo ê¢â¬â e que voce pode fazer sozinho,
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t5-p2">
+      As decisoes acima nao saem do nada. Elas caem de sete perguntas que a skill faz pra cada arquivo — e que voce pode fazer sozinho,
       lendo qualquer skill sua:
     </p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -549,30 +519,30 @@ head -4 ~/.claude/skills/audit-ablacao/SKILL.md
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica pratica</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica pratica</h3>
 <p class="text-neutral-300">
-        A pergunta 3 e a que mais rende. Pegue uma skill sua e marque cada paragrafo com uma das tres letras: C (contexto ê¢â¬â fato que o
-        modelo nao infere), P (procedimento ê¢â¬â passo repetivel de verdade) ou M (microgerenciamento ê¢â¬â voce dirigindo <em>como</em> ele
+        A pergunta 3 e a que mais rende. Pegue uma skill sua e marque cada paragrafo com uma das tres letras: C (contexto — fato que o
+        modelo nao infere), P (procedimento — passo repetivel de verdade) ou M (microgerenciamento — voce dirigindo <em>como</em> ele
         pensa). Todo M e candidato imediato a virar criterio de saida. A skill faz exatamente isso, so que no arquivo inteiro.
       </p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="mb-16" data-inema-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Âª Rode e confira 3 remocoes</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar duvida neste topico" type="button">
+<h2 class="text-2xl font-bold">🧪 Rode e confira 3 remocoes</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar duvida neste topico" type="button">
 <span aria-hidden="true">?</span><span>Tenho duvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">
-      Hora de rodar. Chamada direta pelo nome, ou por gatilho em linguagem natural ê¢â¬â a diferenca e que a chamada direta elimina a
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-1-t6-p1">
+      Hora de rodar. Chamada direta pelo nome, ou por gatilho em linguagem natural — a diferenca e que a chamada direta elimina a
       loteria: voce nao depende da descricao da skill casar com a sua frase. Peca a saida num arquivo <code>.md</code> novo; relatorio
       de 10 secoes no chat rola pra fora da tela antes de voce terminar de conferir.
     </p>
@@ -588,42 +558,42 @@ audita as skills deste projeto, meu prompt ta inchado
 o que da pra remover da minha config sem quebrar nada?
 
 # pedindo a saida em arquivo (faca isso)
-/audit-ablacao ê¢â¬â escopo: ~/.claude/CLAUDE.md e ~/.claude/skills/.
+/audit-ablacao — escopo: ~/.claude/CLAUDE.md e ~/.claude/skills/.
 Salve o relatorio completo, com as 10 secoes, num arquivo .md NOVO
 no diretorio de trabalho. Nao edite nenhum arquivo de config.</pre>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Relatorio que voce aceita</h4>
+<h4 class="font-bold text-purple-400 mb-4">✓ Relatorio que voce aceita</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Toda recomendacao cita arquivo e trecho</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Cada remocao relevante vem com o risco explicado</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>A coluna "Como testar" esta preenchida com um teste que voce consegue rodar</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Onde falta evidencia, a decisao e TEST, nao KEEP nem REMOVE</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Toda recomendacao cita arquivo e trecho</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Cada remocao relevante vem com o risco explicado</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>A coluna "Como testar" esta preenchida com um teste que voce consegue rodar</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Onde falta evidencia, a decisao e TEST, nao KEEP nem REMOVE</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Relatorio que voce devolve</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Relatorio que voce devolve</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Diagnostico por suposicao sobre arquivo que ela nao leu</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Muito verboso, cortar" sem apontar o trecho</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Corte de guardrail de seguranca tratado como ganho de concisao</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Reducao de 70% celebrada sem nenhum plano de teste</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Diagnostico por suposicao sobre arquivo que ela nao leu</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Muito verboso, cortar" sem apontar o trecho</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Corte de guardrail de seguranca tratado como ganho de concisao</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Reducao de 70% celebrada sem nenhum plano de teste</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Curto nao e sempre melhor</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Curto nao e sempre melhor</h3>
 <p class="text-neutral-300">
-        A meta nao e a maior reducao percentual. E <strong>qualidade + autonomia + verificabilidade êÂ· complexidade</strong>. Contexto
-        que o modelo nao consegue inferir sozinho ê¢â¬â identidade do projeto, caminhos de arquivo, fontes de verdade, branding, seguranca,
-        compliance, contratos de interface ê¢â¬â nao entra na fila de corte por ser longo. Se o relatorio propuser remover algo desse grupo,
+        A meta nao e a maior reducao percentual. E <strong>qualidade + autonomia + verificabilidade ÷ complexidade</strong>. Contexto
+        que o modelo nao consegue inferir sozinho — identidade do projeto, caminhos de arquivo, fontes de verdade, branding, seguranca,
+        compliance, contratos de interface — nao entra na fila de corte por ser longo. Se o relatorio propuser remover algo desse grupo,
         a resposta certa e "nao", e nao "que otimo, mais 8%".
       </p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Exercicio: audite o auditor</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">🎯</span> Exercicio: audite o auditor</h3>
 <p class="text-sm text-neutral-400 mb-4"><strong class="text-neutral-300">Objetivo:</strong> sair da leitura passiva. Voce vai pegar 3 recomendacoes de REMOVE do seu proprio relatorio e conferir uma por uma, no arquivo, com o trecho aberto na frente.</p>
 <div class="code-box bg-dark-900 rounded-lg border border-dark-600 p-4 overflow-x-auto mb-4">
 <pre class="text-sm text-neutral-300">1. Rode a skill no escopo escolhido, salvando em relatorio-ablacao.md
@@ -636,52 +606,52 @@ no diretorio de trabalho. Nao edite nenhum arquivo de config.</pre>
    - escreva uma frase dizendo por que
 
 Formato da anotacao:
-  ~/.claude/CLAUDE.md:42 ê¢â¬â MUDA PARA TEST
+  ~/.claude/CLAUDE.md:42 — MUDA PARA TEST
   "o risco descrito e real, mas nao existe teste proposto;
    quero ver o modelo falhar sem isso antes de apagar"</pre>
 </div>
 <div class="bg-dark-700/50 rounded-lg p-4">
 <p class="text-sm text-neutral-300"><strong class="text-purple-400">Criterio de saida:</strong> um arquivo <code>.md</code> salvo
         com o relatorio completo nas 10 secoes, mais 3 vereditos escritos, cada um apontando <code>arquivo:linha</code>. Se voce nao
-        conseguiu localizar o trecho de alguma das 3, isso ja e um achado: a skill opinou sobre algo que nao leu direito ê¢â¬â e essa linha
+        conseguiu localizar o trecho de alguma das 3, isso ja e um achado: a skill opinou sobre algo que nao leu direito — e essa linha
         vira DISCORDO na hora.</p>
 </div>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHÉ-check="modulo-3-1#q1">
-<p class="font-medium mb-4">Checagem rapida (nao bloqueia nada): o relatorio traz uma linha na secao 4 recomendando REMOVE de um paragrafo do seu <code>CLAUDE.md</code>, com motivo e risco preenchidos ê¢â¬â mas a coluna "Como testar" esta vazia. O que fazer?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Aplicar a remocao: motivo e risco ja bastam pra decidir</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Pedir a skill pra ela mesma apagar o paragrafo e conferir depois</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Tratar como relatorio incompleto: exigir o teste, e enquanto nao houver, rebaixar de REMOVE para TEST</button>
+<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-inema-check="modulo-3-1#q1">
+<p class="font-medium mb-4">Checagem rapida (nao bloqueia nada): o relatorio traz uma linha na secao 4 recomendando REMOVE de um paragrafo do seu <code>CLAUDE.md</code>, com motivo e risco preenchidos — mas a coluna "Como testar" esta vazia. O que fazer?</p>
+<div class="inema-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Aplicar a remocao: motivo e risco ja bastam pra decidir</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Pedir a skill pra ela mesma apagar o paragrafo e conferir depois</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Tratar como relatorio incompleto: exigir o teste, e enquanto nao houver, rebaixar de REMOVE para TEST</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ============ RESUMO ============ -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸âÅ</span> Resumo do Modulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📌</span> Resumo do Modulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">A skill le, classifica e relata ê¢â¬â e para ali</strong><span class="text-neutral-400"> ê¢â¬â nunca edita, move, apaga, sobrescreve ou commita. E de proposito.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Instalar e copiar um arquivo</strong><span class="text-neutral-400"> ê¢â¬â global em <code>~/.claude/skills/</code>, ou por projeto em <code>.claude/skills/</code>; depois reinicie a sessao.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Escopo estreito da relatorio melhor</strong><span class="text-neutral-400"> ê¢â¬â global a cada ~6 meses, projeto acima de ~150 linhas, skills quando 3+ brigam pelo gatilho.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">10 secoes, cada uma cobrando algo de voce</strong><span class="text-neutral-400"> ê¢â¬â e a secao 4 sem "Como testar" e relatorio incompleto.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Skill tem 7 decisoes</strong><span class="text-neutral-400"> ê¢â¬â KEEP, SIMPLIFY, MERGE, SPLIT, LOAD-ON-DEMAND, CONVERT-TO-CONTEXT, DELETE-CANDIDATE.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Cobre a skill</strong><span class="text-neutral-400"> ê¢â¬â trecho citado, risco explicado, nada de suposicao sobre arquivo nao lido; na duvida, TEST.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">A skill le, classifica e relata — e para ali</strong><span class="text-neutral-400"> — nunca edita, move, apaga, sobrescreve ou commita. E de proposito.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Instalar e copiar um arquivo</strong><span class="text-neutral-400"> — global em <code>~/.claude/skills/</code>, ou por projeto em <code>.claude/skills/</code>; depois reinicie a sessao.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Escopo estreito da relatorio melhor</strong><span class="text-neutral-400"> — global a cada ~6 meses, projeto acima de ~150 linhas, skills quando 3+ brigam pelo gatilho.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">10 secoes, cada uma cobrando algo de voce</strong><span class="text-neutral-400"> — e a secao 4 sem "Como testar" e relatorio incompleto.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Skill tem 7 decisoes</strong><span class="text-neutral-400"> — KEEP, SIMPLIFY, MERGE, SPLIT, LOAD-ON-DEMAND, CONVERT-TO-CONTEXT, DELETE-CANDIDATE.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Cobre a skill</strong><span class="text-neutral-400"> — trecho citado, risco explicado, nada de suposicao sobre arquivo nao lido; na duvida, TEST.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-purple-400 mb-2">Proximo Modulo:</h3>
-<p class="text-neutral-300">3.2 ê¢â¬â Do relatorio aos cortes: transformar o Top 10 numa sequencia de mudancas aplicaveis, sem perder a linha de base.</p>
+<p class="text-neutral-300">3.2 — Do relatorio aos cortes: transformar o Top 10 numa sequencia de mudancas aplicaveis, sem perder a linha de base.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-2.html">Proximo Modulo ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-2.html">Proximo Modulo →</a>
 </div>
 </div>
 </section>
@@ -690,13 +660,13 @@ Formato da anotacao:
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-<p>Auditoria de AblaêÂ§êÂ£o ê¢â¬â ARCKHÉ êÂ· 2026</p>
+<p>Auditoria de Ablação — ARCKHÉ AI · 2026</p>
 <p>
-<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank">PRO</a>
 </p>
-<p class="text-xs">MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic) ê¢â¬â palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+<p class="text-xs">Método e visão: Boris Cherny (Anthropic) — palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
 </div>
 </footer>
 <script>
@@ -721,20 +691,20 @@ Formato da anotacao:
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = dark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
   window.addEventListener('DOMContentLoaded', function () {
-    if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-      ARCKHÉ.registerCheck('modulo-3-1#q1', {
+    if (window.ARCKHÉ AI && ARCKHÉ AI.registerCheck) {
+      ARCKHÉ AI.registerCheck('modulo-3-1#q1', {
         answer: 2,
         explain: {
-          0: 'Nao. Sem "Como testar", voce nao tem como saber o que quebra quando o paragrafo sumir ê¢â¬â a remocao vira aposta, e o risco descrito continua sendo so uma frase.',
+          0: 'Nao. Sem "Como testar", voce nao tem como saber o que quebra quando o paragrafo sumir — a remocao vira aposta, e o risco descrito continua sendo so uma frase.',
           1: 'Nao, duas vezes. A skill e somente diagnostico: ela nao edita nada. E, mesmo que editasse, aplicar dentro da sessao da auditoria destroi a versao A (config original) que o plano de ablacao usa como linha de base.',
-          2: 'Isso. A coluna "Como testar" e o que separa recomendacao de palpite. Enquanto ela estiver vazia, a decisao honesta e TEST ê¢â¬â na duvida, sempre TEST, nunca REMOVE.'
+          2: 'Isso. A coluna "Como testar" e o que separa recomendacao de palpite. Enquanto ela estiver vazia, a decisao honesta e TEST — na duvida, sempre TEST, nunca REMOVE.'
         }
       });
     }

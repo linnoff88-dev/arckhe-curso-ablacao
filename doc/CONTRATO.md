@@ -1,15 +1,15 @@
-# CONTRATO DE PêÂGINA ê¢â¬â curso "Auditoria de AblaêÂ§êÂ£o" (formato-curso-v2)
+# CONTRATO DE PÁGINA — curso "Auditoria de Ablação" (formato-curso-v2)
 
-Todas as pêÂ¡ginas do curso copiam os blocos abaixo **verbatim**, trocando sêÂ³ o que estêÂ¡ marcado como `<<...>>`.
+Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o que está marcado como `<<...>>`.
 
 ## Identidade
 
-- `courseId` = `ablacao` êÂ· emoji = `ê¢Åâê¯Â¸Â` êÂ· nome = `Auditoria de AblaêÂ§êÂ£o`
-- Trilhas: T1 emerald `Por que apagar` êÂ· T2 blue `Como diagnosticar` êÂ· T3 purple `Auditar de verdade` êÂ· T4 amber `Provar e manter`
-- MêÂ³dulos: 1-1, 1-2, 2-1, 2-2, 3-1, 3-2, 4-1, 4-2 ê¢â¬â **6 têÂ³picos cada**
-- `REL` = `.` na landing (`index.html` da raiz) êÂ· `../..` nas pêÂ¡ginas dentro de `curso/trilhaN/`
+- `courseId` = `ablacao` · emoji = `✂️` · nome = `Auditoria de Ablação`
+- Trilhas: T1 emerald `Por que apagar` · T2 blue `Como diagnosticar` · T3 purple `Auditar de verdade` · T4 amber `Provar e manter`
+- Módulos: 1-1, 1-2, 2-1, 2-2, 3-1, 3-2, 4-1, 4-2 — **6 tópicos cada**
+- `REL` = `.` na landing (`index.html` da raiz) · `../..` nas páginas dentro de `curso/trilhaN/`
 
-## BLOCO A ê¢â¬â `<head>` (anti-FOUC + manifesto + CSS). Copiar inteiro.
+## BLOCO A — `<head>` (anti-FOUC + manifesto + CSS). Copiar inteiro.
 
 ```html
 <!DOCTYPE html>
@@ -17,28 +17,28 @@ Todas as pêÂ¡ginas do curso copiam os blocos abaixo **verbatim**, trocando 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="ablacao">
-  <title><<TITULO DA PAGINA>> | Auditoria de AblaêÂ§êÂ£o</title>
+  <meta name="inema-course" content="ablacao">
+  <title><<TITULO DA PAGINA>> | Auditoria de Ablação</title>
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -49,7 +49,7 @@ Todas as pêÂ¡ginas do curso copiam os blocos abaixo **verbatim**, trocando 
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <script type="application/json" data-inema-manifest>
   {
     "course": "ablacao",
     "tracks": [
@@ -83,11 +83,11 @@ Todas as pêÂ¡ginas do curso copiam os blocos abaixo **verbatim**, trocando 
 <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:m-2 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-dark-700">Pular para o conteudo</a>
 ```
 
-## BLOCO B ê¢â¬â `<nav>` global. Copiar inteiro; trocar sêÂ³ a classe da trilha ATIVA.
+## BLOCO B — `<nav>` global. Copiar inteiro; trocar só a classe da trilha ATIVA.
 
 Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = `text-neutral-400 hover:text-<cor>-400 hover:bg-<cor>-500/10 transition-colors`.
 
-`<<HREF_T1>>` etc.: dentro de `curso/trilhaN/` use `index.html` para a prêÂ³pria trilha e `../trilhaM/index.html` para as outras. Na landing use `curso/trilhaN/index.html`. `<<HREF_HOME>>` = `../../index.html` (pêÂ¡ginas internas) ou `index.html` (landing).
+`<<HREF_T1>>` etc.: dentro de `curso/trilhaN/` use `index.html` para a própria trilha e `../trilhaM/index.html` para as outras. Na landing use `curso/trilhaN/index.html`. `<<HREF_HOME>>` = `../../index.html` (páginas internas) ou `index.html` (landing).
 
 ```html
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -95,20 +95,20 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
     <div class="flex justify-between items-center h-14 gap-2">
       <div class="flex items-center space-x-3 flex-shrink-0">
         <a href="<<HREF_HOME>>" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-          <span class="text-2xl">ê¢Åâê¯Â¸Â</span><span class="font-bold text-lg hidden lg:inline">Auditoria de AblaêÂ§êÂ£o</span>
+          <span class="text-2xl">✂️</span><span class="font-bold text-lg hidden lg:inline">Auditoria de Ablação</span>
         </a>
         <span class="text-neutral-600 hidden sm:inline">|</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">ARCKHÉ AI</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">ARCKHÉ AI.CLUB</a>
         <span class="text-neutral-600 hidden sm:inline">-</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline">PRO</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium hidden sm:inline">PRO</a>
       </div>
       <div class="flex items-center space-x-1">
         <a href="<<HREF_T1>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Por que apagar</span></a>
         <a href="<<HREF_T2>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
         <a href="<<HREF_T3>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
         <a href="<<HREF_T4>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-        <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" title="Minha jornada">
-          <span aria-hidden="true">ê¢âÂ·</span><span class="hidden xl:inline">Jornada</span><span class="ARCKHÉ-journey-badge hidden" aria-hidden="true"></span>
+        <button type="button" data-inema-journey-open class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <span aria-hidden="true">◷</span><span class="hidden xl:inline">Jornada</span><span class="inema-journey-badge hidden" aria-hidden="true"></span>
         </button>
         <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" aria-label="Alternar tema claro/escuro">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -120,18 +120,18 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
 </nav>
 ```
 
-## BLOCO C ê¢â¬â footer + scripts de fim de pêÂ¡gina. Copiar inteiro.
+## BLOCO C — footer + scripts de fim de página. Copiar inteiro.
 
 ```html
 <footer class="border-t border-dark-600 py-8 mt-16">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-    <p>Auditoria de AblaêÂ§êÂ£o ê¢â¬â ARCKHÉ êÂ· 2026</p>
+    <p>Auditoria de Ablação — ARCKHÉ AI · 2026</p>
     <p>
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a>
       <span class="text-neutral-600">-</span>
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a>
     </p>
-    <p class="text-xs">MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic) ê¢â¬â palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
+    <p class="text-xs">Método e visão: Boris Cherny (Anthropic) — palestra na Y Combinator sobre o corte de 80% do prompt de sistema do Claude Code.</p>
   </div>
 </footer>
 
@@ -157,29 +157,29 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = dark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = dark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="<<REL>>/assets/learn.js"></script>
 <script>
-  if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+  if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
 </script>
 </body>
 </html>
 ```
 
-## Regras nêÂ£o-negociêÂ¡veis (resumo dos Erros CrêÂ­ticos)
+## Regras não-negociáveis (resumo dos Erros Críticos)
 
-1. BotêÂµes `justify-start` (nunca `justify-center`).
-2. TêÂ³pico = nêÂºmero em cêÂ­rculo, nunca seta `ê¢âÂ¶`.
-3. Todo têÂ³pico expansêÂ­vel do index tem 3 seêÂ§êÂµes: **O que êÂ© / Por que aprender / Conceitos-chave**.
-4. ARCKHÉ AI (`text-sky-400`) + PRO em toda pêÂ¡gina ê¢â¬â jêÂ¡ estêÂ¡ no BLOCO B e C.
-5. Light mode vem do `assets/curso.css` ê¢â¬â nêÂ£o repetir inline.
-6. TêÂ­tulo de mêÂ³dulo no card do index: `text-2xl font-bold`.
-7. Index de trilha: seêÂ§êÂ£o `Mapa da trilha` (nome exato) + `ConteêÂºdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
-8. Cada card de mêÂ³dulo no index tem `id="modulo-X-Y"`, botêÂ£o "Ver em Modal" e link "Ver Completo".
-9. MêÂ³dulo: 6 seêÂ§êÂµes `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, ê¢â°Â¥1 code box).
-10. ê¢â°Â¥1 SVG inline `role="img"` + `aria-label` por mêÂ³dulo (hero SVG no index da trilha), cor da trilha + ciano `#697B93`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` sêÂ³ na caixa-foco.
-11. BotêÂ£o "marcar como lido" ao fim de cada `<section>` (`data-ARCKHÉ-read-toggle`, `aria-pressed="false"`, `justify-start`).
-12. `data-ARCKHÉ-block` nos parêÂ¡grafos de prosa principais.
-13. Sem emoji-decoraêÂ§êÂ£o vazia: toda ilustraêÂ§êÂ£o com legenda que ensina.
+1. Botões `justify-start` (nunca `justify-center`).
+2. Tópico = número em círculo, nunca seta `▶`.
+3. Todo tópico expansível do index tem 3 seções: **O que é / Por que aprender / Conceitos-chave**.
+4. ARCKHÉ AI.CLUB (`text-sky-400`) + PRO em toda página — já está no BLOCO B e C.
+5. Light mode vem do `assets/curso.css` — não repetir inline.
+6. Título de módulo no card do index: `text-2xl font-bold`.
+7. Index de trilha: seção `Mapa da trilha` (nome exato) + `Conteúdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
+8. Cada card de módulo no index tem `id="modulo-X-Y"`, botão "Ver em Modal" e link "Ver Completo".
+9. Módulo: 6 seções `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, ≥1 code box).
+10. ≥1 SVG inline `role="img"` + `aria-label` por módulo (hero SVG no index da trilha), cor da trilha + ciano `#38bdf8`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` só na caixa-foco.
+11. Botão "marcar como lido" ao fim de cada `<section>` (`data-inema-read-toggle`, `aria-pressed="false"`, `justify-start`).
+12. `data-inema-block` nos parágrafos de prosa principais.
+13. Sem emoji-decoração vazia: toda ilustração com legenda que ensina.
