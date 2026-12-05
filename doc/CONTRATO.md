@@ -17,28 +17,28 @@ Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="ablacao">
+  <meta name="arckhe-course" content="ablacao">
   <title><<TITULO DA PAGINA>> | Auditoria de Ablação</title>
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'arckhe-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'arckhe-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['arckhe-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--arckhe-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -49,7 +49,7 @@ Todas as páginas do curso copiam os blocos abaixo **verbatim**, trocando só o 
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} }
   })();
   </script>
-  <script type="application/json" data-inema-manifest>
+  <script type="application/json" data-arckhe-manifest>
   {
     "course": "ablacao",
     "tracks": [
@@ -107,8 +107,8 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
         <a href="<<HREF_T2>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Diagnosticar</span></a>
         <a href="<<HREF_T3>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Auditar</span></a>
         <a href="<<HREF_T4>>" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="lg:hidden">T4</span><span class="hidden lg:inline">Provar e manter</span></a>
-        <button type="button" data-inema-journey-open class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" title="Minha jornada">
-          <span aria-hidden="true">◷</span><span class="hidden xl:inline">Jornada</span><span class="inema-journey-badge hidden" aria-hidden="true"></span>
+        <button type="button" data-arckhe-journey-open class="hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-sm text-neutral-400 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <span aria-hidden="true">◷</span><span class="hidden xl:inline">Jornada</span><span class="arckhe-journey-badge hidden" aria-hidden="true"></span>
         </button>
         <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" aria-label="Alternar tema claro/escuro">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -157,7 +157,7 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
     htmlEl.classList.toggle('dark');
     const dark = htmlEl.classList.contains('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');
-    try { const p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = dark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { const p = JSON.parse(localStorage.getItem('arckhe.prefs') || '{}'); p.theme = dark ? 'arckhe-dark' : 'claro'; localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {}
   });
 </script>
 <script src="<<REL>>/assets/learn.js"></script>
@@ -178,8 +178,8 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
 6. Título de módulo no card do index: `text-2xl font-bold`.
 7. Index de trilha: seção `Mapa da trilha` (nome exato) + `Conteúdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
 8. Cada card de módulo no index tem `id="modulo-X-Y"`, botão "Ver em Modal" e link "Ver Completo".
-9. Módulo: 6 seções `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, ≥1 code box).
+9. Módulo: 6 seções `<section id="topico-N" data-arckhe-topic="modulo-X-Y#topico-N">`, 500-800 linhas, variedade de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, ≥1 code box).
 10. ≥1 SVG inline `role="img"` + `aria-label` por módulo (hero SVG no index da trilha), cor da trilha + ciano `#38bdf8`, `class="w-full h-auto"`, glow `stdDeviation="1.8"` só na caixa-foco.
-11. Botão "marcar como lido" ao fim de cada `<section>` (`data-inema-read-toggle`, `aria-pressed="false"`, `justify-start`).
-12. `data-inema-block` nos parágrafos de prosa principais.
+11. Botão "marcar como lido" ao fim de cada `<section>` (`data-arckhe-read-toggle`, `aria-pressed="false"`, `justify-start`).
+12. `data-arckhe-block` nos parágrafos de prosa principais.
 13. Sem emoji-decoração vazia: toda ilustração com legenda que ensina.
