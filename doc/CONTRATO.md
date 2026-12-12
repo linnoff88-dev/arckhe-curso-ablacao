@@ -98,7 +98,7 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
           <span class="text-2xl">✂️</span><span class="font-bold text-lg hidden lg:inline">Auditoria de Ablação</span>
         </a>
         <span class="text-neutral-600 hidden sm:inline">|</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">ARCKHÉ AI.CLUB</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline">ARCKHÉ AI</a>
         <span class="text-neutral-600 hidden sm:inline">-</span>
         
       </div>
@@ -127,7 +127,7 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
     <p>Auditoria de Ablação — Arckhé · 2026</p>
     <p>
-      <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300">Arckhé.CLUB</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-curso-ablacao/arckhe-curso-ablacao" target="_blank" class="text-sky-400 hover:text-sky-300">Arckhé</a>
       <span class="text-neutral-600">-</span>
       
     </p>
@@ -173,7 +173,7 @@ Trilha ativa = `text-<cor>-400 bg-<cor>-500/10` (sem hover). Trilhas inativas = 
 1. Botões `justify-start` (nunca `justify-center`).
 2. Tópico = número em círculo, nunca seta `▶`.
 3. Todo tópico expansível do index tem 3 seções: **O que é / Por que aprender / Conceitos-chave**.
-4. ARCKHÉ AI.CLUB (`text-sky-400`) + PRO em toda página — já está no BLOCO B e C.
+4. ARCKHÉ AI (`text-sky-400`) + PRO em toda página — já está no BLOCO B e C.
 5. Light mode vem do `assets/curso.css` — não repetir inline.
 6. Título de módulo no card do index: `text-2xl font-bold`.
 7. Index de trilha: seção `Mapa da trilha` (nome exato) + `Conteúdo detalhado` como `<h2 class="text-2xl font-bold mb-6">` simples.
